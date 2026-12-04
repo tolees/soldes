@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'LEGO Icons Le martin-pêcheur 10331 | Set pour adulte décoration maison ou bureau maquette pour amoureux des oiseaux activité manuelle idée cadeau 834 pièces'
-date: 2026-11-28 18:54:49
+date: 2026-12-04 10:16:07
 image: 'https://m.media-amazon.com/images/I/41SYoVDd1ML._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇫🇷'
 brand: ''
 buyurl: 'https://www.amazon.fr/dp/B01MSUTHDV/?tag=tolees0d-21'
 descuento: '30.01'
-average: '39.769791666666592'
+average: '39.578599999999931'
 ---
 
 C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:

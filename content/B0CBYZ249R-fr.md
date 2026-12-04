@@ -28,13 +28,13 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- 8806095255811
-- Plateforme matérielle : Non spécifique à la machine
-- Appareils compatibles : ordinateur portable
 - MZ-V9P4T0GW
-- Facteur de forme : M 2
 - Type dinstallation : Disque dur interne
+- Appareils compatibles : ordinateur portable
 - Marque : SAMSUNG - DISQUES SSD (SS)
+- Facteur de forme : M 2
+- Plateforme matérielle : Non spécifique à la machine
+- 8806095255811
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B0CBYZ249R{{</world>}}

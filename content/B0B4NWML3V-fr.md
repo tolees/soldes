@@ -28,10 +28,10 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Matériau intérieur : synthétique
+- Matériau extérieur : polyester
 - Semelle : caoutchouc
 - Forme du talon : pas de talon
-- Matériau extérieur : polyester
+- Matériau intérieur : synthétique
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B0B4NWML3V{{</world>}}

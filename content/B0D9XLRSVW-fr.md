@@ -28,13 +28,13 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Pneus EVA increvables - Jantes avec roues bâtons - Roulements nylons sur direction et pédalier
-- Cadre & fourche rigide acier
-- 1 frein avant Caliper
-- Carter de Protection - 2 Stabilisateurs avec montage sans outils
-- Transmission Mono vitesse - Pignon Fixe
 - Norme EN71 ( Rétropédalage obligatoire )
+- Transmission Mono vitesse - Pignon Fixe
+- Cadre & fourche rigide acier
 - Panier avant - Klaxon - Garde-boues
+- Carter de Protection - 2 Stabilisateurs avec montage sans outils
+- 1 frein avant Caliper
+- Pneus EVA increvables - Jantes avec roues bâtons - Roulements nylons sur direction et pédalier
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B0D9XLRSVW{{</world>}}

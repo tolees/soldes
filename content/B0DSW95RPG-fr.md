@@ -28,11 +28,11 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
+- Une allure originale
 - 5 poches
 - Braguette zippée
-- Une allure originale
-- Offre du confort
 - Étiquette G-STAR au dos, en papier ressemblant à du cuir
+- Offre du confort
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B0DSW95RPG{{</world>}}

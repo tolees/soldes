@@ -29,9 +29,9 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 ℹ️:
 
 - Forme du talon : pas de talon
+- Matériau intérieur : N/A
 - Semelle : caoutchouc
 - Matériau extérieur : cuir
-- Matériau intérieur : N/A
 - Fermeture : lacets
 
 [🛒 Achète-le!!]({{< param buyurl >}})

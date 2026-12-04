@@ -29,9 +29,9 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 ℹ️:
 
 - Synthetic
+- Plat
 - Enfiler
 - Cuir
-- Plat
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B09CT71PSQ{{</world>}}

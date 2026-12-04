@@ -28,8 +28,8 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Protection Helly Tech
 - Tissu de protection HELLY TECH
+- Protection Helly Tech
 - YKK Vislon
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})

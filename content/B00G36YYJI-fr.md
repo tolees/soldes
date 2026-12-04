@@ -28,26 +28,26 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Deux poches principales zippées à rabat
-- finition déperlante DWR
 - Capuche fixe avec Cordon de serrage unidirectionnel
-- Manchettes élastiquées
-- Tissu DryVent2 épaisseurs imperméable, respirant et à coutures scellées
-- Fermeture zippée sur lavant avec glissière inversée et finition résistante à leau
-- doublure du corps en maillefilet
-- Logo Imprimé par transfert thermique
-- Tissu DryVent2 épaisseurs imperméable, respirant et à coutures scellées
 - Cordon de serrage élastique à la capuche et à lourlet
+- Deux poches principales zippées à rabat
 - Fermeture zippée sur lavant avec glissière inversée et finition résistante à leau
 - finition déperlante DWR
-- doublure du corps en maillefilet
+- Manchettes élastiquées
+- finition déperlante DWR
 - Deux poches principales zippées à rabat
+- Manchettes élastiquées
 - doublure de la mentonnière et nuque en Tricot brossé
 - Logo Imprimé par transfert thermique
-- Manchettes élastiquées
 - Cordon de serrage élastique à la capuche et à lourlet
-- doublure de la mentonnière et nuque en Tricot brossé
+- doublure du corps en maillefilet
 - Capuche fixe avec Cordon de serrage unidirectionnel
+- Logo Imprimé par transfert thermique
+- Tissu DryVent2 épaisseurs imperméable, respirant et à coutures scellées
+- doublure du corps en maillefilet
+- Fermeture zippée sur lavant avec glissière inversée et finition résistante à leau
+- Tissu DryVent2 épaisseurs imperméable, respirant et à coutures scellées
+- doublure de la mentonnière et nuque en Tricot brossé
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})
 {{<world>}}B00G36YYJI{{</world>}}

@@ -28,11 +28,11 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
+- Cône accessoire gratter pommes de terre
+- Coloris : jaune
 - Type : accessoire pour robot
 - Compatible avec les hachoirs Moulinex Fresh Express et HV4
-- Coloris : jaune
 - Simple dutilisation
-- Cône accessoire gratter pommes de terre
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})
 {{<world>}}B0058BXRSS{{</world>}}

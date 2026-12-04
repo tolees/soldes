@@ -28,9 +28,9 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Upper: Other Materials
-- Chaussant standard
 - Doublure: Textile
+- Chaussant standard
+- Upper: Other Materials
 - Lacets
 - Semelle: Autres Fibres
 

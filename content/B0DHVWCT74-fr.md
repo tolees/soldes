@@ -28,16 +28,16 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Fermeture à lacets.
-- Semelle intermédiaire en EVA.
-- RAIN.RDY.
-- Chaussant standard.
-- Poids : 390 g (pointure 42 2/3).
 - Contient au moins 20 % de matériaux recyclés et renouvelables.
-- Semelle extérieure Traxion.
+- Semelle intermédiaire en EVA.
+- Chaussant standard.
+- Languette à goussets.
+- Fermeture à lacets.
 - Tige textile avec bout renforcé.
 - Drop semelle intermédiaire : 10 mm (talon : 27 mm / 17 mm).
-- Languette à goussets.
+- Poids : 390 g (pointure 42 2/3).
+- Semelle extérieure Traxion.
+- RAIN.RDY.
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})
 {{<world>}}B0DHVWCT74{{</world>}}

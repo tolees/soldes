@@ -28,11 +28,11 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- UPPER MATERIAL: 100% leather
-- LINING MATERIAL: 100% polyester
-- OUTSOLE MATERIAL: 100% rubber
 - INSOCK MATERIAL: 100% polyester
 - EVA strobble board
+- LINING MATERIAL: 100% polyester
+- OUTSOLE MATERIAL: 100% rubber
+- UPPER MATERIAL: 100% leather
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B0D6G61WPJ{{</world>}}

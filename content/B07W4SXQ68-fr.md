@@ -28,9 +28,9 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Slim
-- Hand Wash Only
 - Fermeture: Fermeture éclair
+- Hand Wash Only
+- Slim
 - 100% Polyester
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})

@@ -29,8 +29,8 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 ℹ️:
 
 - Enlumineurs et illuminateurs
-- Marque loreal
 - Produits de beauté
+- Marque loreal
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B00BN7YJ3I{{</world>}}

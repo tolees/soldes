@@ -29,8 +29,8 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 ℹ️:
 
 - Licence officielle
-- Ces produits sont fabriqués avec une qualité de fabrication très poussée.
 - Tasse à changement de chaleur Pokémon 325 ml
+- Ces produits sont fabriqués avec une qualité de fabrication très poussée.
 - Tasse à changement de chaleur Pokémon 325 ml
 
 [🛒 Achète-le!!]({{< param buyurl >}})

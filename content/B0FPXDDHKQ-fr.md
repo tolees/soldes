@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'LEGO Friends Le bateau d’aventures axolotl 42681 | Jouet pour enfant dès 5 ans 2 mini-poupées 2 figurines d animaux fleurs & plantes cadeau d’anniversaire 95 pièces'
-date: 2026-12-01 22:43:25
+date: 2026-12-03 10:56:26
 image: 'https://m.media-amazon.com/images/I/514hJp60lYL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇫🇷'
 brand: ''
 buyurl: 'https://www.amazon.fr/dp/B0FPXDDHKQ/?tag=tolees0d-21'
 descuento: '35.04'
-average: '6.527435897435887'
+average: '6.5264999999999898'
 ---
 
 Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:

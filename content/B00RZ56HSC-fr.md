@@ -28,11 +28,11 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Courant dessai à froid: 740 A
-- Capacité (Ah): 80 Ah
-- Dimensions (L x P x H): 315 x 175 x 175 mm
-- Poids de larticle: 19,21 kg
 - Modèle no. 580406074
+- Courant dessai à froid: 740 A
+- Dimensions (L x P x H): 315 x 175 x 175 mm
+- Capacité (Ah): 80 Ah
+- Poids de larticle: 19,21 kg
 - Technologie de la batterie: batterie humide
 - Tension: 12 V
 

@@ -28,10 +28,10 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Ventilation zippée sous les bras
-- Poches poitrine et arrière zippées
-- Rabat tempête interne sous zip intégral avant
 - Finition hydrofuge durable et non toxique sans PFC
+- Poches poitrine et arrière zippées
+- Ventilation zippée sous les bras
+- Rabat tempête interne sous zip intégral avant
 - Tissu imperméable, respirant, ripstop, 2 couches, coutures thermosoudées et doublure en mesh évacuant rapidement lhumidité pour le confort
 
 [🛒 Achète-le!!]({{< param buyurl >}})

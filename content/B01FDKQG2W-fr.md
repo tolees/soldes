@@ -28,9 +28,9 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- protégé contre la casse grâce à un collage spécial
-- Forme hexagonale
 - Dureté OH
+- Forme hexagonale
+- protégé contre la casse grâce à un collage spécial
 - Épaisseur de la mine 3,6
 - Tige en bois
 

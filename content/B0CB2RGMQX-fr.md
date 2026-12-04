@@ -28,8 +28,8 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Logo Nike Swoosh brodé
 - Conception compacte
+- Logo Nike Swoosh brodé
 - Qualité supérieure
 - Tissu absorbant
 

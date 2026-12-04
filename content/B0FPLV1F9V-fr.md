@@ -30,8 +30,8 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 - Format pratique à emporter partout
 - Matériaux de qualité et touche Mr. Wonderful
-- Calendrier de bureau 2026 au design unique et plein de charme
 - À offrir ou à s’offrir sans hésiter !
+- Calendrier de bureau 2026 au design unique et plein de charme
 - Pensé pour illuminer ta journée.
 
 [🛒 Achète-le!!]({{< param buyurl >}})

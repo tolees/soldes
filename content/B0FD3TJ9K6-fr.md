@@ -29,10 +29,10 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 ℹ️:
 
 - VERSION FRANÇAISE: Interface et textes entièrement localisés en français pour une expérience de jeu optimale
-- ÉDITION SPÉCIALE: Une version exclusive du jeu daction-plateforme NINJA GAIDEN: Ragebound pour Playstation 5 avec contenu bonus
 - HÉRITAGE LÉGENDAIRE: Une réinvention moderne de la célèbre série NINJA GAIDEN avec des mécaniques de jeu actualisées
-- GAMEPLAY DYNAMIQUE: Une aventure ninja spectaculaire combinant action intense et platforming précis dans un style side-scrolling
+- ÉDITION SPÉCIALE: Une version exclusive du jeu daction-plateforme NINJA GAIDEN: Ragebound pour Playstation 5 avec contenu bonus
 - DÉVELOPPEMENT EXPERT: Créé par léquipe talentueuse derrière Blasphemous, offrant une expérience de jeu sophistiquée
+- GAMEPLAY DYNAMIQUE: Une aventure ninja spectaculaire combinant action intense et platforming précis dans un style side-scrolling
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})
 {{<world>}}B0FD3TJ9K6{{</world>}}

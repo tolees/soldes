@@ -28,11 +28,11 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Poches haut: Poches zippées
 - Nombre de boutons: 4 boutons ou plus
+- Poches haut: Poches zippées
+- Regular fit
 - Fermeture haut: Fermeture par zip et bouton
 - Poignets à bouton fonctionnel
-- Regular fit
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})
 {{<world>}}B0CT5X7K62{{</world>}}

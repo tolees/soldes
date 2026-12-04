@@ -28,9 +28,9 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Semelle extérieure/caractéristiques : caoutchouc pour une adhérence extraordinaire
-- Doublure : 58 % coton, 22 % polyester, 20 % tissu (60 % nylon, 40 % polyuréthane)
 - Couleur : noir
+- Doublure : 58 % coton, 22 % polyester, 20 % tissu (60 % nylon, 40 % polyuréthane)
+- Semelle extérieure/caractéristiques : caoutchouc pour une adhérence extraordinaire
 - Dessus : cuir (cuir de veau)
 - Semelle intérieure : OrthoLite pour amortir
 

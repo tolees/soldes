@@ -28,8 +28,8 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Jambe droite
 - Taille mi-haute
+- Jambe droite
 - Coupe classique
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})

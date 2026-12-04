@@ -28,11 +28,11 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Conçu et fabriqué en allemagne
 - Répertoire jusquà 400 contacts
-- Connection au PC via micro USB
+- Conçu et fabriqué en allemagne
 - L’utilisation de ce produit est uniquement compatible en France
 - Ecran couleur rétroéclairé 2, 4 avec interface moderne
+- Connection au PC via micro USB
 - Finitions haut de gamme
 
 [🛒 Achète-le!!]({{< param buyurl >}})

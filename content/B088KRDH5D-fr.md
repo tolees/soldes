@@ -28,8 +28,8 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Poids : 6 g - Dimensions : 64 x 19 x 7 mm
 - Taux de transfert : lecture : jusquà 28,00 Mo/s (187x), écriture : jusquà 6,50 Mo/s (43x)
+- Poids : 6 g - Dimensions : 64 x 19 x 7 mm
 - Matériau : plastique
 
 [🛒 Achète-le!!]({{< param buyurl >}})

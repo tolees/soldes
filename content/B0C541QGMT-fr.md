@@ -29,8 +29,8 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 ℹ️:
 
 - Fermeture à lacets
-- Doublure textile
 - Chaussant standard
+- Doublure textile
 - Semelle intermédiaire à amorti
 - Tige en suède
 

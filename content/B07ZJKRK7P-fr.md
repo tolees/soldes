@@ -28,12 +28,12 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- 100 % coton
+- Poignets côtelés
 - Logo imprimé sur la poche latérale
 - Taille élastique
-- Coupe : standard
 - Doux et confortable
-- Poignets côtelés
+- Coupe : standard
+- 100 % coton
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B07ZJKRK7P{{</world>}}

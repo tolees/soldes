@@ -29,9 +29,9 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 ℹ️:
 
 - Refroidissement complet : Dissipateur PCH et Fan Xpert 2+
-- 5X Protection III : Plusieurs protections matérielles pour une protection complète
-- ASUS Control Center Express (ACCE) pour une gestion simplifiée des terminaux informatiques
 - Socket Intel LGA 1700 : Prêt à accueillir les processeurs Intel de 12e gén
+- ASUS Control Center Express (ACCE) pour une gestion simplifiée des terminaux informatiques
+- 5X Protection III : Plusieurs protections matérielles pour une protection complète
 - Connectivité accélérée : Slot M.2 32 Gb/s, Ethernet 1 Gb Realtek et USB 3.2 Gen 1
 
 [🛒 Achète-le!!]({{< param buyurl >}})

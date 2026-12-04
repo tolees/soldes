@@ -28,8 +28,8 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- semelle de randonnée robuste
 - très bon amortissement
+- semelle de randonnée robuste
 - étanche
 - respirant
 - Chaussure de randonnée pour les excursions dune journée

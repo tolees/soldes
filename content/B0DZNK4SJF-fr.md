@@ -28,12 +28,12 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Argile neutre. Très douce, elle reminéralise la peau en douceur
-- Texture pte onctueuse
 - Les informations ci-dessous sappliquent à chaque unité du pack
-- Gommage à largile blanche
-- Volume du colis: 0.1 litres
 - Poids du colis: 0.105 kilogrammes
+- Volume du colis: 0.1 litres
+- Texture pte onctueuse
+- Argile neutre. Très douce, elle reminéralise la peau en douceur
+- Gommage à largile blanche
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})
 {{<world>}}B0DZNK4SJF{{</world>}}

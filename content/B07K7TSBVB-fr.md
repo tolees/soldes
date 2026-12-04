@@ -28,9 +28,9 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Remplissage pratique par le haut
-- Rosette Ø 50 mm
 - Récipient en plastique 300ml
+- Rosette Ø 50 mm
+- Remplissage pratique par le haut
 - Trou de montage Ø 35 mm
 
 [🛒 Achète-le!!]({{< param buyurl >}})

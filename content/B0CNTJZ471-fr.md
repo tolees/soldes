@@ -28,8 +28,8 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Contre-talon marron contrasté
 - Choix idéal avec un jean et un blazer
+- Contre-talon marron contrasté
 - Avec des lignes simples
 
 [🛒 Achète-le!!]({{< param buyurl >}})

@@ -28,10 +28,10 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Très compact, facile à transporter et à ranger
 - poids: 1.93 kilograms
-- Couchage floqué pour un confort optimal
 - Structure Fiber-Tech : plus solide, plus léger, plus confortable
+- Couchage floqué pour un confort optimal
+- Très compact, facile à transporter et à ranger
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B07XQH7RMY{{</world>}}

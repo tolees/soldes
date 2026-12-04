@@ -29,10 +29,10 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 ℹ️:
 
 - - Couleur de la Boîte: Or
-- - Verre: Acrylique
 - Boîtier
-- - Forme de la Boîtier: Rectangulaire
 - - Matérial de la Boîtier: Resine
+- - Verre: Acrylique
+- - Forme de la Boîtier: Rectangulaire
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})
 {{<world>}}B0C15QZ46R{{</world>}}

@@ -28,10 +28,10 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Référence : S8315919
-- Couleur : multicolore
 - Lattafa Khamrah Qahwa Eau de parfum 100 ml
 - Dimensions : 6,74 x 13,67 x 7,75 cm
+- Référence : S8315919
+- Couleur : multicolore
 - Si vous voulez la qualité au meilleur prix, ne cherchez plus !
 
 [🛒 Achète-le!!]({{< param buyurl >}})

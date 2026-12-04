@@ -28,15 +28,15 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- CLIMACOOL.
-- 100 % polyester (71 % recyclé).
-- Construction Twistknit.
-- Technologie Freshrite Polygiene qui régule les odeurs.
-- Contient au moins 70 % de matériaux recyclés et renouvelables.
-- Facteur de protection contre les ultraviolets (UPF).
-- Goussets sous les bras.
 - Coupe standard.
+- Goussets sous les bras.
+- 100 % polyester (71 % recyclé).
+- Facteur de protection contre les ultraviolets (UPF).
+- CLIMACOOL.
+- Contient au moins 70 % de matériaux recyclés et renouvelables.
 - Petit col avec demi-zip.
+- Technologie Freshrite Polygiene qui régule les odeurs.
+- Construction Twistknit.
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})
 {{<world>}}B0CZ9JV2SX{{</world>}}

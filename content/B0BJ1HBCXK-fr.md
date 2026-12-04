@@ -28,16 +28,16 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Contrôle gestuel : Il vous suivra partout avec le simple geste de votre main.
-- Adapté pour les enfants et pour l’apprentissage des cascades et des loopings.
+- Maintien de laltitude !
 - Durable : grille de protection qui assure sécurité et robustesse.
+- Facile à utiliser et contrôlable sans télécommande grâce à son détecteur de mouvement.
+- Adapté pour les enfants et pour l’apprentissage des cascades et des loopings.
+- Rechargeable avec câble USB inclus. Temps de charge : 45 minutes / Autonomie : 5 minutes.
 - Effets lumineux !
+- Contrôle gestuel : Il vous suivra partout avec le simple geste de votre main.
+- Le tout premier drone à induction Lexibook volant jusqu’à 5km/h (3 miles).
 - Peut être utilisé à l’intérieur comme à l’extérieur.
 - Utilisation facile et adaptée aux enfants.
-- Facile à utiliser et contrôlable sans télécommande grâce à son détecteur de mouvement.
-- Maintien de laltitude !
-- Rechargeable avec câble USB inclus. Temps de charge : 45 minutes / Autonomie : 5 minutes.
-- Le tout premier drone à induction Lexibook volant jusqu’à 5km/h (3 miles).
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B0BJ1HBCXK{{</world>}}

@@ -28,8 +28,8 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Pointe acrylique moyenne de 2mm résistante
 - Couleurs vives
+- Pointe acrylique moyenne de 2mm résistante
 - Feutre décriture et de dessin
 - Encre grise, soluble à leau
 

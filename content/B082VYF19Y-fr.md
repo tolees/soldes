@@ -29,8 +29,8 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 ℹ️:
 
 - Crazy Horse est un cuir lourd avec un aspect résistant et usé donnant une finition pré-appréciée sans le travail acharné.
-- Nom du style : bottes en dentelle
 - Inspiré par Dr. Martens Iconic 1460
+- Nom du style : bottes en dentelle
 - Construit avec lADN Dr. Martens Core : bords rainurés, boucle de talon AirWair et coutures visibles
 
 [🛒 Achète-le!!]({{< param buyurl >}})

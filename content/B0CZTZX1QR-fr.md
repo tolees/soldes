@@ -28,14 +28,14 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Bords-côtes aux poignets et à la base.
-- 70 % coton, 30 % polyester (recyclé).
 - Poche kangourou.
-- Emmanchures tombantes.
-- Capuche réglable par cordon de serrage.
 - Pan arrière légèrement plus court.
-- Coupe standard.
+- Bords-côtes aux poignets et à la base.
 - Contient au moins 70 % de matériaux recyclés et renouvelables.
+- 70 % coton, 30 % polyester (recyclé).
+- Emmanchures tombantes.
+- Coupe standard.
+- Capuche réglable par cordon de serrage.
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B0CZTZX1QR{{</world>}}

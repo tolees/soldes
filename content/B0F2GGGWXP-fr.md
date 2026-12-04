@@ -28,9 +28,9 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Lacets
 - Semelle intermédiaire DREAMSTRIKE+
 - Semelle de propreté en textile
+- Lacets
 - Chaussant standard
 - Textile upper
 

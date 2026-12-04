@@ -28,10 +28,10 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Corps et couvercle en acier inoxydable
-- 0–99 heures Minuterie
 - Détection de faible niveau deau alarme
+- 0–99 heures Minuterie
 - Écran LCD
+- Corps et couvercle en acier inoxydable
 - Contrôle de la température à 0,5 °C
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})

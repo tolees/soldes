@@ -28,14 +28,14 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Fermeture à lacets.
-- Doublure textile.
-- Semelle extérieure en TPU.
-- Semelle intermédiaire Cloudfoam.
 - Drop semelle intermédiaire : 6 mm (talon 35 mm / avant-pied 29 mm).
-- Poids : 319 g (pointure 42 2/3).
-- Chaussant standard.
+- Doublure textile.
 - Tige textile.
+- Poids : 319 g (pointure 42 2/3).
+- Semelle intermédiaire Cloudfoam.
+- Chaussant standard.
+- Semelle extérieure en TPU.
+- Fermeture à lacets.
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B0CKXTF8N7{{</world>}}

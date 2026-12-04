@@ -1,25 +1,25 @@
 ---
 layout: post
-title: 'Corsair Vengeance RGB RS 16 Go 2 x 8 Go mémoire de bureau DDR4 3200 MHz C16 éclairage RVB dynamique temps de réponse serrés compatible avec les séries Intel et AMD 300/400/500 noir'
-date: 2026-03-20 11:42:57
+title: 'Corsair Vengeance RGB RS 16Go 2x8Go DDR4 Jusqu à 3200MHz C16 Mémoire de Bureau Éclairage RGB Dynamique Temps de Réponse Serrés Compatible avec Intel & AMD 300/400/500 Series Noir'
+date: 2026-12-03 19:44:02
 image: 'https://m.media-amazon.com/images/I/21A1Trhgf3L._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
 author: 'tole.es'
-slug: 'B09C5V7M9X-fr Corsair Vengeance RGB RS 16 Go 2 x 8 Go mémoire de bureau...'
+slug: 'B09C5V7M9X-fr Corsair Vengeance RGB RS 16Go 2x8Go DDR4 Jusqu à 3200MHz...'
 sku: 'B09C5V7M9X-fr'
 tags: [ '🇫🇷', ]
-actualPrice: 141.99 EUR
+actualPrice: 160.96 EUR
 currency: EUR
-price: 141.99
-comparePrice: 210.99 EUR
-prodname: 'Corsair Vengeance RGB RS 16 Go 2 x 8 Go mémoire de bureau DDR4 3200 MHz C16 éclairage RVB dynamique temps de réponse serrés compatible avec les séries Intel et AMD 300/400/500 noir'
+price: 160.96
+comparePrice: 234.99 EUR
+prodname: 'Corsair Vengeance RGB RS 16Go 2x8Go DDR4 Jusqu à 3200MHz C16 Mémoire de Bureau Éclairage RGB Dynamique Temps de Réponse Serrés Compatible avec Intel & AMD 300/400/500 Series Noir'
 country: 'fr'
 flag: '🇫🇷'
 brand: ''
 buyurl: 'https://www.amazon.fr/dp/B09C5V7M9X/?tag=tolees0d-21'
-descuento: '32.70'
-average: '82.29'
+descuento: '31.50'
+average: '99.772222222222226'
 ---
 
 C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
@@ -28,10 +28,6 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Cliquez-ici pour vous assurer de la compatibilité de ce produit avec votre modèle
-- Créez et personnalisez Choisissez parmi des dizaines de profils déclairage prédéfinis ou créez-les selon votre style à laide du logiciel CORSAIR ICUE ;
-- Éclairage RVB dynamique Faites ressortir votre installation avec un éclairage RVB dynamique créé par six LED RGB réglables individuellement intégrées dans une barre lumineuse panoramique ;
-- Compatibilité : Intel série 300, série Intel 400, série Intel 500, série Intel 600, série AMD 300, série AMD 400, série AMD 500 ;
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B09C5V7M9X{{</world>}}

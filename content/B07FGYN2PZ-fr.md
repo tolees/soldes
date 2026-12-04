@@ -28,8 +28,8 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Tissu résistant à leau
 - Poche poitrine zippée
+- Tissu résistant à leau
 - Capuche amovible, ajustable
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})

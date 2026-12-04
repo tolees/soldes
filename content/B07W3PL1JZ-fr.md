@@ -28,11 +28,11 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
+- Forme du talon : plat
 - Doublure : doublure froide
-- Matériau extérieur : cuir
 - Matériau intérieur : textile
 - Largeur de la chaussure : large
-- Forme du talon : plat
+- Matériau extérieur : cuir
 - Fermeture : synthétique
 
 [🛒 Achète-le!!]({{< param buyurl >}})

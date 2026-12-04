@@ -28,11 +28,11 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Dessus à double couture pour plus de durabilité
-- Vans Marque Sidestripe
 - Style de plateforme
-- Semelle extérieure gaufrée originale
+- Vans Marque Sidestripe
+- Dessus à double couture pour plus de durabilité
 - Construction vulcanisée
+- Semelle extérieure gaufrée originale
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B07BN1TYBG{{</world>}}

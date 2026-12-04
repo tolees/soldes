@@ -28,11 +28,11 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
+- Col: Rond
+- Manche : Longue
+- Imprimé floral
 - Coupe : Regular
 - Couleur : Multicolore
-- Col: Rond
-- Imprimé floral
-- Manche : Longue
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B0FGJP3LQF{{</world>}}

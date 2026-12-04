@@ -28,11 +28,11 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Petit logo brodé sur la poitrine
-- Veste tendance de Lonsdale
-- Doublure intérieure contrastée
-- Coupe moulante (slim fit)
 - Fabriqué en coton et polyester pur
+- Veste tendance de Lonsdale
+- Petit logo brodé sur la poitrine
+- Coupe moulante (slim fit)
+- Doublure intérieure contrastée
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B0B7GXSBV5{{</world>}}

@@ -28,11 +28,11 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Matière : Synthétique, Textile
-- Pointure : 44 EU
 - Genre : Unisexe
-- Age : Adulte
+- Matière : Synthétique, Textile
 - Fermeture : Lacets
+- Pointure : 44 EU
+- Age : Adulte
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B0CD3B8F75{{</world>}}

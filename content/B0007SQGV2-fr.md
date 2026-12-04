@@ -28,16 +28,16 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
+- Caractéristiques: Contrôle du flux, Fonction duplex intégral, Auto Uplink, stockage et retransmission
+- Protocole de liaison de données: Ethernet, Fast Ethernet, Gigabit Ethernet
+- Description du produit: D-Link DGS 1016D - Commutateur 16 Ports Gigabit
 - Alimentation: CA 120/230 V (50/60 Hz)
+- Mode de communication: Semi-duplex, duplex intégral
 - Dimensions (LxPxH): 28 x 18 x 4.4 cm / Poids: 1.7 kg
 - Nombre de ports: 16 x Ethernet 10Base-T, Ethernet 100Base-TX, Ethernet 1000Base-T
-- Mode de communication: Semi-duplex, duplex intégral
-- Conformité aux normes: IEEE 802.3, IEEE 802.3U, IEEE 802.3ab, IEEE 802.3x
 - Débit de transfert de données: 1 Gbits/s
-- Protocole de liaison de données: Ethernet, Fast Ethernet, Gigabit Ethernet
+- Conformité aux normes: IEEE 802.3, IEEE 802.3U, IEEE 802.3ab, IEEE 802.3x
 - Garantie constructeur: 2 ans
-- Caractéristiques: Contrôle du flux, Fonction duplex intégral, Auto Uplink, stockage et retransmission
-- Description du produit: D-Link DGS 1016D - Commutateur 16 Ports Gigabit
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})
 {{<world>}}B0007SQGV2{{</world>}}

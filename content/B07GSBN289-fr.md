@@ -28,11 +28,11 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
+- Tenue Niveau 4.
+- spray de finition cheveux
 - fixation extra forte
 - Contrôle total pour un fini impeccable.
 - Fournit une protection contre lhumidité, les UV et la chaleur.
-- Tenue Niveau 4.
-- spray de finition cheveux
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B07GSBN289{{</world>}}

@@ -28,8 +28,8 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Nike Mercurial Lite Soccer Shin Guards
 - Manches anatomiques et extensibles pour une meilleure protection
+- Nike Mercurial Lite Soccer Shin Guards
 - Confort exceptionnel
 - Amorti EVA
 - Nike Logo

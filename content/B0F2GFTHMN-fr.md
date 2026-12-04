@@ -30,9 +30,9 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 - Lacets.
 - Chaussant standard.
-- Semelle intermédiaire en EVA.
-- Semelle de propreté en textile.
 - Tige en textile et matière synthétique.
+- Semelle de propreté en textile.
+- Semelle intermédiaire en EVA.
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})
 {{<world>}}B0F2GFTHMN{{</world>}}

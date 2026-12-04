@@ -28,11 +28,11 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
+- Séchage rapide
+- Détection de pause
 - Mode protection du cuir chevelu
 - Protection contre les dommages causés par la chaleur
 - Apprentissage de la fixation
-- Détection de pause
-- Séchage rapide
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})
 {{<world>}}B0FR4YP2GP{{</world>}}

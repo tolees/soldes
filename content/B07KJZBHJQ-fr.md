@@ -28,10 +28,10 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Dessus: Cuir-Synthétique/PU
+- Semelle intérieure: Synthétique
 - Doublure: Synthétique
 - Matériau de semelle: Caoutchouc
-- Semelle intérieure: Synthétique
+- Dessus: Cuir-Synthétique/PU
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B07KJZBHJQ{{</world>}}

@@ -28,8 +28,8 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Semelle intérieure Ortholite pour le rembourrage et la respirabilité
 - Certificat du groupe Leather Working Group
+- Semelle intérieure Ortholite pour le rembourrage et la respirabilité
 - Semelle extérieure en EVA pour un poids léger
 
 [🛒 Achète-le!!]({{< param buyurl >}})

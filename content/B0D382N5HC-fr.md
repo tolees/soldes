@@ -29,9 +29,9 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 ℹ️:
 
 - Semelle supérieure offrant un excellent niveau de confort anatomique
-- Semelle intermédiaire avec rembourrage EVA double densité
 - Tige basse en cuir durable, libérant la cheville
 - Semelle Vibram MULAZ dédiée à lalpinisme, précise et accrocheuse
+- Semelle intermédiaire avec rembourrage EVA double densité
 - Protection en caoutchouc
 
 [🛒 Achète-le!!]({{< param buyurl >}})

@@ -28,8 +28,8 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Connectez-vous rapidement et facilement grâce au pop-up Easy Pairing
 - Conception ergonomique et compacte
+- Connectez-vous rapidement et facilement grâce au pop-up Easy Pairing
 - Haute réactivité et contrôle précis de la souris
 
 [🛒 Achète-le!!]({{< param buyurl >}})

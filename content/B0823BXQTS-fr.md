@@ -28,9 +28,9 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Refroidit jusqu’à 25 ºC en dessous de la température ambiante et chauffe jusqu’à +65 ºC
-- Glacière pratique 12 V DC et 230 V AC
 - Ventilateur inusable
+- Glacière pratique 12 V DC et 230 V AC
+- Refroidit jusqu’à 25 ºC en dessous de la température ambiante et chauffe jusqu’à +65 ºC
 - Ventilation intérieure dynamique
 
 [🛒 Achète-le!!]({{< param buyurl >}})

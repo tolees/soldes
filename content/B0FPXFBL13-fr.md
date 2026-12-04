@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'LEGO Editions Lionel Messi – Best of 43011 | Jouet pour enfant dès 10 ans minifigurine collector 3D décoration de chambre jeu de football idée cadeau 500 pièces'
-date: 2026-12-02 14:38:34
+date: 2026-12-03 15:00:29
 image: 'https://m.media-amazon.com/images/I/51d0gR8xHqL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇫🇷'
 brand: ''
 buyurl: 'https://www.amazon.fr/dp/B0FPXFBL13/?tag=tolees0d-21'
 descuento: '33.64'
-average: '19.946024096385685'
+average: '19.945476190476331'
 ---
 
 C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:

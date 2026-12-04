@@ -28,13 +28,13 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Largeur: 14 cm
+- Description du produit: Nikon PROSTAFF 5 10x50
 - Poids: 815g
 - <b>Description du produit</b>: Nikon PROSTAFF 5 10x50
-- Profondeur: 18,7 cm
-- <b>Largeur</b>: 14 cm
 - <b>Poids</b>: 815g
-- Description du produit: Nikon PROSTAFF 5 10x50
+- Largeur: 14 cm
+- <b>Largeur</b>: 14 cm
+- Profondeur: 18,7 cm
 - <b>Profondeur</b>: 18,7 cm
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})

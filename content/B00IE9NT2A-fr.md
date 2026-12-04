@@ -28,12 +28,12 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- GROHE StarLight Chrome éclatant et durable
-- Levier de commande métallique
-- Inverseur automatique pour 2 sorties
 - Saillie (en mm) : 166
 - Montage mural apparent
+- GROHE StarLight Chrome éclatant et durable
+- Levier de commande métallique
 - GROHE Longlife cartouche en céramique 46 mm
+- Inverseur automatique pour 2 sorties
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})
 {{<world>}}B00IE9NT2A{{</world>}}

@@ -28,11 +28,11 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
+- Isolation de 200 g
+- Bouchon antigel en feutre collé de 2,5 mm
+- Dessus en daim imperméable et textile. Construction imperméable à coutures scellées. Doublure textile. Les lacets ne sont pas étanches.
 - Semelle intérieure amovible en EVA. Dessus en textile
 - Coque en caoutchouc thermique imperméable moulé par injection
-- Isolation de 200 g
-- Dessus en daim imperméable et textile. Construction imperméable à coutures scellées. Doublure textile. Les lacets ne sont pas étanches.
-- Bouchon antigel en feutre collé de 2,5 mm
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B0CLSF2G93{{</world>}}

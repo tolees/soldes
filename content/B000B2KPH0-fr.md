@@ -30,9 +30,9 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 - Délais de livraison : 48h à 72H
 - Blanc
-- Réf : M7650_36
 - Matière(s) : - Type de baskets : Montantes
 - Type de fermeture : Lacet
+- Réf : M7650_36
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})
 {{<world>}}B000B2KPH0{{</world>}}

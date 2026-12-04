@@ -28,12 +28,12 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Lacets
-- Semelle de propreté en textile
-- Semelle de propreté en textile
 - Jolis détails au niveau de la couture
-- Tige en cuir et matière synthétique
+- Semelle de propreté en textile
+- Semelle de propreté en textile
+- Lacets
 - Design de talon enveloppant
+- Tige en cuir et matière synthétique
 - Chaussant standard
 
 [🛒 Achète-le!!]({{< param buyurl >}})

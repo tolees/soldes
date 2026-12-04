@@ -28,8 +28,8 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Marque: Warner Bros. Entertainment France
 - Type de produit: PHYSICAL MOVIE
+- Marque: Warner Bros. Entertainment France
 - Matrix - Coffret 4 Films DVD
 
 [🛒 Achète-le!!]({{< param buyurl >}})

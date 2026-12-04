@@ -28,13 +28,13 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Doublure en maille pour le confort
-- Construction double couche
-- Longueur hanches
-- Poches poitrine zippées
-- Extérieur : 100 % polyester Intérieur : 100 % polyuréthane
-- Col confortable avec doublure polaire Polartec
 - Imperméable, coupe-vent et respirant
+- Doublure en maille pour le confort
+- Col confortable avec doublure polaire Polartec
+- Longueur hanches
+- Construction double couche
+- Extérieur : 100 % polyester Intérieur : 100 % polyuréthane
+- Poches poitrine zippées
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B01N0PW6X5{{</world>}}

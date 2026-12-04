@@ -28,8 +28,8 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Comprend : 7 personnages de hibou
 - Design : couleurs vives stimulent le développement cognitif
+- Comprend : 7 personnages de hibou
 - Caractéristiques : tenues interchangeables, bras et jambes mobiles
 
 [🛒 Achète-le!!]({{< param buyurl >}})

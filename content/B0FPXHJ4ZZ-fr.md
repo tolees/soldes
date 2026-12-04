@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'LEGO Minecraft L’Aventure de la première Nuit 21593 | Jouet pour enfant dès 8 ans jeu interactif 7 figurines Alex Creeper squelette loup de bois cadeau gaming 301 pièces'
-date: 2026-12-02 10:21:45
+date: 2026-12-03 10:49:29
 image: 'https://m.media-amazon.com/images/I/51yxUNLE2fL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇫🇷'
 brand: ''
 buyurl: 'https://www.amazon.fr/dp/B0FPXHJ4ZZ/?tag=tolees0d-21'
 descuento: '33.34'
-average: '19.804137931034607'
+average: '19.808314606741696'
 ---
 
 Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:

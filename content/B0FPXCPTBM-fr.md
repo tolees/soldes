@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'LEGO Ninjago 15e anniversaire : Collection des personnages Ninjas 71866 | Jouet pour ado dès 14 ans 8 minifigurines collector porte de monastère sabres cadeau d’anniversaire 447 pièces'
-date: 2026-12-01 22:42:35
+date: 2026-12-03 10:55:26
 image: 'https://m.media-amazon.com/images/I/51q8a7N8ExL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇫🇷'
 brand: ''
 buyurl: 'https://www.amazon.fr/dp/B0FPXCPTBM/?tag=tolees0d-21'
 descuento: '32.51'
-average: '27.084736842105162'
+average: '27.082307692307595'
 ---
 
 Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:

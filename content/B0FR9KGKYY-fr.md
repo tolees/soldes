@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'LEGO Editions Lionel Messi – Légende du foot 43015 | Jouet pour enfant dès 12 ans décoration DIY de chambre figurine 3D à exposer jeu de football idée cadeau 958 pièces'
-date: 2026-12-01 22:41:07
+date: 2026-12-03 10:53:34
 image: 'https://m.media-amazon.com/images/I/41omwdsG1iL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇫🇷'
 brand: ''
 buyurl: 'https://www.amazon.fr/dp/B0FR9KGKYY/?tag=tolees0d-21'
 descuento: '47.51'
-average: '42.001632653061215'
+average: '42.001176470588227'
 ---
 
 C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:

@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'LEGO Star Wars Le speeder bike du Mandalorien et Grogu 75436 | Jouet pour enfant dès 6 ans figurine de Grogu et minifigurine de Din Djarin blaster cadeau d’anniversaire 58 pièces'
-date: 2026-12-02 14:38:21
+date: 2026-12-03 15:00:09
 image: 'https://m.media-amazon.com/images/I/51zEd7QitOL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇫🇷'
 brand: ''
 buyurl: 'https://www.amazon.fr/dp/B0FPXDPG9R/?tag=tolees0d-21'
 descuento: '36.04'
-average: '6.4128000000000078'
+average: '6.4119230769230846'
 ---
 
 C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:

@@ -28,8 +28,8 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Moyen
 - Talon bloc
+- Moyen
 - Cuir
 - Synthétique
 

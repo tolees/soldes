@@ -29,10 +29,10 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 ℹ️:
 
 - Funko Pop! présentant les caractéristiques suivantes:
+- Animation, Chats, Merchandising Pop Culture, Séries TV
+- Un véritable attrape-loeil pour chez vous!
 - Mesures: Taille standard
 - Figurine de collection || Marchandises fun et de fans || Motif: Uni
-- Un véritable attrape-loeil pour chez vous!
-- Animation, Chats, Merchandising Pop Culture, Séries TV
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B0CYCKVJ55{{</world>}}

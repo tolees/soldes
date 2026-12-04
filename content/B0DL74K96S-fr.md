@@ -28,13 +28,13 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
+- Semelle intermédiaire aux 3/4 en EVA.
+- Tige en matière synthétique.
 - Languette en mesh.
 - Sans lacets.
-- Tige en matière synthétique.
-- Semelle intermédiaire aux 3/4 en EVA.
+- Semelle extérieure en caoutchouc.
 - Chaussant standard.
 - Languette en mesh.
-- Semelle extérieure en caoutchouc.
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})
 {{<world>}}B0DL74K96S{{</world>}}

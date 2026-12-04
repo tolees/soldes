@@ -28,10 +28,10 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Sac à dos dordinateur
-- Type de sangle : bandoulière
 - Niveau de résistance à leau : non résistant à leau
 - Compartiment de rangement séparé pour ordinateur portable.
+- Sac à dos dordinateur
+- Type de sangle : bandoulière
 - Poids de larticle : 648 g
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})

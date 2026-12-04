@@ -29,9 +29,9 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 ℹ️:
 
 - - Network Technology: GSM / HSPA / LTE
-- - Type: Smartphone
-- - Sim-type: Nano-SIM
 - - Weight: 188.8 g
+- - Sim-type: Nano-SIM
+- - Type: Smartphone
 - - Dimensions: 165.7 x 76 x 8.2 mm
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})

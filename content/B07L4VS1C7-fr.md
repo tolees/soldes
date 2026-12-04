@@ -28,9 +28,9 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
+- Soutien maximal
 - Enfilage, retrait faciles
 - Antidérapant
-- Soutien maximal
 - Amorti réactif
 
 [🛒 Achète-le!!]({{< param buyurl >}})

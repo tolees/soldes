@@ -28,9 +28,9 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
+- Col chemise
 - Patte de boutonnage 1/4
 - Composition : 100 % coton
-- Col chemise
 - Manches courtes
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})

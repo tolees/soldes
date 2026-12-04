@@ -28,10 +28,10 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Piel transpirable
-- Cojín suave
-- Aspecto y tacto clásicos
 - Flexibles
+- Piel transpirable
+- Aspecto y tacto clásicos
+- Cojín suave
 - Alta calidad
 
 [🛒 Achète-le!!]({{< param buyurl >}})

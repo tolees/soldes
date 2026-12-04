@@ -28,9 +28,9 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
+- Équipé dun bouchon de ventilation
 - Jerrican très solide et robuste avec robinet
 - Les informations ci-dessous sappliquent à chaque unité du pack
-- Équipé dun bouchon de ventilation
 - Le jerrican est pourvu dune anse solide
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})

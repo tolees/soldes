@@ -28,11 +28,11 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Semelle intermédiaire en EVA.
-- Tige textile avec bout renforcé.
 - Fermeture à lacets.
-- Chaussant standard.
 - RAIN.RDY.
+- Tige textile avec bout renforcé.
+- Semelle intermédiaire en EVA.
+- Chaussant standard.
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})
 {{<world>}}B0CKXRTH8Z{{</world>}}

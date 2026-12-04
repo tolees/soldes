@@ -28,11 +28,11 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Semelle extérieure flexible
 - Rembourrage sous la semelle intérieure
-- Anti-stress
-- Semelle extérieure légère
 - Élastique
+- Anti-stress
+- Semelle extérieure flexible
+- Semelle extérieure légère
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B07LBKSRYG{{</world>}}

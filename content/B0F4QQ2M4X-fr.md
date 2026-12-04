@@ -28,8 +28,8 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Ourlet et poignets côtelés
 - Drapeau Tommy brodé sur la poitrine
+- Ourlet et poignets côtelés
 - Mélange de coton polaire
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})

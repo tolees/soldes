@@ -29,10 +29,10 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 ℹ️:
 
 - Appliquez dabord la couleur avec des pigments mats et une fois séché, appliquez lhydratant rehausseur de couleur
-- Rouge à lèvres longue durée pour un résultat mat intact 24 heures
-- Sa texture liquide enrichie en acide hyaluronique se fixe sur vos lèvres sans tcher ou se fissurer
 - Résistance absolue pour des lèvres hydratées et confortables, sans retouches
+- Rouge à lèvres longue durée pour un résultat mat intact 24 heures
 - Couleur permanente jusquà 24 heures disponible en 22 tons
+- Sa texture liquide enrichie en acide hyaluronique se fixe sur vos lèvres sans tcher ou se fissurer
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B019WBKMRS{{</world>}}

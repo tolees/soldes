@@ -28,12 +28,12 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Semelle extérieure en caoutchouc vulcanisé.
 - Fermeture à lacets.
-- Semelle intermédiaire à amorti.
-- Tige en suède.
 - Doublure textile.
 - Chaussant standard.
+- Semelle intermédiaire à amorti.
+- Semelle extérieure en caoutchouc vulcanisé.
+- Tige en suède.
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B0C59BZ13H{{</world>}}

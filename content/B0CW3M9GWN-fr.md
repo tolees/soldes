@@ -28,9 +28,9 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
+- Set de 4 surligneurs aux couleurs pastel, avec un capuchon en forme de lapin Mr. Wonderful, ce qui leur apporte une touche doriginalité.
 - Lot de 4 surligneurs dans des tons pastels
 - Avec casquette en forme de lapin Mr. Très beau à la fin. Idéal comme cadeau
-- Set de 4 surligneurs aux couleurs pastel, avec un capuchon en forme de lapin Mr. Wonderful, ce qui leur apporte une touche doriginalité.
 - Couleurs des surligneurs : bleu, rose, jaune et menthe.
 
 [🛒 Achète-le!!]({{< param buyurl >}})

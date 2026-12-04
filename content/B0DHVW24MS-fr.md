@@ -28,11 +28,11 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
+- Doublure textile
 - Amorti Adiprene+
+- Semelle extérieure en caoutchouc
 - Tige en suède et textile
 - Fermeture à lacets
-- Semelle extérieure en caoutchouc
-- Doublure textile
 - Chaussant standard
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})

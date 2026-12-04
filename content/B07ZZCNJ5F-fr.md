@@ -28,12 +28,12 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Capacité de rangement de 39 l
 - Élégant caisson extérieur en aluminium
+- Poignées latérales rabattables pour un transport facile
 - Accueille des bouteilles de 1,5 l en position verticale
 - Utilisation en voiture ou à l’intérieur grâce à son système à double tension (12/230 V)
 - Compartiment pour câbles dans le couvercle
-- Poignées latérales rabattables pour un transport facile
+- Capacité de rangement de 39 l
 - Technologie de refroidissement thermoélectrique efficace
 
 [🛒 Achète-le!!]({{< param buyurl >}})

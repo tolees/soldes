@@ -28,13 +28,13 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
+- Chaussant standard.
 - Doublure textile.
-- Semelle extérieure en caoutchouc.
 - Fermeture à lacets.
-- Bout renforcé.
 - Doublure textile.
 - Tige en cuir.
-- Chaussant standard.
+- Bout renforcé.
+- Semelle extérieure en caoutchouc.
 - Contient au moins 20 % de matériaux recyclés.
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})

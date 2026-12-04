@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'LEGO Marvel Les Quatre Fantastiques H.E.R.B.I.E. 76339 | Jouet pour enfant dès 10 ans figurine collector robot jouet déco de chambre ou bureau cadeau d’anniversaire 747 pièces'
-date: 2026-12-01 22:41:20
+date: 2026-12-03 10:53:46
 image: 'https://m.media-amazon.com/images/I/41LbWzVGCQL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇫🇷'
 brand: ''
 buyurl: 'https://www.amazon.fr/dp/B0GGSL87HR/?tag=tolees0d-21'
 descuento: '42.86'
-average: '43.555200000000006'
+average: '43.418076923076932'
 ---
 
 C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:

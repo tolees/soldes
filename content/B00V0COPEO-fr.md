@@ -28,14 +28,14 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Nombre de fonctions déclairage: 1
-- Type de protec. (Code IP): IP67
-- Type de lampe: LED
-- Couleur du carter: noir
-- Fonctions déclairage: 1 - avec feu de brouillard arrière
-- Marque de conformité: E9 1158, ECE
-- Diamètre [mm]: 95
 - Ø: 95mm - Longueur: 43mm - Hauteur: 36mm - Type de lampe: LED - Nombre des LEDs: 17
+- Couleur du carter: noir
+- Type de lampe: LED
+- Marque de conformité: E9 1158, ECE
+- Type de protec. (Code IP): IP67
+- Diamètre [mm]: 95
+- Fonctions déclairage: 1 - avec feu de brouillard arrière
+- Nombre de fonctions déclairage: 1
 - Type de fixation: pour fixation à lhorizontale
 - Nombre des LEDs: 17
 

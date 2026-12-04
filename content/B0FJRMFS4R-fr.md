@@ -28,11 +28,11 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Style chino classique
-- Fermeture par bouton et zip
-- Poches dos passepoilées avec fermeture à bouton
 - Taille mi-haute
 - Modèle plissé sur le devant
+- Poches dos passepoilées avec fermeture à bouton
+- Fermeture par bouton et zip
+- Style chino classique
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})
 {{<world>}}B0FJRMFS4R{{</world>}}

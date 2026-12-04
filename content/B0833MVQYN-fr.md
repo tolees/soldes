@@ -28,11 +28,11 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Système de laçage classique
-- Semelle en EVA pour un meilleur amorti
-- Technologie vulcanisée DC IMPACT-I
-- Empeigne en textile spécifique
 - Logo étoile DC
+- Empeigne en textile spécifique
+- Système de laçage classique
+- Technologie vulcanisée DC IMPACT-I
+- Semelle en EVA pour un meilleur amorti
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B0833MVQYN{{</world>}}

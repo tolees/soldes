@@ -30,8 +30,8 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 - Imperméables et coupe-vent
 - Cape peut s’utiliser avec tous les porte-bébés BABYBJÖRN.
-- De 0 à 2 ans
 - Lavage en machine à 40 ° C
+- De 0 à 2 ans
 - Cest facile à mettre en place
 
 [🛒 Achète-le!!]({{< param buyurl >}})

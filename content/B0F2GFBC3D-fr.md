@@ -28,12 +28,12 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Tige en cuir et matière synthétique.
 - Fermeture à lacets.
-- Doublure textile.
+- Tige en cuir et matière synthétique.
 - Chaussant standard.
-- Empeigne perforée.
 - Semelle extérieure en caoutchouc.
+- Doublure textile.
+- Empeigne perforée.
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B0F2GFBC3D{{</world>}}

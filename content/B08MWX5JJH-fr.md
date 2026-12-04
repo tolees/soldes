@@ -28,10 +28,10 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Laçage Fast Lace et poche porte-lacets
 - Système de soutien à la cheville
-- Bande de roulement en TPR
 - Doublure intérieure en Lycra pour une sensation de douceur et de confort
+- Bande de roulement en TPR
+- Laçage Fast Lace et poche porte-lacets
 - Languette et montre en microfibre pour plus de confort sur le cou du pied
 
 [🛒 Achète-le!!]({{< param buyurl >}})

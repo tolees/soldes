@@ -29,10 +29,10 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 ℹ️:
 
 - Compatible avec les modèles Rider 550/500/450/420/410/400/42/40
-- Fourni avec un câble, un support et une fixation RAM
-- Permet dalimenter lappareil aussi bien sur les moteurs 12 V ou 24 V, pour partir sans attendre
-- Recharge aisée : le TomTom Rider se recharge pendant que vous roulez
 - À utiliser sur une autre moto ou pour remplacer une fixation égarée
+- Recharge aisée : le TomTom Rider se recharge pendant que vous roulez
+- Permet dalimenter lappareil aussi bien sur les moteurs 12 V ou 24 V, pour partir sans attendre
+- Fourni avec un câble, un support et une fixation RAM
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B00V5U7OEE{{</world>}}

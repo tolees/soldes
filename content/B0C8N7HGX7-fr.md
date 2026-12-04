@@ -28,10 +28,10 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Des niveaux tout beaux tout neufs, depuis Lutèce… jusqu’au bout du monde !
-- Astérix, Obélix et les villageois sont interrompus dans leurs occupations par larrivée précipitée de Goudurix, qui vient chercher de laide. Il révèle que son père, Océanonix, a été emprisonné pour un vol quil na pas commis
 - Des coups spéciaux pour nos 2 héros gaulois.
+- Astérix, Obélix et les villageois sont interrompus dans leurs occupations par larrivée précipitée de Goudurix, qui vient chercher de laide. Il révèle que son père, Océanonix, a été emprisonné pour un vol quil na pas commis
 - Un mode 2 joueurs en Coop’ locale.
+- Des niveaux tout beaux tout neufs, depuis Lutèce… jusqu’au bout du monde !
 - Une histoire originale avec des saynètes travaillées
 
 [🛒 Achète-le!!]({{< param buyurl >}})

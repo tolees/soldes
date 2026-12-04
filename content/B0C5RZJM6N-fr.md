@@ -28,11 +28,11 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Matière externe : toile 100 % polyester recyclé.
-- Zip sur toute la longueur.
 - Coupe slim.
-- Enduction déperlante sans PFC.
 - Achetez une taille plus petite
+- Enduction déperlante sans PFC.
+- Zip sur toute la longueur.
+- Matière externe : toile 100 % polyester recyclé.
 - Matelassage : 80 % duvet de canard, 20 % plumes.
 - Poches à boutons-pression le long des coutures latérales.
 

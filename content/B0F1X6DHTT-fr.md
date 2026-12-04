@@ -28,8 +28,8 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Chaussant standard
 - Semelle extérieure en caoutchouc
+- Chaussant standard
 - Semelle de propreté en textile
 - Tige en matière synthétique
 

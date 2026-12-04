@@ -28,9 +28,9 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- À porter en toute occasion
-- Le mélange parfait entre tendance et confort
 - Conçu pour améliorer la respirabilité
+- Le mélange parfait entre tendance et confort
+- À porter en toute occasion
 - Facile à nettoyer et à sécher
 
 [🛒 Achète-le!!]({{< param buyurl >}})

@@ -29,13 +29,13 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 ℹ️:
 
 - CLIMAPROOF
-- Semelle extérieure Traxion
-- Tige en textile et synthétique
 - Poids : 366,2 grammes (taille UK 8,5)
+- Semelle extérieure Traxion
 - Fermeture à lacets
 - Drop semelle intermédiaire : 10 mm (talon : 30 mm/avant-pied : 20 mm)
-- Coupe standard
+- Tige en textile et synthétique
 - Amorti LIGHTMOTION
+- Coupe standard
 - Semelle de propreté antimicrobienne Ortholite
 
 [🛒 Achète-le!!]({{< param buyurl >}})

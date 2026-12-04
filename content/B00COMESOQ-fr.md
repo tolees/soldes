@@ -28,11 +28,11 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
+- Idéal pour les domaines techniques et artistiques
+- Gradation fine des degrés de dureté
 - Crayons de la plus haute qualité
 - 6 degrés de dureté différents
-- Idéal pour les domaines techniques et artistiques
 - mine incassable
-- Gradation fine des degrés de dureté
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})
 {{<world>}}B00COMESOQ{{</world>}}

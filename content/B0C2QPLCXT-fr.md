@@ -28,13 +28,13 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Fermeture à lacets.
-- Chaussant standard.
-- Doublure textile.
 - Semelle intermédiaire légère en EVA.
+- Chaussant standard.
 - Tige en mesh ouvert avec empiècements synthétiques.
-- Semelle extérieure Traxion.
 - La tige contient 50 % minimum de matières recyclées.
+- Semelle extérieure Traxion.
+- Fermeture à lacets.
+- Doublure textile.
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})
 {{<world>}}B0C2QPLCXT{{</world>}}

@@ -28,12 +28,12 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Doublure textile
-- Chaussant standard
 - Amorti confortable
-- Fermeture à lacets
 - Tige en matière synthétique
 - Semelle de propreté en EVA
+- Fermeture à lacets
+- Chaussant standard
+- Doublure textile
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B09NL3TLDB{{</world>}}

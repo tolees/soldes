@@ -28,16 +28,16 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Texture fluide.
-- Crème teintée
-- Embellisseur.
-- Hydratation 24H en profondeur.
-- Embout précision.
-- Composition simplifiée.
 - Teint unifié et lumineux.
-- Vitamines C et E.
-- Amélioration de la qualité de la peau.
+- Composition simplifiée.
+- Embout précision.
 - Huile de coco.
+- Vitamines C et E.
+- Embellisseur.
+- Amélioration de la qualité de la peau.
+- Hydratation 24H en profondeur.
+- Crème teintée
+- Texture fluide.
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})
 {{<world>}}B09J52DFGL{{</world>}}

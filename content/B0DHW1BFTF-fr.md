@@ -29,8 +29,8 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 ℹ️:
 
 - Doublure textile.
-- Semelle intermédiaire en EVA.
 - Fermeture à lacets.
+- Semelle intermédiaire en EVA.
 - Chaussant standard.
 - Tige textile avec bout renforcé.
 

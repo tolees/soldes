@@ -28,10 +28,10 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Coupe :standart
-- 100% coton twill
 - Short army, multipoches, avec ceinture SCHOTT NYC
 - Entretien: machine 30°
+- 100% coton twill
+- Coupe :standart
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B01LXOWIXY{{</world>}}

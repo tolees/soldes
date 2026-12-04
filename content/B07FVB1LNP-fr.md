@@ -28,11 +28,11 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
+- Semelle externe : Caoutchouc
+- Matière externe : Cuir
+- Type de fermeture : Scratch
 - Matière interne : Cuir
 - Semelle interne : Cuir
-- Matière externe : Cuir
-- Semelle externe : Caoutchouc
-- Type de fermeture : Scratch
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B07FVB1LNP{{</world>}}

@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'LEGO Star Wars Pack de combat Le Siège de Mandalore 75449 | Jouet pour enfant dès 6 ans 2 Mandaloriens jouet d’action Speeder pistolets blasters idée cadeau 116 pièces'
-date: 2026-12-01 22:43:07
+date: 2026-12-03 10:56:06
 image: 'https://m.media-amazon.com/images/I/51SRPYZLfGL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇫🇷'
 brand: ''
 buyurl: 'https://www.amazon.fr/dp/B0FPXDBMC9/?tag=tolees0d-21'
 descuento: '35.07'
-average: '12.742142857142801'
+average: '12.748749999999944'
 ---
 
 C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:

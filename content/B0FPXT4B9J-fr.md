@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'LEGO Star Wars Smart Play : Le Landspeeder de Luke 75420 | SMART Brique non incluse set Compatible 1 Tag 1 Minifigurine idée cadeau pour garçon ou fille dès 6 ans 215 pièces'
-date: 2026-12-01 22:40:43
+date: 2026-12-03 10:53:10
 image: 'https://m.media-amazon.com/images/I/51080iuDywL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇫🇷'
 brand: ''
 buyurl: 'https://www.amazon.fr/dp/B0FPXT4B9J/?tag=tolees0d-21'
 descuento: '32.51'
-average: '25.918000000000028'
+average: '25.929166666666696'
 ---
 
 C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:

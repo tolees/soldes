@@ -28,10 +28,10 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Description caméra: Arrière
 - Composants inclus: Xiaomi POCO M3 Pro 5G; Câbles inclus: USB Type-C; Guide de démarrage rapide, Carte de garantie; Boîtier de protection; Broche déjection
-- Taille daffichage: 6.5 pouces
 - Type daffichage: LCD
+- Description caméra: Arrière
+- Taille daffichage: 6.5 pouces
 - Smartphone Xiaomi
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})

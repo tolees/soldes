@@ -28,14 +28,14 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Matériel : 57% coton - 43% polyester
-- 57 % coton, 43 % polyester
-- Ras du cou
-- Fabriqué en tissu doux, respirant
 - Age range description : Adulte
-- Department : Homme
-- Conduite un maximum de confort pendant lentraînement ou la compétition
+- 57 % coton, 43 % polyester
+- Fabriqué en tissu doux, respirant
+- Matériel : 57% coton - 43% polyester
 - Sport type : Football américain
+- Conduite un maximum de confort pendant lentraînement ou la compétition
+- Ras du cou
+- Department : Homme
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B08QW7LFHC{{</world>}}

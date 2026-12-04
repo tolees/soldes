@@ -28,11 +28,11 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Puissance de serrage jusquà 1500 N
 - Grandes surfaces de serrage parallèles
+- Puissance de serrage jusquà 1500 N
 - Utilisation universelle
-- Léger et maniable
 - Pour tous types de serrages
+- Léger et maniable
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})
 {{<world>}}B000JLSNRM{{</world>}}

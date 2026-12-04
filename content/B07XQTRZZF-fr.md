@@ -28,9 +28,9 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
+- Composé de la technologie Fiber Tech ; plus solide, plus léger et plus confortable
 - Gonflage/dégonflage rapides +/- 4 minutes
 - Idéal pour le camping ; pratique avec gonfleur à pied intégré
-- Composé de la technologie Fiber Tech ; plus solide, plus léger et plus confortable
 - Fabriqué en Chine
 
 [🛒 Achète-le!!]({{< param buyurl >}})

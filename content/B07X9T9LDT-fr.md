@@ -28,9 +28,9 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Logo PUMA Cat sur le côté droit de la poitrine
 - Coton et élasthanne
 - Col polo avec patte à deux boutons
+- Logo PUMA Cat sur le côté droit de la poitrine
 - En achetant des produits en coton chez PUMA, vous soutenez une culture du coton plus durable. En savoir plus sur PUMA.COM/FOREVERBETTER
 
 [🛒 Achète-le!!]({{< param buyurl >}})

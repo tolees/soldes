@@ -29,9 +29,9 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 ℹ️:
 
 - Couleur : bleu foncé
-- Meilleures semelles extérieures, synthétiques recyclés
 - Matériau intérieur : 100 % tissu (PET 100 % recyclé)
 - Matériau extérieur : 100 % tissu (PET 100 % recyclé)
+- Meilleures semelles extérieures, synthétiques recyclés
 - Matériau de la semelle : 80 % EVA - 20 % EVA recyclé
 
 [🛒 Achète-le!!]({{< param buyurl >}})

@@ -28,10 +28,10 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Forme du talon : pas de talon
-- Fermeture : fermeture éclair
 - Matériau intérieur : N/A
 - Semelle : polyuréthane thermoplastique
+- Fermeture : fermeture éclair
+- Forme du talon : pas de talon
 - Matériau extérieur : cuir
 
 [🛒 Achète-le!!]({{< param buyurl >}})

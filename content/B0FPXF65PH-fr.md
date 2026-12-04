@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'LEGO Speed Champions La Toyota Supra MK4 de Fast and Furious 77260 | Jouet voiture pour enfant dès 10 ans ou ado maquette avec minifigurine de Brian O’Conner idée de cadeau STEM 292 pièces'
-date: 2026-12-01 22:44:31
+date: 2026-12-03 10:57:26
 image: 'https://m.media-amazon.com/images/I/51Sz6S8fQZL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇫🇷'
 brand: ''
 buyurl: 'https://www.amazon.fr/dp/B0FPXF65PH/?tag=tolees0d-21'
 descuento: '35.73'
-average: '17.870851063829747'
+average: '17.873333333333296'
 ---
 
 C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:

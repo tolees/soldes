@@ -29,10 +29,10 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 ℹ️:
 
 - Braguette zippée
-- Ourlet ajustable à la jambe par bande intégrée
 - Poches cargo sur la cuisse fermées par boutons-pression dissimulés et poche zippée en dessous
-- Poches arrière à rabat fermées par boutons-pression dissimulés
 - Poches à empiècements avec extrafort le long du bord
+- Ourlet ajustable à la jambe par bande intégrée
+- Poches arrière à rabat fermées par boutons-pression dissimulés
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B0CRZR9S9N{{</world>}}

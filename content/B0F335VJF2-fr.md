@@ -28,11 +28,11 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Chaussant standard
 - Semelle de propreté en textile
-- Semelle Cupsole en caoutchouc non marquant
-- Lacets
 - Semelle extérieure en caoutchouc
+- Semelle Cupsole en caoutchouc non marquant
+- Chaussant standard
+- Lacets
 - Tige en matière synthétique
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})

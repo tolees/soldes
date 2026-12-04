@@ -28,10 +28,10 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Effet damortissement exceptionnel
 - Chaussures faciles à enfiler
-- Respirant
+- Effet damortissement exceptionnel
 - Boucle sur la sangle pour ajuster lajustement
+- Respirant
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})
 {{<world>}}B0CPQ6BW6X{{</world>}}

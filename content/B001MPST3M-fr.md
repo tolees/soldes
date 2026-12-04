@@ -28,10 +28,10 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
+- COMPATIBLE pour tout les types de peinture vernies
 - LUSTRE la peinture pour lui apporter un éclat durable
 - TAMPON applicateur fourni dans la boîte
 - FORMULE UNIQUE à base de Carnauba et de polymère
-- COMPATIBLE pour tout les types de peinture vernies
 - BRILLANCE ECLATANTE grâce à une formule améliorée
 
 [🛒 Achète-le!!]({{< param buyurl >}})

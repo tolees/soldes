@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'LEGO Ninjago Véhicules combinables de Kai et Cole 71864 | Jouet pour enfant dès 7 ans 3 minifigurines dont Kai et Cole voiture de ninja moto katanas idée cadeau 394 pièces'
-date: 2026-12-01 22:39:33
+date: 2026-12-03 10:49:08
 image: 'https://m.media-amazon.com/images/I/51sNZG1G8pL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇫🇷'
 brand: ''
 buyurl: 'https://www.amazon.fr/dp/B0FPXHBQSM/?tag=tolees0d-21'
 descuento: '36.68'
-average: '18.175555555555444'
+average: '18.204642857142751'
 ---
 
 Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:

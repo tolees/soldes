@@ -31,8 +31,8 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 - Peinture noire indélébile, couvrante et brillante
 - Sutilise sur beaucoup de supports: verre, métal, plastique, caoutchouc, cuir..
 - Idéal pour le bricolage, lindustrie et la décoration
-- Pointe conique moyenne 4 mm
 - Marqueur peinture permanent
+- Pointe conique moyenne 4 mm
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})
 {{<world>}}B00CO6L6BK{{</world>}}

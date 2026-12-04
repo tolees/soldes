@@ -28,9 +28,9 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
+- avec bon qualité
 - Eau de Parfum homme 50 millilitres
 - Parfums parfum homme
-- avec bon qualité
 - Parfum homme
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})

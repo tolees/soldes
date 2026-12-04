@@ -28,9 +28,9 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
+- Dessus en cuir de porc et maille
 - Languette à soufflet pour empêcher les débris dentrer
 - Membrane imperméable Gore-Tex, respirabilité exceptionnelle et performance imperméable
-- Dessus en cuir de porc et maille
 - Embout de protection et semelle Vibram TC5+ en caoutchouc
 - Lacets, sangles et doublure en maille 100 % recyclés
 

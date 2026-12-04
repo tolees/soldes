@@ -29,8 +29,8 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 ℹ️:
 
 - Sechage rapide
-- Liberte de mouvements absolue
 - Coupe régulière
+- Liberte de mouvements absolue
 - Haute qualite
 - Confort de port eleve
 

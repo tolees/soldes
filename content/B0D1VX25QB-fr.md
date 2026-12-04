@@ -28,12 +28,12 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Formule végane
 - Pour un look effet mouvement souple
-- Poudre coiffante 2en1
-- Volume & Effet matifiant
 - 99% d’ingrédients d’origine naturelle
+- Poudre coiffante 2en1
 - Tenue jusquà 24h
+- Formule végane
+- Volume & Effet matifiant
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B0D1VX25QB{{</world>}}

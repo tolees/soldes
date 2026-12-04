@@ -28,11 +28,11 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Disponible en violet
 - Extérieur robuste en nylon 600 deniers
+- Poignée de transport rembourrée
+- Disponible en violet
 - Sécurisé par une fermeture rapide à crochet et boucle
 - Comprend une bandoulière rembourrée et une étiquette didentification
-- Poignée de transport rembourrée
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B009IDTQZU{{</world>}}

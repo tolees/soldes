@@ -28,10 +28,10 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Dessus: cuir
 - Type de talons: plat
-- Largeur de la chaussure: moyen
+- Dessus: cuir
 - Matériau de semelle: caoutchouc
+- Largeur de la chaussure: moyen
 - Doublure: synthétique
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})

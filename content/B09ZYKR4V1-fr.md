@@ -28,11 +28,11 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Couleur : Gris
-- Matière : Coton
 - Fermeture : Lacets
-- Saison : Printemps Été
+- Matière : Coton
+- Couleur : Gris
 - Taille : 46 EU
+- Saison : Printemps Été
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B09ZYKR4V1{{</world>}}

@@ -28,9 +28,9 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Dessus en maille athlétique
-- Skechers Logo
 - Sangle auto-agrippante
+- Skechers Logo
+- Dessus en maille athlétique
 - Sandales sportives à bout ouvert
 
 [🛒 Achète-le!!]({{< param buyurl >}})

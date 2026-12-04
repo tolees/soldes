@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'LEGO Creator 3-en-1 Tableau floral 31390 | Jeu de construction enfant 8 ans maquette 3D transformable en cadre photo ou croquis de flamant rose cadeau 348 pièces'
-date: 2026-12-01 22:46:02
+date: 2026-12-03 11:00:57
 image: 'https://m.media-amazon.com/images/I/51iOWDr1sML._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇫🇷'
 brand: ''
 buyurl: 'https://www.amazon.fr/dp/B0FPXG94YQ/?tag=tolees0d-21'
 descuento: '34.04'
-average: '19.817272727272769'
+average: '19.816607142857187'
 ---
 
 Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:

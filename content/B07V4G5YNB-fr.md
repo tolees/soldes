@@ -28,8 +28,8 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- EN 343 : 2003 + A1 : 2007 3, 1.
 - Fermeture éclair centrale YKK à lavant.
+- EN 343 : 2003 + A1 : 2007 3, 1.
 - AATCC 127
 
 [🛒 Achète-le!!]({{< param buyurl >}})

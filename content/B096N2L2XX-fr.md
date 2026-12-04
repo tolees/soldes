@@ -28,9 +28,9 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
+- Batteur à 2 voies
 - Caméra concentrique
 - Transmission par chaîne unique
-- Batteur à 2 voies
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})
 {{<world>}}B096N2L2XX{{</world>}}

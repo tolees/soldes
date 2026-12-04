@@ -28,10 +28,10 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
+- Semelle intermédiaire et extérieure en caoutchouc
+- Bande PUMA sur le côté
 - Laçage continu pour un maintien en sécurité
 - Matière supérieure en cuir
-- Bande PUMA sur le côté
-- Semelle intermédiaire et extérieure en caoutchouc
 - Marque PUMA sur la languette et sur les côtés
 
 [🛒 Achète-le!!]({{< param buyurl >}})

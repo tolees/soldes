@@ -28,8 +28,8 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Dessus en cuir
 - Toucher doux
+- Dessus en cuir
 - Sensation douce
 
 [🛒 Achète-le!!]({{< param buyurl >}})

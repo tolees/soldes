@@ -28,8 +28,8 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Vert
 - Taille taille unique
+- Vert
 - 2 ans de Garantie Internationale
 
 [🛒 Achète-le!!]({{< param buyurl >}})

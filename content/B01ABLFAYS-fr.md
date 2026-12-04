@@ -28,11 +28,11 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Pour les projets petits à moyens
-- Le jet réglable sadapte parfaitement à lobjet à traiter
-- Pistolet démontable permettant un changement rapide du pistolet et un nettoyage facile
-- Application de peinture avec un pouvoir couvrant homogène en seulement une étape de travail
 - Pour peintures murales pour lintérieur
+- Le jet réglable sadapte parfaitement à lobjet à traiter
+- Application de peinture avec un pouvoir couvrant homogène en seulement une étape de travail
+- Pistolet démontable permettant un changement rapide du pistolet et un nettoyage facile
+- Pour les projets petits à moyens
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B01ABLFAYS{{</world>}}

@@ -28,12 +28,12 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Casio Montre numérique unisexe
-- Largeur de bande: 24.0 millimètres
-- Avec verre minéral
-- Diamètre du boîtier: 14.0 millimètres
 - Cadran rectangulaire en résine LCD avec mouvement à énergie solaire
 - Étanche jusquà 20 bars
+- Largeur de bande: 24.0 millimètres
+- Casio Montre numérique unisexe
+- Diamètre du boîtier: 14.0 millimètres
+- Avec verre minéral
 - Bracelet en résine de couleur grise
 
 [🛒 Achète-le!!]({{< param buyurl >}})

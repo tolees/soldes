@@ -29,8 +29,8 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 ℹ️:
 
 - Cuir classique
-- marque : reebok
 - fabricant : reebok
+- marque : reebok
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B09N6TZ3PJ{{</world>}}

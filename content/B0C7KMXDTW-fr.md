@@ -28,11 +28,11 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Fermoir : Aimanté
-- Matériel: Acier inoxydable avec placage ionique (IP) or jaune clair
-- Collier en chaîne gourmette pour homme de BOSS Jewelry
 - Longueur du collier : 61 cm
+- Collier en chaîne gourmette pour homme de BOSS Jewelry
 - Embelli avec logo BOSS Jewelry gravé sur le fermoir
+- Matériel: Acier inoxydable avec placage ionique (IP) or jaune clair
+- Fermoir : Aimanté
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B0C7KMXDTW{{</world>}}

@@ -28,10 +28,10 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Matériau extérieur:Cuir
-- Type de talon:Plat
 - Matériau intérieur:Synthétique
 - Matériau de la semelle:Caoutchouc
+- Type de talon:Plat
+- Matériau extérieur:Cuir
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B0C69NL3KQ{{</world>}}

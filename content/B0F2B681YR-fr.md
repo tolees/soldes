@@ -28,13 +28,13 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Semelle de propreté en textile
-- Semelle de propreté en textile
-- Construction Col Cement
-- Tige en textile et matière synthétique
-- Chaussant standard
 - 3 bandes sur les côtés
 - Logo linéaire sur le patch au talon et la languette
+- Semelle de propreté en textile
+- Semelle de propreté en textile
+- Tige en textile et matière synthétique
+- Construction Col Cement
+- Chaussant standard
 - Lacets
 
 [🛒 Achète-le!!]({{< param buyurl >}})

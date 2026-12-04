@@ -28,9 +28,9 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Nettoyage à sec seulement
 - Fermeture éclair
 - CUIR DAGNEAU
+- Nettoyage à sec seulement
 - Cuir
 
 [🛒 Achète-le!!]({{< param buyurl >}})

@@ -28,11 +28,11 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Braguette à boutons
-- Motif à carreaux
 - Col chemise
 - Matière rigide
+- Braguette à boutons
 - Longueur regular
+- Motif à carreaux
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B0F4XM29KR{{</world>}}

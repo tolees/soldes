@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'LEGO Editions Scuderia Ferrari HP Casque de Charles Leclerc 43014 | Jeu de construction dès 14 ans maquette F1 minifigurine collector décoration idée cadeau pour ado ou adulte 886 pièces'
-date: 2026-12-01 22:44:38
+date: 2026-12-03 10:57:40
 image: 'https://m.media-amazon.com/images/I/411w9FHkl2L._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇫🇷'
 brand: ''
 buyurl: 'https://www.amazon.fr/dp/B0FPXFDFV8/?tag=tolees0d-21'
 descuento: '36.67'
-average: '59.124615384615403'
+average: '59.045555555555573'
 ---
 
 Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:

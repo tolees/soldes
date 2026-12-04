@@ -28,11 +28,11 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Textile Lining
-- Designed For Comfort And Fit
-- Pu Outsole
-- Pebble Full Grain Leather
 - Textile Laces
+- Designed For Comfort And Fit
+- Pebble Full Grain Leather
+- Pu Outsole
+- Textile Lining
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B0CL5M39DB{{</world>}}

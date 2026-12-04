@@ -28,11 +28,11 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
+- Design compact idéal pour transporter uniquement lessentiel.
+- EK30Y | 30 ans
 - Coloris bleu cascade vibrant, parfait pour ajouter une touche de couleur à votre tenue
 - Lextérieur hydrofuge protège vos affaires des pluies légères.
 - Tissu hydrofuge
-- Design compact idéal pour transporter uniquement lessentiel.
-- EK30Y | 30 ans
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B0FZC3C1VR{{</world>}}

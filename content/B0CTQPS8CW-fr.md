@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Logitech MK950 Signature Fin Clavier sans Fil - UK QWERTY | Élégant et silencieux interrupteur à 3 appareils Bluetooth multi-OS Win/Mac disposition britannique QWERTY graphite'
-date: 2026-11-27 21:03:49
+date: 2026-12-03 13:24:58
 image: 'https://m.media-amazon.com/images/I/41uLos0x6ZL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas

@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'LEGO Harry Potter Le Lutin de Cornouailles 76461 | Jouet pour enfant dès 8 ans décoration pour chambre ou bureau figurine livre baguette cadeau d’anniversaire 320 pièces'
-date: 2026-12-01 22:46:32
+date: 2026-12-03 10:48:55
 image: 'https://m.media-amazon.com/images/I/51S-oPndNuL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇫🇷'
 brand: ''
 buyurl: 'https://www.amazon.fr/dp/B0FPXGPT4J/?tag=tolees0d-21'
 descuento: '35.11'
-average: '19.408181818181816'
+average: '19.409333333333333'
 ---
 
 Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:

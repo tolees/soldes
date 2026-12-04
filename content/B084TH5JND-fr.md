@@ -28,9 +28,9 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Fabriquées en Espagne
 - Hauteur du talon : 6,50 cm
 - Matière principale : nappa, matériau de la doublure : cuir matière de semelle : mousse EVA semelle intérieure amovible insert : non
+- Fabriquées en Espagne
 - Numéro darticle du fabricant : Julia Shine B3
 - Panama Jack Sandales à lanières pour femme - Or/doré
 

@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'LEGO Ninjago Zilvar et Grimtak la bête draconique 71863 | Jouet pour enfant dès 7 ans jouet ninja avec figurine Kai et Nya Soulèvement des Dragons cadeau anniversaire 232 pièces'
-date: 2026-12-01 22:43:52
+date: 2026-12-03 10:56:55
 image: 'https://m.media-amazon.com/images/I/5121RO0nBkL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇫🇷'
 brand: ''
 buyurl: 'https://www.amazon.fr/dp/B0FPXDVDFR/?tag=tolees0d-21'
 descuento: '40.02'
-average: '11.316842105263159'
+average: '11.380952380952383'
 ---
 
 Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:

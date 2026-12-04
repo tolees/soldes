@@ -28,9 +28,9 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Matériau extérieur : 100 % cuir de vachette
 - Couleur : marron moyen
 - Semelle extérieure : 51 % EVA recyclé - 49 % EVA
+- Matériau extérieur : 100 % cuir de vachette
 - Better Leather,Better Outsoles
 - Doublure : 53 % polyester recyclé 19 % tissu (65 % laine recyclée - 35 % polyester recyclé) 11 % cuir de porc 9 % tissu (88 % polyester - 12 % nylon) 8 % cuir de vache
 

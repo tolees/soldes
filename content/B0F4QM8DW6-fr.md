@@ -30,8 +30,8 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 - Col, poignets et ourlet côtelés
 - Coton pur
-- Bande signature à lintérieur de lencolure
 - Col rond
+- Bande signature à lintérieur de lencolure
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})
 {{<world>}}B0F4QM8DW6{{</world>}}

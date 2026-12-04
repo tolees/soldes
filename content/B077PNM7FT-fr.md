@@ -28,12 +28,12 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Welt pockets
-- Wrinkle-free stretch cotton blend fabric
-- Straight fit
 - Zip fly
-- Flexible Comfort Waistband
 - Signature Khaki Straight
+- Wrinkle-free stretch cotton blend fabric
+- Flexible Comfort Waistband
+- Straight fit
+- Welt pockets
 - Refined chino pants with no wrinkle technology
 
 [🛒 Achète-le!!]({{< param buyurl >}})

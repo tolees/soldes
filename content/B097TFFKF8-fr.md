@@ -28,11 +28,11 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
+- Languette ultra rembourrée
+- Plat
 - Nike Court Vision Alta Womens Shoes
 - Inserts perforés sur la pointe
 - Enfiler
-- Plat
-- Languette ultra rembourrée
 - Semelle intercalaire surélevée en mousse
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})

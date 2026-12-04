@@ -29,12 +29,12 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 ℹ️:
 
 - Tige en suède
-- Doublure textile
-- Contient au moins 20 % de matériaux recyclés.
 - Fermeture à lacets
+- Chaussant standard
+- Contient au moins 20 % de matériaux recyclés.
+- Doublure textile
 - Doublure textile
 - Semelle Cupsole en caoutchouc
-- Chaussant standard
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B0DK4Z1QNB{{</world>}}

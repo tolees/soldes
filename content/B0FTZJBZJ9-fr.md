@@ -29,8 +29,8 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 ℹ️:
 
 - 3 bandes.
-- Coupe slim.
 - Fermeture zippée.
+- Coupe slim.
 - Tissu interlock.
 - 70 % polyester (100 % recyclé), 30 % coton.
 

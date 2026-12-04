@@ -28,10 +28,10 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Le contour de la coque est recouvert d’un TPU légèrement texturé pour une meilleure prise en main.
+- Les boutons en aluminium anodisé offrent un retour précis.
 - Conçue par Apple, la coque en tissage technique avec MagSafe offre une protection et une élégante personnalisation à votre iPhone 17 Pro.
 - Des fils multicolores sont tissés ensemble sur un métier Jacquard pour obtenir une texture agréable au toucher ainsi qu’une teinte riche et intense.
-- Les boutons en aluminium anodisé offrent un retour précis.
+- Le contour de la coque est recouvert d’un TPU légèrement texturé pour une meilleure prise en main.
 - Cette coque est fabriquée dans une matière technique tissée sur mesure et composée de polyester 100 % recyclé.
 
 [🛒 Achète-le!!]({{< param buyurl >}})

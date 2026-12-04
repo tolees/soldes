@@ -28,11 +28,11 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Collection printemps-été
 - 57 % viscose, 43 % polyester
+- Fabriqué en Chine
 - Sweater de la collection pour femme
 - Couleur : noir
-- Fabriqué en Chine
+- Collection printemps-été
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})
 {{<world>}}B0FGJTPCNP{{</world>}}

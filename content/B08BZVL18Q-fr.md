@@ -30,9 +30,9 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 - Couleur : Marron
 - Taille : 45 EU
-- Matière : Coton
-- Fermeture : Lacets
 - Saison : Printemps Été
+- Fermeture : Lacets
+- Matière : Coton
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})
 {{<world>}}B08BZVL18Q{{</world>}}

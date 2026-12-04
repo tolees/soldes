@@ -28,14 +28,14 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Tige ripstop avec empiècements
-- Drop semelle intermédiaire : 10 mm (talon : 32 mm / avant-pied : 22 mm)
-- Fermeture à lacets
-- Chaussant standard
-- Semelle extérieure en caoutchouc Continental
-- Semelle de propreté antimicrobienne Ortholite
-- Poids : 410 g (pointure 42 2/3)
 - Semelle intermédiaire en EVA LIGHTMOTION
+- Semelle extérieure en caoutchouc Continental
+- Chaussant standard
+- Tige ripstop avec empiècements
+- Poids : 410 g (pointure 42 2/3)
+- Fermeture à lacets
+- Semelle de propreté antimicrobienne Ortholite
+- Drop semelle intermédiaire : 10 mm (talon : 32 mm / avant-pied : 22 mm)
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})
 {{<world>}}B0DHVXYKHQ{{</world>}}

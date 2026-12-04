@@ -28,9 +28,9 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
+- couleur assortie.
 - 16,0 cm avec grands anneaux
 - Différents motifs : vagues, dents de scie et dentelles
-- couleur assortie.
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B01LQ9CIFS{{</world>}}

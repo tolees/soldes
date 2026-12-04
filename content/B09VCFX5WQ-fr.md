@@ -28,16 +28,16 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Idéal pour projets petits à moyens grâce au viscosimètre fourni et guide de sélection des buses
-- Moteur brushless puissant pour une meilleure autonomie et une durée de vie 10x supérieure
-- Compatible avec toutes les batteries worx powershare 20v, 40v et 80v max (non incluse)
-- Réglage précis du débit pour peindre meubles, plafonds, clôtures ou portes avec précision
 - Nettoyage simplifié avec adaptateur tuyau d’arrosage et éléments entièrement démontables
-- 3 modes de pulvérisation (horizontal, vertical, circulaire) pour s’adapter à chaque projet
-- Compact et léger pour un confort de prise en main optimal sans effort prolongé
+- Garantie 5 ans (2 + 3 offerts) sous réserve d’enregistrement sous 30 jours sur eu.worx.com
+- Réglage précis du débit pour peindre meubles, plafonds, clôtures ou portes avec précision
+- Idéal pour projets petits à moyens grâce au viscosimètre fourni et guide de sélection des buses
+- Compatible avec toutes les batteries worx powershare 20v, 40v et 80v max (non incluse)
 - Parfait pour les bricoleurs exigeants souhaitant un rendu homogène et rapide
 - 4 buses incluses (1,5 / 1,8 / 2,2 / 2,6 mm) pour peintures variées sauf lasures
-- Garantie 5 ans (2 + 3 offerts) sous réserve d’enregistrement sous 30 jours sur eu.worx.com
+- Compact et léger pour un confort de prise en main optimal sans effort prolongé
+- 3 modes de pulvérisation (horizontal, vertical, circulaire) pour s’adapter à chaque projet
+- Moteur brushless puissant pour une meilleure autonomie et une durée de vie 10x supérieure
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B09VCFX5WQ{{</world>}}

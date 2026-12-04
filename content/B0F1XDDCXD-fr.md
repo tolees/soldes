@@ -28,9 +28,9 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Chaussant standard
 - Tige en matière synthétique
 - Semelle de propreté en textile
+- Chaussant standard
 - Semelle extérieure en caoutchouc
 
 [🛒 Achète-le!!]({{< param buyurl >}})

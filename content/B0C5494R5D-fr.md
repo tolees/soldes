@@ -28,8 +28,8 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Entièrement doublé
 - Emballage: Boîte
+- Entièrement doublé
 - Lacets
 
 [🛒 Achète-le!!]({{< param buyurl >}})

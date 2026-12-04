@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'LEGO Minecraft L’Attaque du désert du Poulet chevauché 21592 | Jouet pour enfant dès 9 ans décoration de chambre 6 figurines dont golem de fer et bébé loup cadeau gaming 428 pièces'
-date: 2026-12-01 22:42:59
+date: 2026-12-03 10:55:59
 image: 'https://m.media-amazon.com/images/I/51P0gpBRNPL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇫🇷'
 brand: ''
 buyurl: 'https://www.amazon.fr/dp/B0FPXD8SVZ/?tag=tolees0d-21'
 descuento: '35.09'
-average: '16.449176470588235'
+average: '16.443908045977011'
 ---
 
 Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:

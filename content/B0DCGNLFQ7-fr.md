@@ -28,12 +28,12 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
+- Miroir et pinceau intégrés
+- Blush effet bonne mine*
 - Pigmentation longue durée (Tenue 24h)
+- Finis mats ou finis satinés
 - Parfum gourmand
 - Technologie fard cuit
-- Miroir et pinceau intégrés
-- Finis mats ou finis satinés
-- Blush effet bonne mine*
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B0DCGNLFQ7{{</world>}}

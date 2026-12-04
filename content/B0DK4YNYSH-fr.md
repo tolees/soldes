@@ -28,12 +28,12 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
+- Doublure textile
+- Fermeture à lacets
+- Tige en suède
+- Contient au moins 20 % de matériaux recyclés.
 - Semelle cupsole en caoutchouc
 - Doublure textile
-- Doublure textile
-- Tige en suède
-- Fermeture à lacets
-- Contient au moins 20 % de matériaux recyclés.
 - Chaussant standard
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})

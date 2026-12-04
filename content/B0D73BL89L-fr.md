@@ -28,10 +28,10 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Design classique pour une polyvalence et un look tendance intemporel
-- La semelle légère offre un amorti et une flexibilité grâce à la technologie innovante ECCO FLUIDFORM confort direct
-- Col rembourré pour plus de confort
 - Fabriqué en cuir ECCO souple de qualité supérieure
+- La semelle légère offre un amorti et une flexibilité grâce à la technologie innovante ECCO FLUIDFORM confort direct
+- Design classique pour une polyvalence et un look tendance intemporel
+- Col rembourré pour plus de confort
 - La fermeture élastique assure un ajustement confortable pendant la marche
 
 [🛒 Achète-le!!]({{< param buyurl >}})

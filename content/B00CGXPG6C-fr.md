@@ -29,9 +29,9 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 ℹ️:
 
 - Consommable impression
-- Samsung
 - Imprimantes compatibles: M4025
 - Cartouche de toner
+- Samsung
 - noir
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})

@@ -28,10 +28,10 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
+- Fermeture éclair
+- Manche Longue
 - Décontracté
 - La qualité Schott NYC depuis 1913
-- Manche Longue
-- Fermeture éclair
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B00P5TW9FK{{</world>}}

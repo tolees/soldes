@@ -28,10 +28,10 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- entretien: lavage machine 30°
-- coupe : ajustée
 - 68% polyester/32% coton
 - Fermeture zippée, 2 Poches basses, 1 poche bomber sur la manche,2 Poches intérieures
+- coupe : ajustée
+- entretien: lavage machine 30°
 - Schott Nyc Blouson casual homme
 
 [🛒 Achète-le!!]({{< param buyurl >}})

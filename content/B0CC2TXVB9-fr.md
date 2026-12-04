@@ -28,8 +28,8 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Chaussette en peau de mouton douce et respirante
 - Semelle EVA absorbant les chocs
+- Chaussette en peau de mouton douce et respirante
 - Semelle intérieure rembourrée
 
 [🛒 Achète-le!!]({{< param buyurl >}})

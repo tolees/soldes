@@ -28,11 +28,11 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
+- 100% polyester
+- Regular
+- Lavage à la main seulement
 - Type de col: Col une pièce
 - Fermeture: Enfiler
-- Lavage à la main seulement
-- Regular
-- 100% polyester
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B09XMSNSYY{{</world>}}

@@ -28,10 +28,10 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Membrane imperméable GORE-TEX Invisible Fit
 - Amorti DNA LOFT v3
-- Tige respirante et protectrice
 - Prise en charge des GuideRails pour une stabilité ciblée
+- Membrane imperméable GORE-TEX Invisible Fit
+- Tige respirante et protectrice
 - Idéal pour les courses sur route sous la pluie
 
 [🛒 Achète-le!!]({{< param buyurl >}})

@@ -28,11 +28,11 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Couleur : noir
+- Dessus : cuir de veau / tissu technique
+- Coutures à 360° pour plus de durabilité
 - Semelle extérieure/caractéristiques : EVA pour un poids léger
 - Lacets élastiques recyclés pour un ajustement facile (71 % PET recyclé - 29 % latex)
-- Coutures à 360° pour plus de durabilité
-- Dessus : cuir de veau / tissu technique
+- Couleur : noir
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B07P9TTDN5{{</world>}}

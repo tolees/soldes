@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'DREAME Z30 Aspirateur balai sans fil 28 000PA/310 AW LED CelesTect | Accessoire de toilettage pour animaux anti-emmêlement contrôle intelligent et efficacité de filtration de 99 99 %.'
-date: 2026-12-02 12:29:43
+date: 2026-12-03 15:05:55
 image: 'https://m.media-amazon.com/images/I/41Msib2BzBL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas

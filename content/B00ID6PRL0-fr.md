@@ -28,11 +28,11 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Teint matifié sans effet masque et unifié en transparence
-- Fini aérien grâce à sa texture légère
 - Tamis et houppettes intégrés
-- Laisse respirer la peau
 - Fixe le maquillage sans dessécher la peau
+- Fini aérien grâce à sa texture légère
+- Laisse respirer la peau
+- Teint matifié sans effet masque et unifié en transparence
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})
 {{<world>}}B00ID6PRL0{{</world>}}

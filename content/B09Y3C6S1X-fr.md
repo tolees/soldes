@@ -29,8 +29,8 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 ℹ️:
 
 - La doublure en PET anti-odeur recyclé réduit les odeurs
-- Semelle extérieure résistante à labrasion avec adhérence supplémentaire pour une excellente traction
 - Fermeture alternative pour un enfilage et un retrait faciles
+- Semelle extérieure résistante à labrasion avec adhérence supplémentaire pour une excellente traction
 - Gouttes de 0 mm pour une sensation de pieds nus près du sol
 - Partie supérieure en matière synthétique et en maille pour une respirabilité et une sensation de légèreté
 

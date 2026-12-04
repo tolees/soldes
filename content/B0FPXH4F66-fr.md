@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'LEGO City Le jet contre la voiture 60489 | Jeu de construction pour enfant dès 6 ans avion & supercar minifigurines de pilotes idée de cadeau 259 pièces'
-date: 2026-11-23 22:44:57
+date: 2026-12-04 10:13:02
 image: 'https://m.media-amazon.com/images/I/41YjPWXiGuL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇫🇷'
 brand: ''
 buyurl: 'https://www.amazon.fr/dp/B0FPXH4F66/?tag=tolees0d-21'
 descuento: '33.34'
-average: '19.952990654205429'
+average: '19.953333333333156'
 ---
 
 Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:

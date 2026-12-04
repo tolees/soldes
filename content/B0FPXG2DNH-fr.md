@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'LEGO Ninjago La mission du robot Cole et du dragon Zane 71854 | Jouet pour enfant dès 7 ans figurine d’action jouet ninja 3 minifigurines sabre cadeau d’anniversaire 364 pièces'
-date: 2026-12-01 22:45:42
+date: 2026-12-03 15:00:35
 image: 'https://m.media-amazon.com/images/I/51s3rrQXhwL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇫🇷'
 brand: ''
 buyurl: 'https://www.amazon.fr/dp/B0FPXG2DNH/?tag=tolees0d-21'
 descuento: '40.01'
-average: '19.811'
+average: '19.645454545454545'
 ---
 
 Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:

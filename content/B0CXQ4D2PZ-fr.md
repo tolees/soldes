@@ -28,10 +28,10 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Jeux en français
 - Les Sisters : Show Devant !
-- Retrouvez dans cette compilation les jeux suivants (tout sur une cartouche) :
+- Jeux en français
 - Marsupilami : Le secret du Sarcophage
+- Retrouvez dans cette compilation les jeux suivants (tout sur une cartouche) :
 - Les Schtroumpfs : Missions Malfeuille
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})

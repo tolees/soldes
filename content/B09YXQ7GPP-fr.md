@@ -28,10 +28,10 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Fermeture à lacets pour un ajustement ideal
 - Bracelet cousu et rembourré
-- Tige en suède
 - Œillets redesignés
+- Tige en suède
+- Fermeture à lacets pour un ajustement ideal
 - Logo PUMA N° 1 sur la languette
 
 [🛒 Achète-le!!]({{< param buyurl >}})

@@ -28,11 +28,11 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Coupe : Regular
-- Fermeture : Boutons frontaux
-- Col: de chemise
-- Imprimé de grandes fleurs dans des tons sombres.
 - Manche : Longue
+- Imprimé de grandes fleurs dans des tons sombres.
+- Coupe : Regular
+- Col: de chemise
+- Fermeture : Boutons frontaux
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B0D9KB7DDX{{</world>}}

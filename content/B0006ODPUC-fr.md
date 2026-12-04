@@ -28,15 +28,15 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Degré de résistance à leau: Non résistant à leau
-- Nombre dunités :7 millilitre
-- Avantages du produit :Maquillaje clinique. Máscara de pestañas máximo volumen y definición
-- Marque:Clinique
-- Type de peau :Sonstige
-- Volume de larticle : 7 Millilitres
-- Forme de larticle :Crema
-- Couleur 02 Noir/Brun
 - Teint :Todos
+- Type de peau :Sonstige
+- Avantages du produit :Maquillaje clinique. Máscara de pestañas máximo volumen y definición
+- Couleur 02 Noir/Brun
+- Marque:Clinique
+- Forme de larticle :Crema
+- Nombre dunités :7 millilitre
+- Degré de résistance à leau: Non résistant à leau
+- Volume de larticle : 7 Millilitres
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})
 {{<world>}}B0006ODPUC{{</world>}}

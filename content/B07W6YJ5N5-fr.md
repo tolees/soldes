@@ -28,9 +28,9 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Regular Fit
 - Type de col: Col une pièce
 - 100% Polyester
+- Regular Fit
 - Hand Wash Only
 
 [🛒 Achète-le!!]({{< param buyurl >}})

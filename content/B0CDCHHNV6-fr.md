@@ -28,11 +28,11 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
+- Brand: Calvin Klein Jeans
 - Model: CKJ23652S
 - Size: 54 Millimetres
-- Protective case Included
-- Brand: Calvin Klein Jeans
 - Colour: 001 Black
+- Protective case Included
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})
 {{<world>}}B0CDCHHNV6{{</world>}}

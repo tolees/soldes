@@ -28,11 +28,11 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- 2 personnages jouables / 2 scénarios : Incarnez Léon ou Claire dans 2 scénarios propres
 - Vue à la 3ème personne : Gameplay plus moderne et immersif
+- RE Engine : Des zombies et des décors comme vous n’en n’avez jamais vus
 - Localisation des dégâts : chaque balle compte, visez au plus juste !
 - Plusieurs modes de difficulté : du débutant au vétéran
-- RE Engine : Des zombies et des décors comme vous n’en n’avez jamais vus
+- 2 personnages jouables / 2 scénarios : Incarnez Léon ou Claire dans 2 scénarios propres
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B0DN1YSHBZ{{</world>}}

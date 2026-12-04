@@ -28,11 +28,11 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Col rond
-- Coupe classique
-- Coupe droite
-- Tissu doux
 - Respirante
+- Tissu doux
+- Coupe classique
+- Col rond
+- Coupe droite
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B09HMYBD95{{</world>}}

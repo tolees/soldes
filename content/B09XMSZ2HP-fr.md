@@ -28,10 +28,10 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- 100% Polyester
-- Regular
 - Hand Wash Only
+- 100% Polyester
 - Fermeture: Enfiler
+- Regular
 - Type de col: Col une pièce
 - Manche mi longue
 

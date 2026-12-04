@@ -28,9 +28,9 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
+- Transportez tout votre matériel informatique : peut même contenir un ordinateur 17 pouces dans la housse rembourrée
 - Conçu pour durer : fabriqué dans un tissu 100 % nylon
 - Hauteur : 30,5 cm, largeur : 38,5 cm, profondeur : 13 cm
-- Transportez tout votre matériel informatique : peut même contenir un ordinateur 17 pouces dans la housse rembourrée
 - Large compartiment principal avec une poche de rangement sur le rabat
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})

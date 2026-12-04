@@ -29,10 +29,10 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 ℹ️:
 
 - Confectionnés en coton de culture biologique
-- Coton stretch ultra-doux
 - Ceinture élastique confortable avec logo
 - Ne remontent pas sur les cuisses
 - Devant doublé
+- Coton stretch ultra-doux
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B0BQJTJN3N{{</world>}}

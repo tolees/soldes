@@ -28,8 +28,8 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Bande PUMA sur les côtés
 - Détails de la marque PUMA
+- Bande PUMA sur les côtés
 - Style confortable par PUMA
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})

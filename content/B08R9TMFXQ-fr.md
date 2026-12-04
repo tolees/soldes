@@ -30,8 +30,8 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 - Dès 3 ans
 - Les Sylvanian sont dadorables familles vivant ensemble autour de trois passions: la famille, La nature et lamour. Des jouets pour imaginer des histoires et sépanouir
-- Une figurine grande sÅ“ur chien marshmallow incluse
 - Plus de 150 combinaisons possibles en mixant les vêtements et les accessoires
+- Une figurine grande sÅ“ur chien marshmallow incluse
 - Jouer avec Sylvanian Families, câ€est se constituer des souvenirs pour la vie
 
 [🛒 Achète-le!!]({{< param buyurl >}})

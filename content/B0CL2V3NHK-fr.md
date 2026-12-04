@@ -29,8 +29,8 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 ℹ️:
 
 - Chaussant standard
-- Tige en cuir
 - Doublure textile
+- Tige en cuir
 - Semelle intermédiaire à amorti
 - Fermeture à lacets
 

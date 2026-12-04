@@ -28,11 +28,11 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
+- Fermeture zippée et boutonnée
 - Poches intérieures
+- Poches passepoilées au dos
 - Une allure originale
 - Offre du confort
-- Poches passepoilées au dos
-- Fermeture zippée et boutonnée
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B0CRZWC1GW{{</world>}}

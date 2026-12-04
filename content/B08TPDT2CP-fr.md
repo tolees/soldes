@@ -28,11 +28,11 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Réglage mécanique.
-- 1 triple brûleur.
-- Plan de travail au gaz avec 3 zones.
-- Grilles en fonte.
 - Brûleurs à gaz sur plaque en verre.
+- Réglage mécanique.
+- Grilles en fonte.
+- Plan de travail au gaz avec 3 zones.
+- 1 triple brûleur.
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})
 {{<world>}}B08TPDT2CP{{</world>}}

@@ -29,8 +29,8 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 ℹ️:
 
 - Taille élastiquée
-- Respirant
 - Technologie Dri-FIT
+- Respirant
 - Les poches latérales peuvent contenir vos affaires
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})

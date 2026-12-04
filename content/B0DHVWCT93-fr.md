@@ -28,11 +28,11 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Fermeture à lacets.
 - RAIN.RDY.
-- Chaussant standard.
-- Semelle intermédiaire en EVA.
 - Tige textile avec bout renforcé.
+- Fermeture à lacets.
+- Semelle intermédiaire en EVA.
+- Chaussant standard.
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B0DHVWCT93{{</world>}}

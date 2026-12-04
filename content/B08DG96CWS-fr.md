@@ -30,8 +30,8 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 - Couleur : noir
 - Tige : Cuir de vachette / Textile
-- Doublure :
 - 70 % Textile (100 % Polyester) 30 % Textile (50 % Polyester - 50 % PU）
+- Doublure :
 - Semelle extérieure / Caracteristiques : EVA pour plus de légèreté
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})

@@ -28,8 +28,8 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Rotation droite/gauche
 - Uniquement pour blocage de broche
+- Rotation droite/gauche
 - Pays dorigine : taïwan
 - Queue six pans mâle 1/4"
 

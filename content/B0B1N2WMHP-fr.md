@@ -29,9 +29,9 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 ℹ️:
 
 - Semelle intérieure Memory Tech OrthoLite
-- Semelle intérieure Tech OrthoLite
 - Empeigne synthétique
 - Dessus synthétique
+- Semelle intérieure Tech OrthoLite
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})
 {{<world>}}B0B1N2WMHP{{</world>}}

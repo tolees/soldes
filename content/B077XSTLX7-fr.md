@@ -28,12 +28,12 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
+- Livre de 32 pages illustrées pour exercer sa logique et son sens de lobservation avec la PatPatrouille
+- Une voix de narrateur, des musiques et des effets sonores guident votre enfant
 - Avec la vraie voix des personnages
 - Contenu audio à télécharger en se connectant à plateforme Explor Park
-- Compatible avec les plateformes éducatives MagiBook vendus séparément
-- Une voix de narrateur, des musiques et des effets sonores guident votre enfant
-- Livre de 32 pages illustrées pour exercer sa logique et son sens de lobservation avec la PatPatrouille
 - Version française
+- Compatible avec les plateformes éducatives MagiBook vendus séparément
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B077XSTLX7{{</world>}}

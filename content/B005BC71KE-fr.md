@@ -29,10 +29,10 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 ℹ️:
 
 - Largeur de la chaussure : moyenne
-- Niveau de résistance à leau : non étanche
 - Forme du talon : plat
-- Matériau extérieur : daim
 - Matériau intérieur : synthétique
+- Matériau extérieur : daim
+- Niveau de résistance à leau : non étanche
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B005BC71KE{{</world>}}

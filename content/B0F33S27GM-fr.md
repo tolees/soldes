@@ -28,11 +28,11 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Chaussant standard.
-- Semelle cupsole en caoutchouc.
-- Fermeture à lacets.
 - Tige en matière synthétique avec empiècements en suède.
+- Semelle cupsole en caoutchouc.
+- Chaussant standard.
 - Doublure en mesh.
+- Fermeture à lacets.
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B0F33S27GM{{</world>}}

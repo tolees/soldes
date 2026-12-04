@@ -28,8 +28,8 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Composé à 99% deau pure
 - Sans parabène, sans phénoxyéthanol, Sans parfum
+- Composé à 99% deau pure
 - Formule hypoallergénique
 - Jetable dans les toilettes
 

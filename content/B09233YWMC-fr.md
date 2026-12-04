@@ -28,10 +28,10 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Dans notre imprimé tropical Brize Trees
-- Deux compartiments avec poche frontale zippée et sangles de compression
 - Poignées supérieures et latérales rembourrées
+- Dans notre imprimé tropical Brize Trees
 - Hauteur : 79 cm, largeur : 40 cm, profondeur : 33 cm
+- Deux compartiments avec poche frontale zippée et sangles de compression
 - Fabrication 100% polyester
 
 [🛒 Achète-le!!]({{< param buyurl >}})

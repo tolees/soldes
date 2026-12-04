@@ -28,11 +28,11 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Tissu doux
-- Logo Nike sur le devant
-- Ajustement régulier
 - Sechage rapide
+- Ajustement régulier
+- Logo Nike sur le devant
 - Pattern: graphique
+- Tissu doux
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B07T4V7SBV{{</world>}}

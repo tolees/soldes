@@ -28,9 +28,9 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Fermeture éclair sur le dessus
-- 34 cm L x 15 cm P x 27 cm H
 - Tissu jacquard
+- 34 cm L x 15 cm P x 27 cm H
+- Fermeture éclair sur le dessus
 - Poignée supérieure
 - 1 poche intérieure zippée, 2 poches plaquées
 

@@ -28,13 +28,13 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Poids : 144 kilograms
-- Compatible avec induction
-- Caractéristiques spéciales : Compatible avec cuisinière à gaz
-- Longeur : 145 centimètres
-- Passe au lave-vaisselle
 - Taille : 10 tasses
+- Compatible avec induction
+- Longeur : 145 centimètres
 - Hauteur : 225 centimètres
+- Passe au lave-vaisselle
+- Caractéristiques spéciales : Compatible avec cuisinière à gaz
+- Poids : 144 kilograms
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})
 {{<world>}}B00CWZK7B8{{</world>}}

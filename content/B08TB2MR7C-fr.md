@@ -28,10 +28,10 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Bec verseur métallique ajustable
-- Intensity Plus
-- Technologie Crema Plus
 - Démarrage instantané et arrêt automatique
+- Intensity Plus
+- Bec verseur métallique ajustable
+- Technologie Crema Plus
 - Impact environnemental réduit
 
 [🛒 Achète-le!!]({{< param buyurl >}})

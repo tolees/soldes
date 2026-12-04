@@ -28,10 +28,10 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Capacité du bol 3 litres
-- Couleur Silver
-- Puissance de 1000 Watts
 - Fonction pesage intégrée
+- Couleur Silver
+- Capacité du bol 3 litres
+- Puissance de 1000 Watts
 - Mixer, hacher, fouetter, émulsionner et pétrir
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})

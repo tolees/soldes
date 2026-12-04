@@ -28,13 +28,13 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Semelle intermédiaire Cloudfoam.
-- Contient au moins 20 % de matériaux recyclés.
-- Tige en mesh.
-- Fermeture à lacets.
 - Renfort au talon et renfort en TPU.
 - Logo de léquipe de Formule 1 Mercedes - AMG Petronas.
+- Tige en mesh.
 - Semelle extérieure en caoutchouc.
+- Fermeture à lacets.
+- Semelle intermédiaire Cloudfoam.
+- Contient au moins 20 % de matériaux recyclés.
 - Chaussant standard.
 
 [🛒 Achète-le!!]({{< param buyurl >}})

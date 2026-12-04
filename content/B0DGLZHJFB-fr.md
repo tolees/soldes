@@ -29,10 +29,10 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 ℹ️:
 
 - Plus léger pour moins d’impact sur l’environnement
-- Grammage : 75 g/m² ; Format: A4
 - Papier pour impression laser et jet dencre noir & blanc
-- Excellente fiabilité
 - Certifié Ecolabel européen
+- Excellente fiabilité
+- Grammage : 75 g/m² ; Format: A4
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})
 {{<world>}}B0DGLZHJFB{{</world>}}

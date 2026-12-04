@@ -1,25 +1,25 @@
 ---
 layout: post
-title: 'Columbia Homme Transverse Hike Waterproof Chaussure de randonnée Gris foncé Cloudburst 42 EU'
-date: 2026-07-29 21:44:04
+title: 'Columbia Bottes Imperméables Transverse Hike Homme | Bottes de randonnée imperméables à adhérence durable Couleur : Dark Grey Cloudburst Taille : 42 EU'
+date: 2026-12-03 12:05:23
 image: 'https://m.media-amazon.com/images/I/41UTM8qCw1L._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
 author: 'tole.es'
-slug: 'B0CLWD277Z-fr Columbia Homme Transverse Hike Waterproof Chaussure de...'
+slug: 'B0CLWD277Z-fr Columbia Bottes Imperméables Transverse Hike Homme |...'
 sku: 'B0CLWD277Z-fr'
 tags: [ '🇫🇷', ]
-actualPrice: 58.25 EUR
+actualPrice: 61.95 EUR
 currency: EUR
-price: 58.25
+price: 61.95
 comparePrice: 90.0 EUR
-prodname: 'Columbia Homme Transverse Hike Waterproof Chaussure de randonnée Gris foncé Cloudburst 42 EU'
+prodname: 'Columbia Bottes Imperméables Transverse Hike Homme | Bottes de randonnée imperméables à adhérence durable Couleur : Dark Grey Cloudburst Taille : 42 EU'
 country: 'fr'
 flag: '🇫🇷'
 brand: ''
 buyurl: 'https://www.amazon.fr/dp/B0CLWD277Z/?tag=tolees0d-21'
-descuento: '35.28'
-average: '58.25'
+descuento: '31.17'
+average: '60.1'
 ---
 
 C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
@@ -28,10 +28,6 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Tige : cuir et maille avec matériel en métal. Construction Omni-Tech imperméable et respirante
-- Semelle extérieure : caoutchouc de traction Omni-Grip non marquant.
-- Semelle intermédiaire : semelle intermédiaire légère Techlite pour un confort durable, un amorti supérieur et un retour dénergie élevé.
-- Profil : un randonneur imperméable durable qui offre une excellente traction et confort.
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B0CLWD277Z{{</world>}}

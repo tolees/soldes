@@ -29,8 +29,8 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 ℹ️:
 
 - Semelle : caoutchouc
-- Fermeture : lacets
 - Matériau intérieur : synthétique
+- Fermeture : lacets
 - Forme du talon : plat
 - Matériau extérieur : cuir
 - Hauteur du talon : 2 cm

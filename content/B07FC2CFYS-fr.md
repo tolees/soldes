@@ -28,9 +28,9 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Propriétés protectrices contre les hautes pressions et lusure
-- Comportement de synchronisation exceptionnel
 - Réduit les forces liées aux changements de vites
+- Comportement de synchronisation exceptionnel
+- Propriétés protectrices contre les hautes pressions et lusure
 - Résistance optimale au vieillissement
 - Économisez du carburant et réduisez les émissions polluantes
 
