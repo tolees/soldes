@@ -28,9 +28,9 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Casque-micro officiel sous licence Xbox
-- Microphone pivotant avec coupure audio automatiqueet suppression de bruit
 - Confort et légèreté
+- Microphone pivotant avec coupure audio automatiqueet suppression de bruit
+- Casque-micro officiel sous licence Xbox
 - Commandes audio embarquées
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})

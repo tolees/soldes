@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'LEGO Technic SUV Jeep Wrangler Rubicon 42227 | Jouet voiture pour enfant dès 10 ans maquette de 4x4 moteur V6 direction & suspension cadeau d’anniversaire 723 pièces'
-date: 2026-12-09 18:16:45
+date: 2026-12-10 22:34:59
 image: 'https://m.media-amazon.com/images/I/51hfdLXot7L._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇫🇷'
 brand: ''
 buyurl: 'https://www.amazon.fr/dp/B0FPXDZ368/?tag=tolees0d-21'
 descuento: '35.39'
-average: '41.463209876543132'
+average: '41.469634146341385'
 ---
 
 Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:

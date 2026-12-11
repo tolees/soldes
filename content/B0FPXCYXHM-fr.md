@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'LEGO Speed Champions Flash McQueen 77255 | Jouet voiture de course pour enfant dès 9 ans maquette collector idée de cadeau pour fan du film Cars de Pixar 270 pièces'
-date: 2026-12-09 18:10:57
+date: 2026-12-10 18:20:51
 image: 'https://m.media-amazon.com/images/I/512VDBVzNiL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇫🇷'
 brand: ''
 buyurl: 'https://www.amazon.fr/dp/B0FPXCYXHM/?tag=tolees0d-21'
 descuento: '36.05'
-average: '18.163187499999985'
+average: '18.159938271604926'
 ---
 
 Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:

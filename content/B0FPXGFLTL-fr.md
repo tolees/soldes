@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'LEGO Fortnite Monsieur Tomate 77079 | Jouet pour enfant dès 10 ans décoration de chambre ou bureau figurine interactive restaurant cadeau gaming 210 pièces'
-date: 2026-12-08 18:49:04
+date: 2026-12-10 14:58:51
 image: 'https://m.media-amazon.com/images/I/51vV94ncS-L._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇫🇷'
 brand: ''
 buyurl: 'https://www.amazon.fr/dp/B0FPXGFLTL/?tag=tolees0d-21'
 descuento: '40.03'
-average: '9.464228571428551'
+average: '9.4588700564971546'
 ---
 
 Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:

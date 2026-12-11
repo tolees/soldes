@@ -29,10 +29,10 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 ℹ️:
 
 - Idéal pour décorer et personnaliser cartes, menus… mais aussi vos cadres en bois, bouteilles en verre, vases...
-- Pour tous supports et surfaces claires ou foncées : papier, bois, carton, verre, métal, caoutchouc, plastique, tissu...
-- Encre faible odeur (sans xylène)
-- Peinture pigmentée à base dhuile, permanente, opaque, couvrante et lumineuse
 - Marqueur peinture permanent, pointe conique fine, corps en aluminium
+- Pour tous supports et surfaces claires ou foncées : papier, bois, carton, verre, métal, caoutchouc, plastique, tissu...
+- Peinture pigmentée à base dhuile, permanente, opaque, couvrante et lumineuse
+- Encre faible odeur (sans xylène)
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B09ZFYZ1L3{{</world>}}

@@ -28,11 +28,11 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Fermeture à lacets.
-- Chaussant standard.
+- Semelle extérieure en caoutchouc.
 - Doublure textile.
 - Tige textile et synthétique.
-- Semelle extérieure en caoutchouc.
+- Fermeture à lacets.
+- Chaussant standard.
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B0DHVSTX1X{{</world>}}

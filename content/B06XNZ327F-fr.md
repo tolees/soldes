@@ -28,13 +28,13 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Semelle intérieure: Synthétique
-- Doublure: Maille
-- Type de talons: Plat
-- Matériau de semelle: Caoutchouc
 - Dessus: Cuir
+- Matériau de semelle: Caoutchouc
+- Type de talons: Plat
 - Semelle intérieure amovible: false
 - Taille: Les chaussures Geox taillent grand, donc nous vous conseillons de choisir une demi-pointure de moins que votre pointure habituelle
+- Doublure: Maille
+- Semelle intérieure: Synthétique
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B06XNZ327F{{</world>}}

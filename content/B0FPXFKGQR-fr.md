@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'LEGO Technic Voiture de course BMW M4 GT3 EVO 42226 | Jeu de construction pour enfant dès 11 ans maquette moteur V6 direction & portes cadeau gaming pour ado 747 pièces'
-date: 2026-12-09 18:19:05
+date: 2026-12-10 22:36:01
 image: 'https://m.media-amazon.com/images/I/51ODoWjsccL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇫🇷'
 brand: ''
 buyurl: 'https://www.amazon.fr/dp/B0FPXFKGQR/?tag=tolees0d-21'
 descuento: '34.61'
-average: '43.389142857142879'
+average: '43.364444444444466'
 ---
 
 Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:

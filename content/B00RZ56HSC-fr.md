@@ -28,13 +28,13 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Technologie de la batterie: batterie humide
-- Dimensions (L x P x H): 315 x 175 x 175 mm
-- Modèle no. 580406074
-- Tension: 12 V
-- Capacité (Ah): 80 Ah
 - Poids de larticle: 19,21 kg
+- Technologie de la batterie: batterie humide
+- Tension: 12 V
 - Courant dessai à froid: 740 A
+- Dimensions (L x P x H): 315 x 175 x 175 mm
+- Capacité (Ah): 80 Ah
+- Modèle no. 580406074
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})
 {{<world>}}B00RZ56HSC{{</world>}}

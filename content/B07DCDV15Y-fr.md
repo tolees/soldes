@@ -28,11 +28,11 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Bande PUMA sur le côté
+- Marque PUMA sur la languette et sur les côtés
 - Semelle intermédiaire et extérieure en caoutchouc
 - Laçage continu pour un maintien en sécurité
 - Matière supérieure en cuir
-- Marque PUMA sur la languette et sur les côtés
+- Bande PUMA sur le côté
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B07DCDV15Y{{</world>}}

@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'LEGO Pokémon Goinfrex 72150 | Set pour adulte déco pour chambre ou salon figurine anime maquette DIY membres tête idée cadeau gaming 757 pièces'
-date: 2026-12-09 10:10:23
+date: 2026-12-10 15:05:27
 image: 'https://m.media-amazon.com/images/I/41YioQPio1L._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇫🇷'
 brand: ''
 buyurl: 'https://www.amazon.fr/dp/B0GGSN6QGL/?tag=tolees0d-21'
 descuento: '35.85'
-average: '46.945'
+average: '46.263333333333335'
 ---
 
 Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:

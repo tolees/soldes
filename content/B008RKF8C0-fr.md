@@ -28,8 +28,8 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Apporte les protéines et les acides aminés nécessaires au bien-être de vos poissons
 - Améliore le bien-être des poissons Encore plus pratique grâce au bouchon verseur
+- Apporte les protéines et les acides aminés nécessaires au bien-être de vos poissons
 - Conseils dutilisation : A distribuer plusieurs fois par jour en petites rations
 - Mélange de flocons idéalement équilibrés pour assurer une alimentation diversifiée et variée
 - Aliment complet en flocons de grande qualité pour tous les poissons rouges et deau froide

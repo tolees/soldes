@@ -28,9 +28,9 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Matière du couvercle: Pin
 - Dimensions = L. 14.50 x P.8.50 x H. 12.50 cm | Capacité = 0.65 litres | Poids = 0.385 kg |
 - Matière de la structure: Verre
+- Matière du couvercle: Pin
 - Format: Rond
 
 [🛒 Achète-le!!]({{< param buyurl >}})

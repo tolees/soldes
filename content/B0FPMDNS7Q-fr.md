@@ -28,16 +28,16 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Combine trois fonctions en un seul outil : perçage, percussion et vissage
 - Batterie PowerShare compatible avec tous les outils Worx 20V, 40V et 80V MAX.
-- Garantie 3 ans (2 + 1 offert) sous réserve d’enregistrement sous 30 jours sur eu.worx.com
-- Poignée ergonomique avec grip souple pour une prise en main confortable
-- Livré avec 10 forets pour le béton, le bois et le métal, prêt pour tous les travaux
-- Perce facilement le béton jusqu’à 13 mm grâce à une énergie d’impact de 1,2 J
-- Faibles vibrations pour un confort optimal et un meilleur contrôle
 - Interrupteur de marche arrière intégré pour un usage encore plus polyvalent
-- Vitesse variable pour s’adapter à tous les matériaux et types d’applications
+- Combine trois fonctions en un seul outil : perçage, percussion et vissage
+- Perce facilement le béton jusqu’à 13 mm grâce à une énergie d’impact de 1,2 J
+- Poignée ergonomique avec grip souple pour une prise en main confortable
+- Garantie 3 ans (2 + 1 offert) sous réserve d’enregistrement sous 30 jours sur eu.worx.com
 - Design léger qui réduit la fatigue lors des longues sessions de perçage
+- Vitesse variable pour s’adapter à tous les matériaux et types d’applications
+- Livré avec 10 forets pour le béton, le bois et le métal, prêt pour tous les travaux
+- Faibles vibrations pour un confort optimal et un meilleur contrôle
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B0FPMDNS7Q{{</world>}}

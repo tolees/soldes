@@ -28,11 +28,11 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Dureté OH
-- Forme hexagonale
-- Tige en bois
-- protégé contre la casse grâce à un collage spécial
 - Épaisseur de la mine 3,6
+- Dureté OH
+- Tige en bois
+- Forme hexagonale
+- protégé contre la casse grâce à un collage spécial
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})
 {{<world>}}B01FDKQG2W{{</world>}}

@@ -28,10 +28,10 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Couleur : noir
 - XL EXTRALIGHT, tout en légèreté et absorption des chocs
-- Tige : Cuir (Cuir de vachette)
 - Semelle extérieure / Caracteristiques : EVA pour plus de légèreté
+- Couleur : noir
+- Tige : Cuir (Cuir de vachette)
 - Coutures à 360° pour une meilleure durabilité
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})

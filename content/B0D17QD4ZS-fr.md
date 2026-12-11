@@ -28,11 +28,11 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Poches zippées pour les mains.
 - Base à cordon de serrage élastique ajustable.
-- CLIMAPROOF.
 - Coupe standard.
 - Partie extérieure : 100 % polyester (recyclé). Partie intérieure : 100 % polyester (recyclé).
+- Poches zippées pour les mains.
+- CLIMAPROOF.
 - Zip sur toute la longueur, col montant et capuche.
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})

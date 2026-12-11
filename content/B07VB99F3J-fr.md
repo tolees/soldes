@@ -28,9 +28,9 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Maille athlétique douce et tige synthétique
-- Semelle intermédiaire très flexible et semelle extérieure en caoutchouc
 - Semelle intérieure confortable en mousse à mémoire de forme refroidie à lair
+- Semelle intermédiaire très flexible et semelle extérieure en caoutchouc
+- Maille athlétique douce et tige synthétique
 - Baskets dentraînement confortables et sportives à enfiler
 
 [🛒 Achète-le!!]({{< param buyurl >}})

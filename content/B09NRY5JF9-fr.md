@@ -29,8 +29,8 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 ℹ️:
 
 - Plat
-- Enfiler
 - Synthetic
+- Enfiler
 - Caoutchouc
 
 [🛒 Achète-le!!]({{< param buyurl >}})

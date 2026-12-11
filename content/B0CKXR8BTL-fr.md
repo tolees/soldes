@@ -28,12 +28,12 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Chaussant standard.
-- Doublure textile.
 - Semelle extérieure Traxion.
+- Chaussant standard.
+- Tige textile avec bout renforcé.
 - Fermeture à lacets.
 - Semelle intermédiaire en EVA.
-- Tige textile avec bout renforcé.
+- Doublure textile.
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})
 {{<world>}}B0CKXR8BTL{{</world>}}

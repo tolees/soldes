@@ -28,9 +28,9 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Fermeture : Lacets
 - Pointure : 46 EU
 - Genre : Masculin
+- Fermeture : Lacets
 - Age : Adulte
 - Matière : Textile
 

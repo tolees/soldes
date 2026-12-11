@@ -28,10 +28,10 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Manche gomme Rouge
-- Poignard MORA ELDRISS
-- Lame 6 cm inox
 - Etui rigide Rouge
+- Poignard MORA ELDRISS
+- Manche gomme Rouge
+- Lame 6 cm inox
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B01M0BD35D{{</world>}}

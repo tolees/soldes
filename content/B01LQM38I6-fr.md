@@ -28,11 +28,11 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
+- Hauteur du talon : 3,00 cm
+- Résistant à leau
 - Matériau principal : nappa, matériau de doublure : fourrure naturelle/fourrure réelle Matériau de la semelle intérieure : caoutchouc naturel Semelle amovible Insert : oui
 - Fabriqué en Espagne
 - Panama Jack Bottes de motard pour homme, Castaño / Chestnut
-- Résistant à leau
-- Hauteur du talon : 3,00 cm
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})
 {{<world>}}B01LQM38I6{{</world>}}

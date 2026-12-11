@@ -29,8 +29,8 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 ℹ️:
 
 - Designer: Adam Goodrum
-- Parfaite idée cadeau
 - Lavage à la main uniquement
+- Parfaite idée cadeau
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B06WRNDZR3{{</world>}}

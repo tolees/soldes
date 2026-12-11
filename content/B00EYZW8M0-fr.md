@@ -28,8 +28,8 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Enduit détanchéité pour joints de moteur et carters
 - Résistance aux températures et pressions élevées
+- Enduit détanchéité pour joints de moteur et carters
 - Etanchéité parfaite
 - Sans action corrosive sur les caoutchoucs et les métaux
 - Grande résistance chimique

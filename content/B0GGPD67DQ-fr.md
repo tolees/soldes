@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'LEGO Architecture Tower Bridge 21067 | Set pour adulte décoration 3D pour étagère maquette miniature DIY pont levant Tamise idée cadeau 3745 pièces'
-date: 2026-12-09 14:15:43
+date: 2026-12-10 15:04:34
 image: 'https://m.media-amazon.com/images/I/5132BhQO8GL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇫🇷'
 brand: ''
 buyurl: 'https://www.amazon.fr/dp/B0GGPD67DQ/?tag=tolees0d-21'
 descuento: '36.83'
-average: '199.74'
+average: '196.32333333333332'
 ---
 
 C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:

@@ -30,9 +30,9 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 - Compartiment double à fermeture éclair pour garder vos affaires en sécurité
 - Fabriqué dans un mélange 60% nylon 40% polyester
-- Hauteur : 51 cm, Largeur : 32,5 cm, Profondeur : 24 cm
 - Système de roulement facile pour naviguer dans les rues de la ville, les aéroports achalandés et encore
 - Des sangles de compression et de fixation pour garantir un maintien idéal pendant le transport
+- Hauteur : 51 cm, Largeur : 32,5 cm, Profondeur : 24 cm
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B0771GLCZL{{</world>}}

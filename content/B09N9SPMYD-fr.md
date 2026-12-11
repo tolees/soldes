@@ -28,10 +28,10 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Dessus en cuir et textile
-- La semelle intermédiaire en EVA est légère et confortable
-- Coupe basse pour une silhouette élégante et sophistiquée
 - Dessus en cuir pour un confort optimal
+- Coupe basse pour une silhouette élégante et sophistiquée
+- La semelle intermédiaire en EVA est légère et confortable
+- Dessus en cuir et textile
 - Semelle extérieure en caoutchouc pour plus de traction et de durabilité
 
 [🛒 Achète-le!!]({{< param buyurl >}})

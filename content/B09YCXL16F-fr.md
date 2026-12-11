@@ -28,9 +28,9 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Semelle extérieure flexible
 - Skechers Mains libres pour un ajustement facile
 - Talon de 3,2 cm
+- Semelle extérieure flexible
 - Dessus en maille jersey avec lacets extensibles
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})

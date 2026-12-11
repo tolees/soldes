@@ -28,14 +28,14 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- 55 % coton, 36 % polyester (recyclé), 9 % viscose.
-- Bords-côtes aux poignets et à la base.
-- Emmanchures tombantes.
-- 95 % coton, 5 % élasthanne.
-- Contient au moins 70 % de matériaux recyclés et renouvelables.
-- Coupe standard.
 - Zip sur toute la longueur avec capuche réglable par cordon de serrage.
+- Contient au moins 70 % de matériaux recyclés et renouvelables.
+- Emmanchures tombantes.
 - Poches kangourou.
+- 55 % coton, 36 % polyester (recyclé), 9 % viscose.
+- Coupe standard.
+- 95 % coton, 5 % élasthanne.
+- Bords-côtes aux poignets et à la base.
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B0DJ1375FN{{</world>}}

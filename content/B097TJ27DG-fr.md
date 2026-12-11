@@ -28,12 +28,12 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Plat
-- Languette ultra rembourrée
-- Semelle intercalaire surélevée en mousse
-- Nike Court Vision Alta Womens Shoes
-- Enfiler
 - Inserts perforés sur la pointe
+- Nike Court Vision Alta Womens Shoes
+- Semelle intercalaire surélevée en mousse
+- Languette ultra rembourrée
+- Plat
+- Enfiler
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B097TJ27DG{{</world>}}

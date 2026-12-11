@@ -29,11 +29,11 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 ℹ️:
 
 - Nikon
-- Bouchon de boîtier BF-N1, Batterie Li-ion EN-EL25, Courroie AN-DC25, Câble USB UC-E24
-- 20.9 Mpixels
-- Zoom optique: 0.23 multiplier_x
 - Appareil photo numérique
 - Item Weight: 945.0 grams
+- Zoom optique: 0.23 multiplier_x
+- Bouchon de boîtier BF-N1, Batterie Li-ion EN-EL25, Courroie AN-DC25, Câble USB UC-E24
+- 20.9 Mpixels
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})
 {{<world>}}B0B5FCK2KN{{</world>}}

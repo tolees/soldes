@@ -28,10 +28,10 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- 30 Hauteur x 35.5 Largeur x 18.5 Profondeur cm
 - 0.4kg Poids x 12L Volume
-- Sac épaule Medium Avec Bretelle Ajustable
+- 30 Hauteur x 35.5 Largeur x 18.5 Profondeur cm
 - Hydrofuge
+- Sac épaule Medium Avec Bretelle Ajustable
 - 100% Polyamide
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})

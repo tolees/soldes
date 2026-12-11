@@ -28,11 +28,11 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Coupe basse
 - Logo PUMA Cat à la languette et sur lavant de la chaussure
-- Semelle intermédiaire EVA pour le confort
-- Matière supérieure en filet dADN Anzarun
 - Semelle extérieure en caoutchouc adhérente
+- Matière supérieure en filet dADN Anzarun
+- Semelle intermédiaire EVA pour le confort
+- Coupe basse
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B07S7QWPFZ{{</world>}}

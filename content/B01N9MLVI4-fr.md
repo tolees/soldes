@@ -28,9 +28,9 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Couleur : Jaune.
 - Formule prête à l’emploi
 - Produit de qualité.
+- Couleur : Jaune.
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})
 {{<world>}}B01N9MLVI4{{</world>}}

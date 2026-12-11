@@ -28,11 +28,11 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- - Verre: Verre Saphir
 - - Couleur de la Boîte: Gris
-- Boîtier
-- Mouvement
 - - Matérial de la Boîtier: Titane
+- Mouvement
+- Boîtier
+- - Verre: Verre Saphir
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})
 {{<world>}}B093HDB6M4{{</world>}}

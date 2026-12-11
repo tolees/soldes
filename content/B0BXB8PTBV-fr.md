@@ -29,8 +29,8 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 ℹ️:
 
 - Compatible Deezer, Spotify, Amazon Music
-- Connexions Bluetooth et USB
 - DAB+/ FM/ DAB recepteurs
+- Connexions Bluetooth et USB
 - Notre toute dernière mise à jour de la radio intelligente emblématique de la gamme Revival
 - WiFi connexion a linternet
 

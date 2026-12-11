@@ -28,12 +28,12 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- 2 tranches en même temps : le grille-pain Capri dispose de 2 fentes à pain pour dorer indépendamment les tranches de pain dans les 6 niveaux de grillage
 - Style méditerranéen : inspiré des couleurs Capri et Positano avec des finitions soignées et raffinées
-- 6 niveaux de brunissage : vous pouvez choisir le degré de brunissage du pain que vous préférez en réglant simplement le bouton rotatif; en quelques instants, vous aurez des tranches de pain grillées et dorées au bon endroit
-- Éjection automatique : une fois le degré de brunissage réglé atteint, la tranche de pain est automatiquement expulsée du grille-pain et est prête à préparer votre toast préféré
-- Choisissez votre essence : Capri Ligne ou Positano, découvrez toute la gamme
 - Dimensions de la fente (fentes) : grâce à la taille des fentes dune largeur totale de 4 cm (utilisable env. 3 cm) et une longueur de 14 cm, vous pouvez griller différents types de pain
+- Éjection automatique : une fois le degré de brunissage réglé atteint, la tranche de pain est automatiquement expulsée du grille-pain et est prête à préparer votre toast préféré
+- 2 tranches en même temps : le grille-pain Capri dispose de 2 fentes à pain pour dorer indépendamment les tranches de pain dans les 6 niveaux de grillage
+- 6 niveaux de brunissage : vous pouvez choisir le degré de brunissage du pain que vous préférez en réglant simplement le bouton rotatif; en quelques instants, vous aurez des tranches de pain grillées et dorées au bon endroit
+- Choisissez votre essence : Capri Ligne ou Positano, découvrez toute la gamme
 - Tiroir ramasse-miettes : le plateau amovible assure un nettoyage facile et le support de câble inférieur permet de le ranger dans un petit espace
 
 [🛒 Achète-le!!]({{< param buyurl >}})

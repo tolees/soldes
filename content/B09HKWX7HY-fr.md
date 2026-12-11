@@ -28,8 +28,8 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Pierre: Zircon cubique
 - Coleur: Argenté
+- Pierre: Zircon cubique
 - Marque: Pandora
 - Style: Alliance et anneau
 

@@ -28,11 +28,11 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
+- Ceci est un authentique produit Levi’s
+- Le blue-jean original depuis 1873
 - Nous nous associons à l’organisation Better Cotton Initiative pour améliorer la culture du coton dans le monde entier
 - Une toile vierge pour l’expression de soi
-- Ceci est un authentique produit Levi’s
 - Le jean à la coupe droite originale
-- Le blue-jean original depuis 1873
 - Un style américain
 - Fabriqué avec la technologie Water&ltLess - Utilise 96 % d’eau en moins que les techniques de finition standards
 

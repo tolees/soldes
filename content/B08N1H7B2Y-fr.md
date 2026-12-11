@@ -28,8 +28,8 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- matelassé
 - Veste
+- matelassé
 - Capuche
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})

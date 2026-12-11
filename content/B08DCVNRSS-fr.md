@@ -29,8 +29,8 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 ℹ️:
 
 - Dimensions : 28 × 23 × 46 cm
-- Couleur : gris/bleu
 - Sac de transport avion Wings
+- Couleur : gris/bleu
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})
 {{<world>}}B08DCVNRSS{{</world>}}

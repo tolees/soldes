@@ -28,13 +28,13 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Fermeture: À enfiler
+- Hauteur de la tige : Knöchel
 - Doublure: Synthétique
+- Fermeture: À enfiler
+- Type de talons: Plat
+- Dessus: Cuir
 - Largeur de la chaussure: Moyen
 - Matériau de semelle: Caoutchouc
-- Hauteur de la tige : Knöchel
-- Dessus: Cuir
-- Type de talons: Plat
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})
 {{<world>}}B08QW5QWK2{{</world>}}

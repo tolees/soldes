@@ -28,8 +28,8 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Fermeture: fermeture éclair
 - Doublure: Textile
+- Fermeture: fermeture éclair
 - Classique
 
 [🛒 Achète-le!!]({{< param buyurl >}})

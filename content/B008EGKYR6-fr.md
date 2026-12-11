@@ -29,8 +29,8 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 ℹ️:
 
 - Nombre détiquettes: 360
-- Idéales aussi pour des mailings originaux, et pour toute type dévènements spéciaux: mariage, naissance, anniversaire.
 - Afin de personnaliser des cadeaux, des invitations, des bouteilles de vin, utilisez les nouvelles étiquettes couleurs crème
+- Idéales aussi pour des mailings originaux, et pour toute type dévènements spéciaux: mariage, naissance, anniversaire.
 - Format: 63,5 x 42,3
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})

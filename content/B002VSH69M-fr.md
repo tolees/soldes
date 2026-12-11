@@ -28,10 +28,10 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Noir
+- Réf : M3310_38
 - Matière(s) : - Type de baskets : Montantes
 - Délais de livraison : 48h à 72H
-- Réf : M3310_38
+- Noir
 - Type de fermeture : Lacet
 
 [🛒 Achète-le!!]({{< param buyurl >}})

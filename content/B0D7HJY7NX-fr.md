@@ -28,12 +28,12 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Manches courtes
-- Popeline de pur coton
-- Branding Tommy Hilfiger
 - Drapeau Tommy Hilfiger brodé sur la poitrine
-- Col boutonné
 - Bande emblématique à lintérieur du col
+- Col boutonné
+- Branding Tommy Hilfiger
+- Popeline de pur coton
+- Manches courtes
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B0D7HJY7NX{{</world>}}

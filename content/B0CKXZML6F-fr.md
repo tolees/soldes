@@ -28,15 +28,15 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Semelle extérieure Traxion.
 - Chaussant standard.
-- Protection isolante PrimaLoft.
 - Tige en suède.
 - Fermeture à lacets.
-- Doublure textile.
 - Contient au moins 20 % de matériaux recyclés et renouvelables.
-- Drop semelle intermédiaire : 10 mm (talon : 25 mm / avant-pied : 15 mm).
+- Protection isolante PrimaLoft.
 - Technologie COLD.RDY avec finition déperlante.
+- Semelle extérieure Traxion.
+- Doublure textile.
+- Drop semelle intermédiaire : 10 mm (talon : 25 mm / avant-pied : 15 mm).
 - Poids : 540 g (pointure 42 2/3).
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})

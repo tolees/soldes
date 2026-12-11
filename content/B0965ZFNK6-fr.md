@@ -28,10 +28,10 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Plat
 - Nike Air Max SC Mens Shoes
-- Confort de port eleve
 - Enfiler
+- Confort de port eleve
+- Plat
 - Liberte de mouvements absolue
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})

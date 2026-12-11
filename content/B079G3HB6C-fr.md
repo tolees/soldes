@@ -30,9 +30,9 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 - XL extra léger pour plus de légèreté et dabsorption des chocs
 - Semelle intérieure : OrthoLite pour amortir
-- Semelle extérieure/caractéristiques : EVA pour la légèreté
 - Dessus : cuir (cuir de veau)
 - Couleur : noir
+- Semelle extérieure/caractéristiques : EVA pour la légèreté
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})
 {{<world>}}B079G3HB6C{{</world>}}

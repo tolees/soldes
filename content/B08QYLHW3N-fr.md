@@ -28,10 +28,10 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Col et languette rembourrés de mousse pour plus de confort et de soutien
-- Languette légère en maille
 - Dessus en cuir nubuck et/ou en cuir (selon la couleur)
+- Languette légère en maille
 - Trous daération pour plus de respirabilité
+- Col et languette rembourrés de mousse pour plus de confort et de soutien
 - La surface de roulement emblématique de DC
 
 [🛒 Achète-le!!]({{< param buyurl >}})

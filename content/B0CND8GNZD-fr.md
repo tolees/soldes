@@ -29,8 +29,8 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 ℹ️:
 
 - argent sterling
-- Fabriqué en cristal
 - Noir
+- Fabriqué en cristal
 - Émail
 - Taille 58
 

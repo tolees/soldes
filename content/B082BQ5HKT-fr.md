@@ -29,12 +29,12 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 ℹ️:
 
 - Enrouleur de cordon avec dépot de fiche, sert également de serrure
-- Temps de cuisson réglable à l‘infini
-- Cônes croustillants aux armoiries de la Frise orientale
-- Plaques de cuisson 14,5 cm Ø
-- Information optique quand prêt par feu de signalisation cuisson
 - Boîtier en métal laqué bleu
+- Cônes croustillants aux armoiries de la Frise orientale
 - Revêtement antiadhésif pour une cuisson peu grasse
+- Information optique quand prêt par feu de signalisation cuisson
+- Temps de cuisson réglable à l‘infini
+- Plaques de cuisson 14,5 cm Ø
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B082BQ5HKT{{</world>}}

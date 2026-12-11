@@ -28,10 +28,10 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- 2 poches basses zippées & 1 poche intérieure zippée
-- Fermeture zippée
-- Finitions poignets en bord côte
 - Capuche fixe ajustable
+- 2 poches basses zippées & 1 poche intérieure zippée
+- Finitions poignets en bord côte
+- Fermeture zippée
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})
 {{<world>}}B09VYDX4B8{{</world>}}

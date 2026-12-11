@@ -28,8 +28,8 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Blanc ASA
 - Couvercle et touche de déclenchement
+- Blanc ASA
 - Simple touche AP128
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})

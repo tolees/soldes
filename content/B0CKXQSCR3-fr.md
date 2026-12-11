@@ -28,16 +28,16 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Doublure textile
-- Assise plantaire Cloudfoam Plus
-- Fermeture à lacets
-- Drop semelle intermédiaire : 5 mm (talon 29 mm / avant-pied 24 mm).
-- Coupe standard
 - Semelle extérieure en caoutchouc
+- Coupe standard
 - Poids : 306 g (pointure 42 2/3)
-- Drop semelle intermédiaire : 5 mm (talon 29 mm/avant-pied 24 mm)
+- Fermeture à lacets
+- Assise plantaire Cloudfoam Plus
 - Tige en mesh
 - Semelle intermédiaire Bounce 2.0
+- Drop semelle intermédiaire : 5 mm (talon 29 mm/avant-pied 24 mm)
+- Doublure textile
+- Drop semelle intermédiaire : 5 mm (talon 29 mm / avant-pied 24 mm).
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B0CKXQSCR3{{</world>}}

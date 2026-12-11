@@ -28,9 +28,9 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Empeigne en mesh technique respirant
-- Idéal pour les longues distances et lentraînement quotidien
 - Amorti DNA LOFT v3 mis à jour
+- Idéal pour les longues distances et lentraînement quotidien
+- Empeigne en mesh technique respirant
 - Transitions fluides et naturelles
 - Support amélioré pour les rails de guidage
 

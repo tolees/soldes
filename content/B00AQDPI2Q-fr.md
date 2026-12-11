@@ -28,10 +28,10 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
+- Une couleur infaillible pour des lèvres comme fraîchement maquillées pendant 24h,
 - Duo à lèvres longue tenue 24h
 - Etape 1 : couleur vibrante non transfert
 - Etape 2 : baume confort hydratation et illuminateur
-- Une couleur infaillible pour des lèvres comme fraîchement maquillées pendant 24h,
 - Waterproof
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})

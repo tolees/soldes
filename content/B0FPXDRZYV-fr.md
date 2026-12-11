@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'LEGO Technic Voiture McLaren MCL39 F1 42228 | Set pour adulte maquette de voiture Formule 1 collector moteur V6 et différentiel idée cadeau 1675 pièces'
-date: 2026-12-09 10:02:29
+date: 2026-12-10 15:02:23
 image: 'https://m.media-amazon.com/images/I/41qSyHvIgrL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇫🇷'
 brand: ''
 buyurl: 'https://www.amazon.fr/dp/B0FPXDRZYV/?tag=tolees0d-21'
 descuento: '39.13'
-average: '145.7042857142857'
+average: '145.32333333333332'
 ---
 
 Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:

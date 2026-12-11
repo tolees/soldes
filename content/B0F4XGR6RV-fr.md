@@ -28,8 +28,8 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Design à cinq poches
 - Fermeture par bouton et zip
+- Design à cinq poches
 - Tissu super extensible
 - Passants de ceinture
 

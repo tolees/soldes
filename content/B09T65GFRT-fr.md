@@ -28,10 +28,10 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- À partir de 18 ans
 - Matériau : alliage Plastique et plastique
-- Pièces : 802 pièces
 - Gamme : Star Wars
+- Pièces : 802 pièces
+- À partir de 18 ans
 - Type : Jouet de construction
 
 [🛒 Achète-le!!]({{< param buyurl >}})

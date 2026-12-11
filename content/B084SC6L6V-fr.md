@@ -28,15 +28,15 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Idéale pour atteindre et couper facilement les branches hautes sans échelle
-- Élagueuse 2-en-1 avec guide de 20 cm pour des coupes en hauteur jusqu’à 3,6 m
 - Garantie 3 ans (2 + 1 offert) sous réserve d’enregistrement sous 30 jours sur worx-europe.com
+- Élagueuse 2-en-1 avec guide de 20 cm pour des coupes en hauteur jusqu’à 3,6 m
 - Système de tension automatique pour maintenir une chaîne toujours bien ajustée
-- Tête interchangeable pour transformer l’outil en taille-haies sur perche (wa0308 vendue séparément)
 - Outil télescopique performant pour les travaux d’élagage fréquents ou ponctuels
+- Idéale pour atteindre et couper facilement les branches hautes sans échelle
 - Angle de coupe réglable et poignée arrière pivotante pour une coupe confortable en toute position
-- Batterie PowerShare 20V compatible avec tous les outils WORX de la gamme 20V, 40V et 80V MAX.
 - Design léger et ergonomique pour un maniement facile même à bout de bras
+- Batterie PowerShare 20V compatible avec tous les outils WORX de la gamme 20V, 40V et 80V MAX.
+- Tête interchangeable pour transformer l’outil en taille-haies sur perche (wa0308 vendue séparément)
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})
 {{<world>}}B084SC6L6V{{</world>}}

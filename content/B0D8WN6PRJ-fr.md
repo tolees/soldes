@@ -28,10 +28,10 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
+- Largeur ajustable, bande à l’intérieur de l’ourlet
 - Poches cargo sur la cuisse, poche zippée placée en dessous sur l’un des côtés
 - Poches à empiècements avec extrafort, poche à monnaie
 - Braguette zippée
-- Largeur ajustable, bande à l’intérieur de l’ourlet
 - Poches arrière à rabat fermées par boutons-pression dissimulés
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})

@@ -28,12 +28,12 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Fermeture : synthétique
-- Doublure : doublure froide
 - Largeur de la chaussure : large
 - Matériau extérieur : cuir
-- Forme du talon : plat
 - Matériau intérieur : textile
+- Doublure : doublure froide
+- Fermeture : synthétique
+- Forme du talon : plat
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B07W3PL1JZ{{</world>}}

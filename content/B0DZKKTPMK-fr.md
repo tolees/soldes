@@ -28,10 +28,10 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Lavable en machine
-- Mousse à mémoire de forme refroidie à lair
 - Produit végétalien
+- Mousse à mémoire de forme refroidie à lair
 - Coupe décontractée
+- Lavable en machine
 - Slip-Ins
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})

@@ -28,8 +28,8 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- EAN 4950344353460
 - Échelle 1:35
+- EAN 4950344353460
 - Tamiya 35346
 
 [🛒 Achète-le!!]({{< param buyurl >}})

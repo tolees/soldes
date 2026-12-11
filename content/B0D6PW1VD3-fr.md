@@ -28,10 +28,10 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Slip-Ins
 - Mousse viscoélastique
 - Slip Ins intégrés
 - Produit végétalien
+- Slip-Ins
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B0D6PW1VD3{{</world>}}

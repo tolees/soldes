@@ -29,8 +29,8 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 ℹ️:
 
 - Col montant
-- Capuche fixe à cordon de serrage avec stoppeurs
 - Deux poches à bouton-pression à lavant
+- Capuche fixe à cordon de serrage avec stoppeurs
 - Fermeture Éclair
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})

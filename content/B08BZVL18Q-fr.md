@@ -28,9 +28,9 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Taille : 45 EU
-- Saison : Printemps Été
 - Couleur : Marron
+- Saison : Printemps Été
+- Taille : 45 EU
 - Fermeture : Lacets
 - Matière : Coton
 

@@ -28,10 +28,10 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- UNE QUALITÉ ÉPROUVÉE : Connue dans le monde entier pour sa qualité et sa simplicité, la marque propose depuis 1985 un vaste choix de modèles déclinés dans les célèbres coloris bleu foncé, blanc et rouge.
 - EXCELLENT CONFORT : ce t-shirt en coton, à manches courtes et aux lignes décontractées, convient à tous types de corps.
-- SOBRE ET CLASSE : ce modèle en coton, très agréable à porter, est parfait pour être à l’aise pendant vos loisirs. Le branding Tommy Hilfiger sublime votre tenue.
 - EN TOUTE OCCASION : une pièce aux lignes épurées très agréable à porter. Elle va parfaitement avec un jean ou un pantalon élégant, avec une tenue quotidienne ou un look sophistiqué.
+- UNE QUALITÉ ÉPROUVÉE : Connue dans le monde entier pour sa qualité et sa simplicité, la marque propose depuis 1985 un vaste choix de modèles déclinés dans les célèbres coloris bleu foncé, blanc et rouge.
+- SOBRE ET CLASSE : ce modèle en coton, très agréable à porter, est parfait pour être à l’aise pendant vos loisirs. Le branding Tommy Hilfiger sublime votre tenue.
 - MATIÈRE ET ENTRETIEN : 100 % coton régénératif. Lavage et séchage en machine.
 
 [🛒 Achète-le!!]({{< param buyurl >}})

@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'LEGO Editions Scuderia Ferrari HP Casque de Lewis Hamilton 43022 | Jeu de construction dès 14 ans maquette F1 minifigurine collector décoration idée cadeau pour ado ou adulte 884 pièces'
-date: 2026-12-09 18:17:43
+date: 2026-12-10 22:35:26
 image: 'https://m.media-amazon.com/images/I/41kTxp3CquL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇫🇷'
 brand: ''
 buyurl: 'https://www.amazon.fr/dp/B0FPXFB54W/?tag=tolees0d-21'
 descuento: '35.90'
-average: '57.963333333333338'
+average: '57.922857142857147'
 ---
 
 Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:

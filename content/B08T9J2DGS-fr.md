@@ -29,11 +29,11 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 ℹ️:
 
 - Manche 3/4
-- Hand Wash Only
 - Fermeture: Enfiler
+- Hand Wash Only
+- Coton
 - Type de col: Col une pièce
 - Regular Fit
-- Coton
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})
 {{<world>}}B08T9J2DGS{{</world>}}

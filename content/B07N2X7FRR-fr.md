@@ -28,12 +28,12 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- 2 TAILLES DE TASSE, Espresso et Lungo
-- Une machine à café ELEGANTE ET DESIGN
-- PRECHAUFFAGE RAPIDE EN 25 SECONDES
-- UN ASSORTIMENT DE CAPSULES OFFERT
-- ARRET AUTOMATIQUE après 9 minutes dinutilisation
 - ENGAGEMENT DE REPARABILITE 15 ANS au juste prix grâce à notre réseau de 6200 réparateurs dans le monde (pour contribuer à la protection de l’environnement et à la réduction des déchets)
+- UN ASSORTIMENT DE CAPSULES OFFERT
+- PRECHAUFFAGE RAPIDE EN 25 SECONDES
+- Une machine à café ELEGANTE ET DESIGN
+- ARRET AUTOMATIQUE après 9 minutes dinutilisation
+- 2 TAILLES DE TASSE, Espresso et Lungo
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B07N2X7FRR{{</world>}}

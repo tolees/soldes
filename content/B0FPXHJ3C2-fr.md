@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'LEGO City Le van LEGO 60500 | Camion jouet pour enfant dès 6 ans maquette avec 2 minifigurines accessoires chariot cadeau d’anniversaire 276 pièces'
-date: 2026-12-09 18:16:11
+date: 2026-12-10 22:31:19
 image: 'https://m.media-amazon.com/images/I/51BX+nY2E9L._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇫🇷'
 brand: ''
 buyurl: 'https://www.amazon.fr/dp/B0FPXHJ3C2/?tag=tolees0d-21'
 descuento: '36.41'
-average: '19.036486486486574'
+average: '19.036933333333419'
 ---
 
 Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:

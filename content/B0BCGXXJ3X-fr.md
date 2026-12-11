@@ -29,10 +29,10 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 ℹ️:
 
 - Semelle cupsole en caoutchouc
-- Fermeture à lacets
-- Tige en matière synthétique
 - Doublure synthétique
+- Tige en matière synthétique
 - Chaussant standard
+- Fermeture à lacets
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B0BCGXXJ3X{{</world>}}

@@ -30,8 +30,8 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 - Alimentation
 - PRIME FANLESS PX-500
-- Seasonic
 - Durable
+- Seasonic
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B0869RSK7X{{</world>}}

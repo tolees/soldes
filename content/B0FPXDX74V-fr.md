@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'LEGO Harry Potter Le château de Poudlard : la cérémonie du Choixpeau 76460 | Jouet pour enfant dès 7 ans minifigurine d’Hermione Patronus collector baguettes magiques idée cadeau 124 pièces'
-date: 2026-12-09 10:02:52
+date: 2026-12-10 15:02:30
 image: 'https://m.media-amazon.com/images/I/51JjE-84WOL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇫🇷'
 brand: ''
 buyurl: 'https://www.amazon.fr/dp/B0FPXDX74V/?tag=tolees0d-21'
 descuento: '40.63'
-average: '10.403333333333334'
+average: '10.0275'
 ---
 
 Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:

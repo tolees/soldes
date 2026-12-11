@@ -28,11 +28,11 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
+- en plastique
+- avec bouchon à vis confortable
+- profondeur dinstallation minimum 10 mm
 - avec joint (TPR) 360° et fermeture magnétique
 - trappe transparente, silencieuse
-- avec bouchon à vis confortable
-- en plastique
-- profondeur dinstallation minimum 10 mm
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B07XQLGXWJ{{</world>}}

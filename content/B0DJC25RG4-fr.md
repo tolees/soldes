@@ -28,12 +28,12 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Bout : Arrondi
-- Talon : Plat
-- Semelle extérieure : Caoutchouc
 - Largeur : Régulière
-- Doublure : Textile
+- Talon : Plat
+- Bout : Arrondi
 - Fermeture : À lacets
+- Doublure : Textile
+- Semelle extérieure : Caoutchouc
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})
 {{<world>}}B0DJC25RG4{{</world>}}

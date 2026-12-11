@@ -28,8 +28,8 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Pour flûtes à bec soprano
 - Nettoyeur en laine, coloré
+- Pour flûtes à bec soprano
 - Longueur 20 cm
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})

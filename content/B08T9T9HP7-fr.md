@@ -28,12 +28,12 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Manche longue
-- Regular
-- Lavage à la main seulement
-- 80% Coton, 20% Polyester
-- Type de col: sweatshirt
 - Fermeture: Enfiler
+- Lavage à la main seulement
+- Regular
+- Manche longue
+- Type de col: sweatshirt
+- 80% Coton, 20% Polyester
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B08T9T9HP7{{</world>}}

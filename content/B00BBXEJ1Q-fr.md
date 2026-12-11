@@ -28,9 +28,9 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Balancelle automatique tout confort
-- 2 jouets en peluche à emporter partout avec vous
 - Réglage sur 2 positions pour une assise relax
+- 2 jouets en peluche à emporter partout avec vous
+- Balancelle automatique tout confort
 - Rires et diversion assurés !
 - Bébé fait virevolter ses adorables petits amis
 

@@ -28,25 +28,25 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
+- finition déperlante DWR
+- Capuche fixe avec Cordon de serrage unidirectionnel
+- doublure du corps en maillefilet
+- doublure de la mentonnière et nuque en Tricot brossé
+- Capuche fixe avec Cordon de serrage unidirectionnel
+- Cordon de serrage élastique à la capuche et à lourlet
+- doublure de la mentonnière et nuque en Tricot brossé
+- finition déperlante DWR
+- Deux poches principales zippées à rabat
+- Fermeture zippée sur lavant avec glissière inversée et finition résistante à leau
+- doublure du corps en maillefilet
+- Cordon de serrage élastique à la capuche et à lourlet
+- Tissu DryVent2 épaisseurs imperméable, respirant et à coutures scellées
+- Manchettes élastiquées
+- Deux poches principales zippées à rabat
+- Fermeture zippée sur lavant avec glissière inversée et finition résistante à leau
+- Manchettes élastiquées
+- Tissu DryVent2 épaisseurs imperméable, respirant et à coutures scellées
 - Logo Imprimé par transfert thermique
-- Manchettes élastiquées
-- Fermeture zippée sur lavant avec glissière inversée et finition résistante à leau
-- Cordon de serrage élastique à la capuche et à lourlet
-- doublure du corps en maillefilet
-- Capuche fixe avec Cordon de serrage unidirectionnel
-- Deux poches principales zippées à rabat
-- Manchettes élastiquées
-- Tissu DryVent2 épaisseurs imperméable, respirant et à coutures scellées
-- finition déperlante DWR
-- doublure du corps en maillefilet
-- Deux poches principales zippées à rabat
-- Tissu DryVent2 épaisseurs imperméable, respirant et à coutures scellées
-- Fermeture zippée sur lavant avec glissière inversée et finition résistante à leau
-- Cordon de serrage élastique à la capuche et à lourlet
-- finition déperlante DWR
-- doublure de la mentonnière et nuque en Tricot brossé
-- doublure de la mentonnière et nuque en Tricot brossé
-- Capuche fixe avec Cordon de serrage unidirectionnel
 - Logo Imprimé par transfert thermique
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})

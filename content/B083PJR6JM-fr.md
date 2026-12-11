@@ -28,11 +28,11 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Lacets en coton biologique
-- Doublure en mesh de polyester recyclé
-- Colle à base deau
 - Empeigne en suède et semelle en caoutchouc recyclé
+- Colle à base deau
+- Doublure en mesh de polyester recyclé
 - Style Element classique
+- Lacets en coton biologique
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})
 {{<world>}}B083PJR6JM{{</world>}}

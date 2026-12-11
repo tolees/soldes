@@ -28,10 +28,10 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Col de chemise
-- Fermeture à boutons
-- Poignets réglables, fermeture à boutons
 - Empiècement dépaule avec passant
+- Col de chemise
+- Poignets réglables, fermeture à boutons
+- Fermeture à boutons
 - Poche poitrine, fermeture à boutons
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})

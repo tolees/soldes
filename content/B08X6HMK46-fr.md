@@ -29,9 +29,9 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 ℹ️:
 
 - Type : Etagères
-- Couleur : Beige
 - Matière : Bois
 - Présentoir à décorer
+- Couleur : Beige
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})
 {{<world>}}B08X6HMK46{{</world>}}

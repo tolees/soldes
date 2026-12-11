@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'LEGO Marvel Le robot de Miles Morales contre Spider-Man 2099 - 76337 | Jouet pour enfant dès 6 ans figurine d’action jouet super-héros 2 minifigurines toile tranchante idée cadeau 135 pièces'
-date: 2026-12-09 18:12:05
+date: 2026-12-10 18:19:43
 image: 'https://m.media-amazon.com/images/I/51YPfABSDML._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇫🇷'
 brand: ''
 buyurl: 'https://www.amazon.fr/dp/B0FPXGZQ1Y/?tag=tolees0d-21'
 descuento: '33.96'
-average: '9.913624999999989'
+average: '9.9134567901234458'
 ---
 
 C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:

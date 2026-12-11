@@ -28,8 +28,8 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Facile et rapide à enfiler
 - Respirant
+- Facile et rapide à enfiler
 - Agréable à porter
 - Fermeture Velcro unique et lacets élastiques
 

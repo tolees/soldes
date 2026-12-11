@@ -30,8 +30,8 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 - Visage humide puis massage doucement une petite quantité de lavage du visage sur la peau dans des mouvements circulaires
 - Se concentrant sur le front, le nez et le menton
-- Bio-organique organique le miel de manuka possède une foule de propriétés rétablissant es, nourrissantes et rajeunissantes
 - Rincer à leau froide
+- Bio-organique organique le miel de manuka possède une foule de propriétés rétablissant es, nourrissantes et rajeunissantes
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B071GRJHZT{{</world>}}

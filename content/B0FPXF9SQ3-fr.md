@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'LEGO Editions Vinicius Jr. – Best of 43027 | Jouet pour enfant dès 10 ans et adulte minifigurine collector décoration de chambre jeu football idée cadeau 510 pièces'
-date: 2026-12-07 10:38:05
+date: 2026-12-10 15:03:07
 image: 'https://m.media-amazon.com/images/I/51BhKGskiUL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇫🇷'
 brand: ''
 buyurl: 'https://www.amazon.fr/dp/B0FPXF9SQ3/?tag=tolees0d-21'
 descuento: '33.34'
-average: '19.921428571428571'
+average: '19.922394366197182'
 ---
 
 C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:

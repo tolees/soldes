@@ -28,10 +28,10 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- The logo brodé
-- Une visière incurvée et un bandeau interne évacuant lhumidité gardent votre visage au frais et au sec
 - Il est parfait pour une journée dans le parc ou pour les journées de détente à la maison dans le jardin
 - Coupe classique
+- Une visière incurvée et un bandeau interne évacuant lhumidité gardent votre visage au frais et au sec
+- The logo brodé
 - Réglable à larrière
 
 [🛒 Achète-le!!]({{< param buyurl >}})

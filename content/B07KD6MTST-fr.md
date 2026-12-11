@@ -28,8 +28,8 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Logo Nike sur la poitrine
 - Coupe régulière
+- Logo Nike sur la poitrine
 - Col rond côtelé
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})

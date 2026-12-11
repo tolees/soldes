@@ -28,9 +28,9 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- eau chaude,appareil à eau chaude,thé,thermoplongeur
 - bouilloire,automate,électrique,rapide,structure
 - rayé,design,bouilloire design,Inspire,Noir,24361-70
+- eau chaude,appareil à eau chaude,thé,thermoplongeur
 - eau chaude,litre,théière,anticalcaire,dispensateur deau chaude
 - bouilloire,eau,chauffe-eau,chauffe-eau,théière
 

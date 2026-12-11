@@ -28,10 +28,10 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Ras du cou côtelé
-- Matériel: Polyester
 - Tissu Nike dry
 - Ajustement régulier
+- Matériel: Polyester
+- Ras du cou côtelé
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B07WLLNH1D{{</world>}}

@@ -28,9 +28,9 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
+- G991B
 - Type de produit Tà Là PHONE CELLULAIRE
 - Android
-- G991B
 - Mémoire 128. GB
 
 [🛒 Achète-le!!]({{< param buyurl >}})

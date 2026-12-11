@@ -29,9 +29,9 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 ℹ️:
 
 - Modèle de tournage mixte
+- Série 3X Bois
 - Louisville Slugger Genuine Mix Batte de baseball transparente naturelle non finie – 33
 - Coupe
-- Série 3X Bois
 - Poignée finition naturelle/corps transparent
 
 [🛒 Achète-le!!]({{< param buyurl >}})

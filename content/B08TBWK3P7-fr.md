@@ -29,10 +29,10 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 ℹ️:
 
 - Normale
-- Lavage à la main seulement
+- 100% Polyester
 - Manche longue
 - Fermeture: Fermeture éclair
-- 100% Polyester
+- Lavage à la main seulement
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B08TBWK3P7{{</world>}}

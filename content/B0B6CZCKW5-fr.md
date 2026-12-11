@@ -28,10 +28,10 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Fermeture zippée
-- Empiècements côtelés sur les côtés et à la taille
-- Poignets côtelés, bord incurvé
 - Capuche avec col montant sur le devant et cordons de serrage
+- Empiècements côtelés sur les côtés et à la taille
+- Fermeture zippée
+- Poignets côtelés, bord incurvé
 - Poche kangourou fendue
 
 [🛒 Achète-le!!]({{< param buyurl >}})

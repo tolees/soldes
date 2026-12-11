@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'LEGO Harry Potter La Ford Anglia ensorcelée 76470 | Jouet pour ado dès 14 ans figurines de Harry maquette de voiture Ron Hedwige cadeau d’anniversaire 868 pièces'
-date: 2026-12-09 10:06:53
+date: 2026-12-10 14:59:16
 image: 'https://m.media-amazon.com/images/I/51xMbTEZ1mL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇫🇷'
 brand: ''
 buyurl: 'https://www.amazon.fr/dp/B0FPXGWLDH/?tag=tolees0d-21'
 descuento: '35.12'
-average: '50.712666666666628'
+average: '50.786874999999967'
 ---
 
 Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:

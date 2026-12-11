@@ -28,11 +28,11 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
+- No Closure
 - Manche longue
 - Lâche
-- 87% Acrylique, 13% Laine
 - Lavage en machine
-- No Closure
+- 87% Acrylique, 13% Laine
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B077TTYZK3{{</world>}}

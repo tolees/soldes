@@ -28,8 +28,8 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Ultra Flight
 - Tapis Goga refroidi par air
+- Ultra Flight
 - Mstrike
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})

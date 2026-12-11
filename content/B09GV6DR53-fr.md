@@ -28,10 +28,10 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Faites plaisir à un être cher avec ce coffret de trois bougies votives remplies, joliment présentées et parfaites pour nimporte quelle occasion
-- Un mélange de cires de soja pour une couleur chatoyante et une combustion harmonieuse
 - Le format des bougies votives remplies Yankee Candle est idéal pour découvrir votre nouveau parfum préféré
+- Faites plaisir à un être cher avec ce coffret de trois bougies votives remplies, joliment présentées et parfaites pour nimporte quelle occasion
 - Les étiquettes décoratives illustrées à la main offrent un visuel aussi envoûtant que le parfum quelles représentent
+- Un mélange de cires de soja pour une couleur chatoyante et une combustion harmonieuse
 - Un parfum fruité qui cristallise la douceur absolument délicieuse des généreuses cerises griottes bien mûres
 
 [🛒 Achète-le!!]({{< param buyurl >}})

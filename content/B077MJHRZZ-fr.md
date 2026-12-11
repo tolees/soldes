@@ -28,10 +28,10 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Homme > Chaussures > Sneakers
 - Couleur : noir
-- Référence : 364989-01-44
 - Marque : Puma
+- Homme > Chaussures > Sneakers
+- Référence : 364989-01-44
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B077MJHRZZ{{</world>}}

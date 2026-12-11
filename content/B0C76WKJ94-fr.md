@@ -28,8 +28,8 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Fermeture à lacets
 - Logo de la marque
+- Fermeture à lacets
 - Bout rond
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})

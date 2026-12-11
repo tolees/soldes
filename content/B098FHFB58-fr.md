@@ -28,9 +28,9 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
+- Lacet
 - Plat
 - Textile
-- Lacet
 - Toile
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})

@@ -28,10 +28,10 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Cest facile à mettre en place
-- Lavage en machine à 40 ° C
 - De 0 à 2 ans
+- Lavage en machine à 40 ° C
 - Imperméables et coupe-vent
+- Cest facile à mettre en place
 - Cape peut s’utiliser avec tous les porte-bébés BABYBJÖRN.
 
 [🛒 Achète-le!!]({{< param buyurl >}})

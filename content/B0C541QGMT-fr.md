@@ -28,11 +28,11 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Tige en suède
 - Semelle intermédiaire à amorti
+- Tige en suède
+- Doublure textile
 - Chaussant standard
 - Fermeture à lacets
-- Doublure textile
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B0C541QGMT{{</world>}}

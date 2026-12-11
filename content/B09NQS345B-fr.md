@@ -28,8 +28,8 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Semelle extérieure: EVA pour plus de légèreté (20% recyclé)
 - Ortholite smelle interne pour amorti et respirabilité
+- Semelle extérieure: EVA pour plus de légèreté (20% recyclé)
 - Certification Global Recycled Standard
 
 [🛒 Achète-le!!]({{< param buyurl >}})

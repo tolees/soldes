@@ -28,11 +28,11 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Semelle intérieure amovible en EVA. Dessus en textile
-- Isolation de 200 g
 - Bouchon antigel en feutre collé de 2,5 mm
-- Coque en caoutchouc thermique imperméable moulé par injection
+- Semelle intérieure amovible en EVA. Dessus en textile
 - Dessus en daim imperméable et textile. Construction imperméable à coutures scellées. Doublure textile. Les lacets ne sont pas étanches.
+- Isolation de 200 g
+- Coque en caoutchouc thermique imperméable moulé par injection
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B0CLSF2G93{{</world>}}

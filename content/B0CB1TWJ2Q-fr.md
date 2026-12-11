@@ -28,8 +28,8 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Semelle intermédiaire légère et flexible absorbant les chocs
 - Skechers Semelle intérieure confortable en mousse à mémoire de forme
+- Semelle intermédiaire légère et flexible absorbant les chocs
 - Skechers Logo
 - Dessus en maille géo avec lacets extensibles
 

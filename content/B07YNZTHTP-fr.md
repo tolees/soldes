@@ -28,9 +28,9 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
+- Aux et USB
 - Commande au volant
 - Châssis court
-- Aux et USB
 - Éclairage entièrement blanc
 - Radio FM/AM avec 1 sortie pré-sortie
 

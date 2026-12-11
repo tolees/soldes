@@ -28,8 +28,8 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Col polo
 - Patte à trois boutons
+- Col polo
 - Piqué de pur coton
 - Standard
 

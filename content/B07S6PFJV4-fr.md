@@ -29,10 +29,10 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 ℹ️:
 
 - Semelle intermédiaire EVA pour le confort
+- Logo PUMA sur la languette
 - Tige en textile à base de maille
 - Semelle en caoutchouc non marquante pour ladhérence
 - Chaussure basse
-- Logo PUMA sur la languette
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})
 {{<world>}}B07S6PFJV4{{</world>}}

@@ -28,10 +28,10 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Type de fermeture : SANS LACETS
-- Matériau extérieur :Cuir - Synthétique/PU
-- Matériau intérieur : Feutre
 - Matériau unique : Caoutchouc
+- Matériau intérieur : Feutre
+- Matériau extérieur :Cuir - Synthétique/PU
+- Type de fermeture : SANS LACETS
 - Type de talon : Sans talon
 
 [🛒 Achète-le!!]({{< param buyurl >}})

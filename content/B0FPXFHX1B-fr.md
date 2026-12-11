@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'LEGO DC La Batmobile de Batman v Superman 76331 | Jouet pour enfant dès 9 ans maquette collector de super-héros minifigurine voiture cadeau d’anniversaire 220 pièces'
-date: 2026-12-09 18:18:59
+date: 2026-12-10 22:35:54
 image: 'https://m.media-amazon.com/images/I/51vtYRSOhNL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇫🇷'
 brand: ''
 buyurl: 'https://www.amazon.fr/dp/B0FPXFHX1B/?tag=tolees0d-21'
 descuento: '35.11'
-average: '19.526181818181676'
+average: '19.524999999999864'
 ---
 
 C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:

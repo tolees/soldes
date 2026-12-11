@@ -28,9 +28,9 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- MF refroidi par air
 - BIO-DRI
 - Lavable en machine
+- MF refroidi par air
 - Mousse à mémoire de forme
 
 [🛒 Achète-le!!]({{< param buyurl >}})

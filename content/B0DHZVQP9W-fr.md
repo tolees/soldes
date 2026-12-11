@@ -28,8 +28,8 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Tige synthétique
 - Doublure textile
+- Tige synthétique
 - Fermeture à lacets
 - Chaussant standard
 

@@ -28,11 +28,11 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Empiècement aux épaules
 - Poches poitrine à rabat fermées par boutons-pression
-- Poignets fermés par boutons-pression
-- Fermeture à boutons-pression
 - Col chemise
+- Fermeture à boutons-pression
+- Poignets fermés par boutons-pression
+- Empiècement aux épaules
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})
 {{<world>}}B0CRZQFYBV{{</world>}}

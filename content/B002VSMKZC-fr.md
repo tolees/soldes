@@ -29,9 +29,9 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 ℹ️:
 
 - Ecusson avec létoile
-- Œillets En Métal Brossé
 - Semelle en caoutchouc vulcanisé
 - Pointe du pied en caoutchouc renforcé
+- Œillets En Métal Brossé
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})
 {{<world>}}B002VSMKZC{{</world>}}

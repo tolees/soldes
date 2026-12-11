@@ -29,13 +29,13 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 ℹ️:
 
 - Système de nettoyage facile, cuve amovible, range cordon, thermostat réglable, couvercle amovible, filtre ---
+- Capacité alimentation maximum  : 1.2 kg
+- Puissance  : 1800 Watts
 - panier tournant et cuve amovible
-- Matériel : Plastique
 - Capacité en huile  : 1,2/1,5 litres
 - 1kg et 1,2L dhuile
-- Puissance  : 1800 Watts
-- Capacité alimentation maximum  : 1.2 kg
 - friteuse
+- Matériel : Plastique
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})
 {{<world>}}B00CDJ63K2{{</world>}}

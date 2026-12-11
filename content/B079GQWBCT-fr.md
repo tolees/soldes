@@ -30,9 +30,9 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 - Conçu pour sécuriser les paquets de documents d’une épaisseur maximale de 8cm
 - Clip d’archivage en métal souple recouvert de plastique
-- Le pack comprend 100 onglets d’identification
 - Disponible en bleu ou en rouge
 - Tiges de 10 cm
+- Le pack comprend 100 onglets d’identification
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B079GQWBCT{{</world>}}

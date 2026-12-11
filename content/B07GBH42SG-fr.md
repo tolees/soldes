@@ -28,9 +28,9 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
+- Sechage rapide
 - Haute qualite
 - Confort de port eleve
-- Sechage rapide
 - Marque: Nike
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})

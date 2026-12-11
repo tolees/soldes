@@ -28,11 +28,11 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Coleur: Argent
-- Style: Collier court
-- Fermoir: Mousqueton
 - Pierre: Zircon cubique
+- Style: Collier court
 - Type de chaîne: Marin
+- Fermoir: Mousqueton
+- Coleur: Argent
 - Thème: Symboles
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})

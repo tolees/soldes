@@ -28,10 +28,10 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Transparent
-- Zircon cubique
 - Charm dangle
+- Zircon cubique
 - Métallique unique plaqué or 14 carats
+- Transparent
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B0CNDBKVW7{{</world>}}

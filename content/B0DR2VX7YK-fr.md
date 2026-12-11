@@ -29,9 +29,9 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 ℹ️:
 
 - Couleur : noir
-- Matériau extérieur : 100 % cuir de vachette
-- Semelle extérieure : 45 % caoutchouc - 38 % EVA - 17 % caoutchouc naturel
 - Doublure : 53 % polyamide, 40 % polyester recyclé, 7 % cuir de vachette
+- Semelle extérieure : 45 % caoutchouc - 38 % EVA - 17 % caoutchouc naturel
+- Matériau extérieur : 100 % cuir de vachette
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B0DR2VX7YK{{</world>}}

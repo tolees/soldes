@@ -29,8 +29,8 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 ℹ️:
 
 - Système de freinage OE : Teves
-- sans indicateur dusure
 - WVA No: 24538 - 24914
+- sans indicateur dusure
 - Conforme à la norme ECE - R90, équivalente à lOE
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})

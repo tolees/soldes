@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'LEGO Creator 3-en-1 La console de jeu rétro 31380 | Jeu de construction pour enfant dès 8 ans jouet transformable en borne d’arcade ou ordinateur cadeau gaming 268 pièces'
-date: 2026-12-09 18:18:02
+date: 2026-12-10 22:35:34
 image: 'https://m.media-amazon.com/images/I/51exhQCrarL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇫🇷'
 brand: ''
 buyurl: 'https://www.amazon.fr/dp/B0FPXFB5XP/?tag=tolees0d-21'
 descuento: '36.42'
-average: '12.469878048780346'
+average: '12.472771084337211'
 ---
 
 C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:

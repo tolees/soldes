@@ -28,10 +28,10 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Composition : 100 % coton
-- Patte de boutonnage 1/4
-- Manches courtes
 - Col chemise
+- Composition : 100 % coton
+- Manches courtes
+- Patte de boutonnage 1/4
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})
 {{<world>}}B0CMPJBFLP{{</world>}}

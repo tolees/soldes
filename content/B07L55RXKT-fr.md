@@ -29,9 +29,9 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 ℹ️:
 
 - Filtre haute-résolution
+- Etui souple de rangement inclus
 - Verre trempé résistant
 - Monture en aluminium ultrafine et usinée avec précision
-- Etui souple de rangement inclus
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B07L55RXKT{{</world>}}

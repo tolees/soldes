@@ -28,9 +28,9 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Poche de sécurité invisible avec une fermeture zippée dissimulée et une petite poche pour les pièces
-- Pantalon chino décontracté avec technologie Smart 360 Flex pour plus délasticité et de confort
 - Coupe droite
+- Pantalon chino décontracté avec technologie Smart 360 Flex pour plus délasticité et de confort
+- Poche de sécurité invisible avec une fermeture zippée dissimulée et une petite poche pour les pièces
 - Ceinture élastique Flex Comfort Waistband pour plus de stretch
 
 [🛒 Achète-le!!]({{< param buyurl >}})

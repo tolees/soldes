@@ -28,12 +28,12 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Semelle extérieure en caoutchouc.
-- Tige textile.
 - Fermeture à lacet.
 - Chaussant standard.
+- Tige textile.
 - Semelle intermédiaire Cloudfoam.
 - Doublure textile.
+- Semelle extérieure en caoutchouc.
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B0CYT97GMV{{</world>}}

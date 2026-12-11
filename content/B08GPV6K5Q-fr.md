@@ -29,8 +29,8 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 ℹ️:
 
 - Lacets
-- Matériau intérieur : synthétique
 - Semelle : caoutchouc
+- Matériau intérieur : synthétique
 - Matériau extérieur : toile
 
 [🛒 Achète-le!!]({{< param buyurl >}})

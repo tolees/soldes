@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'LEGO Pokémon Arcanin 72160 | Set pour adulte figurine articulée tête pattes et queue mobiles décoration de bureau idée cadeau gaming 1190 pièces'
-date: 2026-12-09 10:53:17
+date: 2026-12-10 15:05:45
 image: 'https://m.media-amazon.com/images/I/41rX42elhUL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -9,17 +9,17 @@ author: 'tole.es'
 slug: 'B0GGST2VCK-fr LEGO Pokémon Arcanin 72160 | Set pour adulte figurine...'
 sku: 'B0GGST2VCK-fr'
 tags: [ '🇫🇷', ]
-actualPrice: 59.9 EUR
+actualPrice: 59.99 EUR
 currency: EUR
-price: 59.9
+price: 59.99
 comparePrice: 99.99 EUR
 prodname: 'LEGO Pokémon Arcanin 72160 | Set pour adulte figurine articulée tête pattes et queue mobiles décoration de bureau idée cadeau gaming 1190 pièces'
 country: 'fr'
 flag: '🇫🇷'
 brand: ''
 buyurl: 'https://www.amazon.fr/dp/B0GGST2VCK/?tag=tolees0d-21'
-descuento: '40.09'
-average: '63.772'
+descuento: '40.00'
+average: '63.141666666666666'
 ---
 
 Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:

@@ -30,8 +30,8 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 - décor blanc et chêne avec motifs
 - Composition du lot : 1 table de chevet
-- Pieds en bois massif
 - 1 tiroir de rangement
+- Pieds en bois massif
 - Dimensions : L40 x P33 x H49cm
 
 [🛒 Achète-le!!]({{< param buyurl >}})

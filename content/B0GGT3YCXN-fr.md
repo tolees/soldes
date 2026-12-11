@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'LEGO Ideas La Catrina 21372 | Set pour adulte déco sur le Jour des morts figurine de squelette fleurs papillons monarques idée cadeau 1212 pièces'
-date: 2026-12-09 10:10:53
+date: 2026-12-10 15:06:03
 image: 'https://m.media-amazon.com/images/I/41qKmfJQxbL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇫🇷'
 brand: ''
 buyurl: 'https://www.amazon.fr/dp/B0GGT3YCXN/?tag=tolees0d-21'
 descuento: '33.41'
-average: '84.445'
+average: '82.93'
 ---
 
 C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:

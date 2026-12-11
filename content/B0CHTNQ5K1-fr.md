@@ -29,9 +29,9 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 ℹ️:
 
 - Hauteur du talon : 4,50 cm
-- Semelle anatomique. Semelle en polyuréthane flexible et durable.
 - Sandales plates pour femme. Cuir nappa blanc. Fermeture Velcro. Doublure en cuir.
 - Panama Jack Sandales blanches pour femme
+- Semelle anatomique. Semelle en polyuréthane flexible et durable.
 - Fabriqué en Espagne
 
 [🛒 Achète-le!!]({{< param buyurl >}})

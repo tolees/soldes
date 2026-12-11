@@ -29,9 +29,9 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 ℹ️:
 
 - Pour petits et grands
+- Carrera First
 - FIRST
 - Le plaisir de la course à la maison
-- Carrera First
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B07PQGP8B7{{</world>}}

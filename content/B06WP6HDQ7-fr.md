@@ -28,15 +28,15 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- 0 Hi
-- Bac papier pour 250 feuilles, chargeur de papier universel pour 50 feuilles
-- LCD couleur écran tactile 6
-- Vitesse dimpression jusquà 31 ppm
 - Prêt réseau (filaire et sans fil), USB 2
 - speed
 - 8 cm
-- Fi Direct, Airprint, NFC, Mopria Print Service, Android Print Service Plugin
 - IPrint&Scan, Wi
+- Fi Direct, Airprint, NFC, Mopria Print Service, Android Print Service Plugin
+- Bac papier pour 250 feuilles, chargeur de papier universel pour 50 feuilles
+- Vitesse dimpression jusquà 31 ppm
+- LCD couleur écran tactile 6
+- 0 Hi
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B06WP6HDQ7{{</world>}}

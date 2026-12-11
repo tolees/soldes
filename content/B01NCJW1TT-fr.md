@@ -28,8 +28,8 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Bonne performance
 - Produit idéal
+- Bonne performance
 - Produit de qualité supérieure
 
 [🛒 Achète-le!!]({{< param buyurl >}})

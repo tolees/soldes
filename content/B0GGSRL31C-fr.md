@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'LEGO Botanicals Bouquet de fleurs d Olivia Rodrigo 11507 | Jouet pour enfant dès 9 ans avec 11 fleurs artificielles dont roses décoration de chambre d enfant idée cadeau 400 pièces'
-date: 2026-12-08 18:47:22
+date: 2026-12-10 15:05:40
 image: 'https://m.media-amazon.com/images/I/519no0UMXsL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇫🇷'
 brand: ''
 buyurl: 'https://www.amazon.fr/dp/B0GGSRL31C/?tag=tolees0d-21'
 descuento: '33.34'
-average: '30.118205128205108'
+average: '30.114999999999981'
 ---
 
 C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:

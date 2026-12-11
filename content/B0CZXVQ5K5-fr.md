@@ -28,9 +28,9 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Taille mi-haute.
-- Coupe standard.
 - Poches avant.
+- Coupe standard.
+- Taille mi-haute.
 - Taille élastique à cordon de serrage.
 - 100 % polyester (recyclé).
 

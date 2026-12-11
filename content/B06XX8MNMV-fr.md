@@ -29,8 +29,8 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 ℹ️:
 
 - Partie supérieure chromée
-- Argentée
 - Cloche traditionnelle
+- Argentée
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})
 {{<world>}}B06XX8MNMV{{</world>}}

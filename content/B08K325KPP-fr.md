@@ -28,16 +28,16 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Éclairage instantané, dès lallumage
-- Ampoule LED longue durée de vie
+- Indice de rendu des couleurs élevé (IRC>80), pour des couleurs éclatantes
 - Ampoule LED longue durée de vie
 - Indice de rendu des couleurs élevé (IRC>80), pour des couleurs éclatantes
+- Lumière blanche et froide
+- Ampoule LED longue durée de vie
+- Éclairage instantané, dès lallumage
+- Meilleur pour votre portefeuille et pour la planète
 - Meilleur pour votre portefeuille et pour la planète
 - Lumière blanche et froide
 - Éclairage instantané, dès lallumage
-- Indice de rendu des couleurs élevé (IRC>80), pour des couleurs éclatantes
-- Meilleur pour votre portefeuille et pour la planète
-- Lumière blanche et froide
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B08K325KPP{{</world>}}

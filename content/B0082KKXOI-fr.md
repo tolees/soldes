@@ -28,9 +28,9 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- 330 livres statique capacité
-- style de formation de charge
 - 13/4-inch épais Granite blanc Table Top
+- style de formation de charge
+- 330 livres statique capacité
 - table pliante de qualité commerciale, largeur de 18 pouces par 96 pouces Longueur de 29 pouces tableau hauteur
 - Impact et résistant aux taches dessus en plastique
 

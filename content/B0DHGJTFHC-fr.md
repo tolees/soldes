@@ -28,10 +28,10 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Doublure textile.
-- Tige en cuir enduit.
 - Fermeture à lacets.
+- Doublure textile.
 - Chaussant standard.
+- Tige en cuir enduit.
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})
 {{<world>}}B0DHGJTFHC{{</world>}}

@@ -28,11 +28,11 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Classe détanchéité (10 bars)
-- Fond de boîtier vissé
 - Verre minéral
+- Classe détanchéité (10 bars)
 - Neobrite
 - Indication de la date
+- Fond de boîtier vissé
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B079FWBC1X{{</world>}}

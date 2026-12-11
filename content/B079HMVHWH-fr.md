@@ -28,8 +28,8 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Rembourrage en mousse
 - Confort optimale
+- Rembourrage en mousse
 - Tissu douce
 
 [🛒 Achète-le!!]({{< param buyurl >}})

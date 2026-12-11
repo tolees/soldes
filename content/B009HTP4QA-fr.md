@@ -29,8 +29,8 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 ℹ️:
 
 - toile de coton
-- caoutchouc + EVA découpée
 - toile de coton
+- caoutchouc + EVA découpée
 - EVA découpée + renfort de talon – surface 100 % coton
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})

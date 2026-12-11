@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'LEGO Star Wars Le Razor Crest 75447 | Jouet pour garçon ou fille dès 10 ans maquette 4 minifigurines et figurine de Grogu cadeau d’anniversaire 930 pièces'
-date: 2026-12-09 18:19:30
+date: 2026-12-10 22:36:20
 image: 'https://m.media-amazon.com/images/I/519LInwCFVL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇫🇷'
 brand: ''
 buyurl: 'https://www.amazon.fr/dp/B0FPXFTQ9S/?tag=tolees0d-21'
 descuento: '33.34'
-average: '100.29384615384522'
+average: '100.28999999999908'
 ---
 
 C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:

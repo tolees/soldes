@@ -28,11 +28,11 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Forme du talon : plat
 - Fermeture : éthylène-acétate de vinyle
-- Matériau extérieur : cuir
 - Largeur de la chaussure : moyenne
 - Matériau intérieur : animal recyclé
+- Matériau extérieur : cuir
+- Forme du talon : plat
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})
 {{<world>}}B0B6DGVR54{{</world>}}

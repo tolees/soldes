@@ -28,10 +28,10 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- 5 poches
-- Offre du confort
 - Une allure originale
 - Étiquette G-STAR au dos, en papier ressemblant à du cuir
+- 5 poches
+- Offre du confort
 - Braguette zippée
 
 [🛒 Achète-le!!]({{< param buyurl >}})

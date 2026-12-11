@@ -28,16 +28,16 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Chaussant standard.
-- Languette à goussets.
+- Tige textile avec bout renforcé.
 - Poids : 390 g (pointure 42 2/3).
-- RAIN.RDY.
+- Languette à goussets.
+- Contient au moins 20 % de matériaux recyclés et renouvelables.
 - Drop semelle intermédiaire : 10 mm (talon : 27 mm / 17 mm).
 - Semelle intermédiaire en EVA.
-- Semelle extérieure Traxion.
-- Contient au moins 20 % de matériaux recyclés et renouvelables.
-- Tige textile avec bout renforcé.
+- RAIN.RDY.
+- Chaussant standard.
 - Fermeture à lacets.
+- Semelle extérieure Traxion.
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})
 {{<world>}}B0DHVWCT74{{</world>}}

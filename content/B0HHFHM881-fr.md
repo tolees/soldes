@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Krups Mini Maestro Machine à café Espresso Pression 20-Bar Ultra Compacte | Cafés Noirs et Boissons Lactées 15 ans Réparabilité XP3508E0'
-date: 2026-12-06 08:12:32
+date: 2026-12-11 08:12:55
 image: 'https://m.media-amazon.com/images/I/41zUvcNO0zL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas

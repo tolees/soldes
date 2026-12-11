@@ -28,8 +28,8 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Semelle extérieure légère
 - Rembourrage sous la semelle intérieure
+- Semelle extérieure légère
 - Semelle extérieure flexible
 - Anti-stress
 

@@ -28,8 +28,8 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Col pointu
 - Frappe à la hanche
+- Col pointu
 - Patte de boutonnage sur le devant
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})

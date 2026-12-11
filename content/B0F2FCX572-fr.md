@@ -28,11 +28,11 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Doublure: Textile
 - Semelle: Autres Fibres
+- Chaussant standard.
 - Lacets.
 - Tige: Textile / Autres Fibres
-- Chaussant standard.
+- Doublure: Textile
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})
 {{<world>}}B0F2FCX572{{</world>}}

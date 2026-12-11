@@ -29,9 +29,9 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 ℹ️:
 
 - Feutre décriture et de dessin
+- Couleurs vives
 - Pointe acrylique moyenne de 2mm résistante
 - Encre grise, soluble à leau
-- Couleurs vives
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})
 {{<world>}}B00CJT7LH0{{</world>}}

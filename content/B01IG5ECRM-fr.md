@@ -28,11 +28,11 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
+- Baskets sportives Camper
 - Style : Beetle 18751
 - Extérieur : cuir et synthétique
-- Baskets sportives Camper
-- Type de fermeture : lacets
 - Baskets classiques Camper Beetle
+- Type de fermeture : lacets
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B01IG5ECRM{{</world>}}

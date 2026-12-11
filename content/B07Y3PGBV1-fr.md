@@ -28,11 +28,11 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Training
-- Sport
-- Matériel: Coton
 - Department: Homme
 - Haute qualité
+- Matériel: Coton
+- Sport
+- Training
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B07Y3PGBV1{{</world>}}

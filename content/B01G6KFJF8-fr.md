@@ -28,10 +28,10 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Coque réglable
 - Position de préhension optimale
 - Matériau : métal
 - Dimensions de lemballage : 5 x 10,8 x 8,4 cm
+- Coque réglable
 - Remarque : La cloche convient à tous les guidons courants et a un diamètre de 22 mm
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})

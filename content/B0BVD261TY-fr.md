@@ -30,8 +30,8 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 - Spécialement conçu pour le transport de charges et les charges encombrantes
 - Léger et compact pliable
-- Le connecteur Flex permet de retirer le vélo accouplé
 - Centre de gravité bas
+- Le connecteur Flex permet de retirer le vélo accouplé
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B0BVD261TY{{</world>}}

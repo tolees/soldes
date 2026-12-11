@@ -28,8 +28,8 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Semelle épaisse en éponge pour plus de confort et dabsorption des chocs
 - Silhouette 1/4 pour une couverture idéale de la cheville
+- Semelle épaisse en éponge pour plus de confort et dabsorption des chocs
 - Technologie Dri-FIT pour une peau sèche et un confort idéal
 
 [🛒 Achète-le!!]({{< param buyurl >}})

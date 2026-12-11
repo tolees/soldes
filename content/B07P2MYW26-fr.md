@@ -28,10 +28,10 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Forme du talon : plat
 - Matériau extérieur : cuir
-- Fermeture : lacets
+- Forme du talon : plat
 - Matériau intérieur : synthétique
+- Fermeture : lacets
 - Semelle : caoutchouc
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})

@@ -28,13 +28,13 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Ceinture à nouer
-- Dobby de pur coton
-- Cache-cœur
 - Épaules légèrement tombantes
-- Tissage alvéolé
-- Col châle
+- Dobby de pur coton
 - Standard
+- Col châle
+- Tissage alvéolé
+- Ceinture à nouer
+- Cache-cœur
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})
 {{<world>}}B0FDGYNKGM{{</world>}}

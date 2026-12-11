@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'LEGO City L’Avion de Tourisme 60492 | Jouet pour garçon ou fille dès 4 ans jeu éducatif 4 minifigurines maquette de jet cadeau d’anniversaire 118 pièces'
-date: 2026-12-09 18:16:05
+date: 2026-12-10 22:31:11
 image: 'https://m.media-amazon.com/images/I/51n43oMtIuL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇫🇷'
 brand: ''
 buyurl: 'https://www.amazon.fr/dp/B0FPXHFCBV/?tag=tolees0d-21'
 descuento: '36.41'
-average: '18.836'
+average: '18.845957446808509'
 ---
 
 Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:

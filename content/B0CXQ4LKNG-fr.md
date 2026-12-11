@@ -29,10 +29,10 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 ℹ️:
 
 - Multijoueurs local (2-4) joueurs
-- 19 Schtroumpfs emblématiques jouables
-- Jeu en français
 - 31 tenues pour votre schtroumpfs à débloquer
 - 50 mini-jeux
+- 19 Schtroumpfs emblématiques jouables
+- Jeu en français
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})
 {{<world>}}B0CXQ4LKNG{{</world>}}

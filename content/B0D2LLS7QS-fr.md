@@ -29,9 +29,9 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 ℹ️:
 
 - Comprend des autocollants pour différentes fonctions du stade
-- Env. 18 cm x 13 cm x 8 cm une fois assemblé
-- À partir de 12 ans | Avertissement : risque détouffement – Petites pièces
 - Jeu de construction qui sassemble en un bureau déquipe miniature
+- À partir de 12 ans | Avertissement : risque détouffement – Petites pièces
+- Env. 18 cm x 13 cm x 8 cm une fois assemblé
 - Total : environ 935 pièces
 
 [🛒 Achète-le!!]({{< param buyurl >}})

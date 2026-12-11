@@ -30,9 +30,9 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 - Capacité 416 litres
 - Verrouillable
-- Sans entretien
 - Traité anti UV
 - Etanche
+- Sans entretien
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B016I9E5HA{{</world>}}

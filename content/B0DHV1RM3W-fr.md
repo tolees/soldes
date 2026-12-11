@@ -28,11 +28,11 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Fermeture à lacets
-- Semelle extérieure Sprintplate 360 multi-surfaces/terrains fermes
-- Tige en Fiberskin avec imprimé Sprintgrid
 - Doublure textile
 - Coupe standard
+- Fermeture à lacets
+- Tige en Fiberskin avec imprimé Sprintgrid
+- Semelle extérieure Sprintplate 360 multi-surfaces/terrains fermes
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B0DHV1RM3W{{</world>}}

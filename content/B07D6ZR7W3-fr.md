@@ -28,10 +28,10 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Matière interne : Cuir
 - Semelle externe : Caoutchouc
-- Matière externe : Cuir
 - Semelle interne : Cuir
+- Matière interne : Cuir
+- Matière externe : Cuir
 - Type de fermeture : Lacets
 
 [🛒 Achète-le!!]({{< param buyurl >}})

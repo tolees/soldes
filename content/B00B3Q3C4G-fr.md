@@ -28,10 +28,10 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
+- Boîtier en acier inoxydable
+- Résistance à leau: 100.0 mètres
 - Bracelet vert
 - Bracelet en nylon
-- Résistance à leau: 100.0 mètres
-- Boîtier en acier inoxydable
 - Cadran texturé noir
 - Diamètre du cadran : 42 millimètres
 

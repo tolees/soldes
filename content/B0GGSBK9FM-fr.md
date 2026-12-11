@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'LEGO Technic Batmobile Tumbler 42239 | Voiture jouet RC pour ado dès 12 ans maquette Batman avec direction & lumières idée de cadeau d’anniversaire 719 pièces'
-date: 2026-12-09 10:09:59
+date: 2026-12-10 15:04:48
 image: 'https://m.media-amazon.com/images/I/518fGk-P-7L._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇫🇷'
 brand: ''
 buyurl: 'https://www.amazon.fr/dp/B0GGSBK9FM/?tag=tolees0d-21'
 descuento: '36.89'
-average: '130.49666666666667'
+average: '127.8475'
 ---
 
 C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:

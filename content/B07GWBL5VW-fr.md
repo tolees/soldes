@@ -29,8 +29,8 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 ℹ️:
 
 - Genre: Jazz
-- released 2018 in Europe by Columbia (19075883491)
 - vinyl album/LP (12" size)
+- released 2018 in Europe by Columbia (19075883491)
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B07GWBL5VW{{</world>}}

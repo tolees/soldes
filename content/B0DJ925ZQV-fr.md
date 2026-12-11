@@ -29,8 +29,8 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 ℹ️:
 
 - Semelle extérieure en caoutchouc à zones
-- Tige en textile
 - Fermeture à lacets
+- Tige en textile
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B0DJ925ZQV{{</world>}}

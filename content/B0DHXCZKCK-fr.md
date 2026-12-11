@@ -28,13 +28,13 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
+- Tige textile
+- Fermeture à lacets
 - Semelle extérieure en caoutchouc
 - Chaussant standard
-- Tige textile
-- Drop semelle intermédiaire : 6 mm (talon 27 mm/avant-pied 21 mm)
 - Doublure textile
-- Fermeture à lacets
 - Poids : 246 grammes (pointure FR 42 2/3)
+- Drop semelle intermédiaire : 6 mm (talon 27 mm/avant-pied 21 mm)
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})
 {{<world>}}B0DHXCZKCK{{</world>}}

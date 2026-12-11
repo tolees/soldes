@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'LEGO Star Wars Le croiseur d’assaut de classe Venator 75441 | Set collector pour adulte maquette du vaisseau de la République décoration pour chambre ou salon idée cadeau 643 pièces'
-date: 2026-12-09 18:10:19
+date: 2026-12-10 18:20:18
 image: 'https://m.media-amazon.com/images/I/41k0sIDeezL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇫🇷'
 brand: ''
 buyurl: 'https://www.amazon.fr/dp/B0FPXBMXFN/?tag=tolees0d-21'
 descuento: '35.00'
-average: '51.435864197530925'
+average: '51.442621951219572'
 ---
 
 Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:

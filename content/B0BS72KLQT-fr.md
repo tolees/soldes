@@ -28,9 +28,9 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Type dajustement:Coupe régulière
-- Composition de matériau:100% Coton
 - Instructions dentretien:Lavage en machine
+- Composition de matériau:100% Coton
+- Type dajustement:Coupe régulière
 - Type de manche:Manche longue
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})

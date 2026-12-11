@@ -28,10 +28,10 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Gimbal Design
-- Built-In Google TV
-- 1080P FHD
 - Immersive Audio
+- Gimbal Design
+- 1080P FHD
+- Built-In Google TV
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})
 {{<world>}}B0DGTJ6FCG{{</world>}}

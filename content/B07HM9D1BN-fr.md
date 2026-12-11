@@ -28,8 +28,8 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Lames à Double Tranchant pour un rasage de près unique et confortable
 - Manche en métal premium
+- Lames à Double Tranchant pour un rasage de près unique et confortable
 - Emballage fabriqué avec plus de 90% de papier recyclé. Emballage recyclable, vérifiez vos installations de recyclage locales
 - Qualité Barbier pour un rasage traditionnel
 

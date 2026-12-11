@@ -28,10 +28,10 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Organic cotton canvas upper
-- durable outsole
 - GOTS certified material
+- Organic cotton canvas upper
 - Magnified Diamand shape midsole
+- durable outsole
 - OEKO-TEX certified material
 
 [🛒 Achète-le!!]({{< param buyurl >}})

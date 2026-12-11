@@ -28,11 +28,11 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
+- Compartiment pour câbles dans le couvercle
 - Poignées latérales rabattables pour un transport facile
+- Élégant caisson extérieur en aluminium
 - Utilisation en voiture ou à l’intérieur grâce à son système à double tension (12/230 V)
 - Capacité de rangement de 39 l
-- Élégant caisson extérieur en aluminium
-- Compartiment pour câbles dans le couvercle
 - Technologie de refroidissement thermoélectrique efficace
 - Accueille des bouteilles de 1,5 l en position verticale
 

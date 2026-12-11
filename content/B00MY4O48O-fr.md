@@ -28,9 +28,9 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Avec un bouillon hydratant
-- Mélange de saveurs
 - 100% naturel
+- Mélange de saveurs
+- Avec un bouillon hydratant
 - Protéines de haute qualité
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})

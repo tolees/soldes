@@ -28,8 +28,8 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Choix idéal avec un jean et un blazer
 - Avec des lignes simples
+- Choix idéal avec un jean et un blazer
 - Contre-talon marron contrasté
 
 [🛒 Achète-le!!]({{< param buyurl >}})

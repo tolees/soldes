@@ -29,10 +29,10 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 ℹ️:
 
 - Facile à ajuster
+- CUSHIONING
+- Léger
 - Flexible
 - RECYCLED
-- Léger
-- CUSHIONING
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})
 {{<world>}}B09NQR5JX6{{</world>}}

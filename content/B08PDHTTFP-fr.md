@@ -30,8 +30,8 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 - Ceci est un authentique produit Levi’s
 - Logo discret sur la poitrine
-- Un polo élégant et facile à porter, loin d’être étouffant
 - Optez pour une taille au-dessus pour un style confortable en toute simplicité ou optez pour votre taille habituelle pour un look classique
+- Un polo élégant et facile à porter, loin d’être étouffant
 - En piqué léger et respirant
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})

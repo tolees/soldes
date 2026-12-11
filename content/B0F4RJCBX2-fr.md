@@ -28,11 +28,11 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Capuche avec cordon de serrage
-- Police et logo de style universitaire
-- Coupe standard
 - Zip sur toute la longueur à l’avant
 - Molleton : 70 % coton, 30 % polyester (100 % recyclé)
+- Coupe standard
+- Police et logo de style universitaire
+- Capuche avec cordon de serrage
 - Poche kangourou
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})

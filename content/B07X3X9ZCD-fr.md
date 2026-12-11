@@ -28,10 +28,10 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Deux compartiments spacieux avec poches intérieures
-- Dans notre coloris Black
 - Fabrication 100 % nylon
 - Crochet de suspension intégré
+- Deux compartiments spacieux avec poches intérieures
+- Dans notre coloris Black
 - Hauteur : 17,5 cm, largeur : 26 cm, profondeur : 10 cm
 
 [🛒 Achète-le!!]({{< param buyurl >}})

@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'LEGO Speed Champions Voiture de course Audi Revolut F1 Team R26 - 77259 | Jeu de construction pour enfant dès 10 ans maquette minifigurine collector de pilote cadeau d’anniversaire 216 pièces'
-date: 2026-12-09 18:11:50
+date: 2026-12-10 18:19:36
 image: 'https://m.media-amazon.com/images/I/51IJj2d-FZL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇫🇷'
 brand: ''
 buyurl: 'https://www.amazon.fr/dp/B0FPXGRFLV/?tag=tolees0d-21'
 descuento: '35.73'
-average: '17.35827586206894'
+average: '17.37933333333331'
 ---
 
 Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:

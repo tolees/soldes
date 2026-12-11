@@ -29,11 +29,11 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 ℹ️:
 
 - Longueur : 0 mm
-- Semelle intermédiaire : Altra EGO
+- Coussin : modéré
 - Poids : 303 g
 - Hauteur de la pile : 25 mm
 - Semelle extérieure : maxtrac
-- Coussin : modéré
+- Semelle intermédiaire : Altra EGO
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B0C4M4Q5DS{{</world>}}

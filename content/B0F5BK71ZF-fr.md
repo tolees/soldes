@@ -28,8 +28,8 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Tige en mesh renforcé
 - Amorti FF BLAST TURBO
+- Tige en mesh renforcé
 - Plaque de carbone pleine longueur
 
 [🛒 Achète-le!!]({{< param buyurl >}})

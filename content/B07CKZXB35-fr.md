@@ -31,8 +31,8 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 - Durabilité : Le cric résiste très bien à la rouille
 - Ergonomie : Une poignée de transport est disponible pour faciliter le transport du cric
 - Léger : le cric est léger, se positionne rapidement et il est très maniable
-- Stanley cric 2 tonnes hauteur mini 85mm, hauteur maxi 381mm - STMT81251-1
 - Pratique : Avec une hauteur mini de 85mm, vous accédez à tout type de véhicules
+- Stanley cric 2 tonnes hauteur mini 85mm, hauteur maxi 381mm - STMT81251-1
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B07CKZXB35{{</world>}}

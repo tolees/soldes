@@ -28,11 +28,11 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Short présentant les caractéristiques suivantes:
 - Short || Longueur: Courte || hauteur de la ceinture: support
-- Coupe: Slim Fit
 - Découvrez toutes les meilleures marques chez EMP!
 - StreetWear
+- Short présentant les caractéristiques suivantes:
+- Coupe: Slim Fit
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})
 {{<world>}}B08TMK8BN6{{</world>}}

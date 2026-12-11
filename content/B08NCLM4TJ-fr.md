@@ -28,11 +28,11 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- ELRO Color Night Vision Technology avec des LED blanches de vision nocturne
-- Avec 2x 7 pouces/ 18cm écran couleur avec aluminium brossé
 - Enregistrer des photos ou des vidéos sur le smartphone
-- Communication bidirectionnelle avec vidéo en direct via un moniteur ou une application smartphone/tablette
+- Avec 2x 7 pouces/ 18cm écran couleur avec aluminium brossé
 - Réception de la sonnerie en tant que notification push dans lELRO Intercom App
+- ELRO Color Night Vision Technology avec des LED blanches de vision nocturne
+- Communication bidirectionnelle avec vidéo en direct via un moniteur ou une application smartphone/tablette
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})
 {{<world>}}B08NCLM4TJ{{</world>}}

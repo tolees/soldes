@@ -30,8 +30,8 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 - Composition Extérieure:
 - Si vous ne connaissez pas votre taille, nous vous recommandons: Sélectionnez une taille plus grande que d habitude
-- Composition Intérieure: Cuir Véritable
 - Profitez Des Meilleures Chaussures De La Marque: Panama Jack
+- Composition Intérieure: Cuir Véritable
 - Saison: été
 
 [🛒 Achète-le!!]({{< param buyurl >}})

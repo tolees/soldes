@@ -28,8 +28,8 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Columbia
 - PFG Mesh
+- Columbia
 - Poids: 0.11 kg
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})

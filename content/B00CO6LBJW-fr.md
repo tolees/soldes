@@ -28,9 +28,9 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Utilise et se recharge en mines 0,7mm
 - Muni dune gomme et agrafe
 - Fourni avec 2 mines 0,7mm HB
+- Utilise et se recharge en mines 0,7mm
 - Lot de 12 porte-mines rechargeables FIESTA
 - Corps rouge avec embase caoutchouc antidérapante pour plus de confort
 

@@ -28,10 +28,10 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Tête en cuir brut naturel
 - Plaques latérales LP Heart avec pattes daccordage de 5/16" de diamètre
-- Comprend un support à double renfort réglable en hauteur
 - Coquille en chêne Siam de 38,1 cm
+- Comprend un support à double renfort réglable en hauteur
+- Tête en cuir brut naturel
 - Jantes Comfort Curve II
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})

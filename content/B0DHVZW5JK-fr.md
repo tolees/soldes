@@ -28,8 +28,8 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Chaussant standard.
 - Tige ripstop avec empiècements.
+- Chaussant standard.
 - Doublure textile.
 - Fermeture à lacets.
 

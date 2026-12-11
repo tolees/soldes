@@ -28,10 +28,10 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Semelle intérieure : OrthoLite pour un meilleur amorti
 - Tige : Cuir de vachette
-- Semelle extérieure / Caracteristiques : EVA pour plus de légèreté
+- Semelle intérieure : OrthoLite pour un meilleur amorti
 - Coutures à 360° pour une meilleure durabilité
+- Semelle extérieure / Caracteristiques : EVA pour plus de légèreté
 - Couleur : noir
 
 [🛒 Achète-le!!]({{< param buyurl >}})

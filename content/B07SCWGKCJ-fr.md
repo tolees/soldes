@@ -28,10 +28,10 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Une coupe polyvalente à taille haute flatteuse
-- Denim authentique au stretch ultra-doux. Un jean qui en mettra plein la vue. C’est le Levis Stellar Stretch. Grâce à son excellente mémoire de forme, il épouse vos courbes et suit vos mouvements, sans se relâcher ou se détendre à l’excès, où que vous alliez et en toutes circonstances.
 - Ceci est un authentique produit Levi’s
+- Denim authentique au stretch ultra-doux. Un jean qui en mettra plein la vue. C’est le Levis Stellar Stretch. Grâce à son excellente mémoire de forme, il épouse vos courbes et suit vos mouvements, sans se relâcher ou se détendre à l’excès, où que vous alliez et en toutes circonstances.
 - Jambe droite ultra-moderne
+- Une coupe polyvalente à taille haute flatteuse
 - Nous avons choisi une confection en Lyocell TENCEL, une fibre douce issue de bois récolté de manière durable
 
 [🛒 Achète-le!!]({{< param buyurl >}})

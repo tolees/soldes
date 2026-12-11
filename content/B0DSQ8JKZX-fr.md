@@ -28,11 +28,11 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
+- X Processeur 5
 - Pixel Shift Multi-Shot
-- Simulation de films
 - X-Trans CMOS 5 HR Sensor
 - Stabilisateur dimage intégré (IBIS)
-- X Processeur 5
+- Simulation de films
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})
 {{<world>}}B0DSQ8JKZX{{</world>}}

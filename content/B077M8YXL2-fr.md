@@ -28,11 +28,11 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Étiquette co-griffée sur la languette et la semelle de propreté
-- Tige en suède
-- Semelle extérieure en caoutchouc durable et antidérapante
 - Inspiré du tennis , Style pour un look et un confort au quotidien
 - Ajustement amélioré
+- Tige en suède
+- Étiquette co-griffée sur la languette et la semelle de propreté
+- Semelle extérieure en caoutchouc durable et antidérapante
 - Puma Smash Baskets
 - Dessus en cuir souple
 

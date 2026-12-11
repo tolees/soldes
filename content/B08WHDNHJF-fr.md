@@ -28,10 +28,10 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
+- Type de manche : Sans manche
+- Composition de matériau : 100% Polyamides
 - Instructions dentretien : Lavage en machine
 - Matériau intérieur : 100% Nylon
-- Composition de matériau : 100% Polyamides
-- Type de manche : Sans manche
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})
 {{<world>}}B08WHDNHJF{{</world>}}

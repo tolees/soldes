@@ -28,10 +28,10 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- IL MORD : Regarde ses dents mordre et mâcher. Attention à tes doigts ! (Ce nest pas dangereux pour les enfants)
-- IL COURT : Regarde-le courir, mais ne le laisse pas t’attraper !
 - Il EST VIVANT : Allume et regarde la créature autrefois disparue prendre vie !
 - IL SERRE SES GRIFFES : Le raptor bouge ses griffes comme un vrai prédateur préhistorique !
+- IL MORD : Regarde ses dents mordre et mâcher. Attention à tes doigts ! (Ce nest pas dangereux pour les enfants)
+- IL COURT : Regarde-le courir, mais ne le laisse pas t’attraper !
 - ROBOT DINO : Le jouet robotique par excellence pour les fans de robots, de dinosaures ou des deux !
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})

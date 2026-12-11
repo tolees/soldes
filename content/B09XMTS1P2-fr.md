@@ -28,8 +28,8 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Tissu léger
 - Offre confort et liberté de mouvement
+- Tissu léger
 - Matériau de qualité
 - Détails distinctifs de la marque
 

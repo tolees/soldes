@@ -29,8 +29,8 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 ℹ️:
 
 - Pointe en plastique de 0,6mm
-- Ecriture douce, grand confort décriture
 - Encre verte
+- Ecriture douce, grand confort décriture
 - Feutre à bille Pentel R56
 
 [🛒 Achète-le!!]({{< param buyurl >}})

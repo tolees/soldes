@@ -28,11 +28,11 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- La brosse recourbante maximise le volume dès le premier passage
-- Pour des cils magnifiquement recourbés et épaissis, sans aucun paquet
-- Mascara volumisant et recourbant, jusqu’à 16 heures de tenue
 - Sans parabène, convient aux yeux sensibles et aux porteurs de lentilles de contact
 - La formule modulable épaissit les cils sans les durcir
+- La brosse recourbante maximise le volume dès le premier passage
+- Mascara volumisant et recourbant, jusqu’à 16 heures de tenue
+- Pour des cils magnifiquement recourbés et épaissis, sans aucun paquet
 - Volume du colis: 6.0 millilitres
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})

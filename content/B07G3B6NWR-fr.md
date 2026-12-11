@@ -28,9 +28,9 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Fonction stand 2 positions
 - Protection des angles renforcée
 - Emplacement S PEN
+- Fonction stand 2 positions
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})
 {{<world>}}B07G3B6NWR{{</world>}}

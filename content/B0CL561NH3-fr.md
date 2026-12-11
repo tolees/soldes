@@ -29,8 +29,8 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 ℹ️:
 
 - Age : Adulte
-- Genre : Masculin
 - Pointure : 44 EU
+- Genre : Masculin
 - Matière : Textile, Synthétique
 - Fermeture : Lacets
 

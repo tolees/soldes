@@ -28,8 +28,8 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Grand compartiment principal pour les vêtements et les e ets personnels
 - Grande poche avant avec organisateur intégré pour stylos
+- Grand compartiment principal pour les vêtements et les e ets personnels
 - Poche frontale plate à fermeture éclair et accessoires divers
 - Sac à roulettes conçu à partir de matériaux recyclés et recyclables (PET & r-PET)
 

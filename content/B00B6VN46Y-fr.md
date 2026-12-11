@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Dometic MOBICOOL Q40 ACDC Glacière Thermoélectrique Aluminium 39 L 12/230 V'
-date: 2026-11-30 22:56:42
+date: 2026-12-10 20:40:56
 image: 'https://m.media-amazon.com/images/I/41rb2t6gkRL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇫🇷'
 brand: ''
 buyurl: 'https://www.amazon.fr/dp/B00B6VN46Y/?tag=tolees0d-21'
 descuento: '55.03'
-average: '103.64333333333333'
+average: '103.38199999999999'
 ---
 
 Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:

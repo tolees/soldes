@@ -28,10 +28,10 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Cheval gonflable à 4 pattes, très stable, idéal pour des heures de saut et de rebondissement en toute sécurité !
-- A partir de 3 ans. Il est recommandé de jouer sous la supervision d’un adulte.
 - Monte sur cet adorable poney et découvre de nouvelles sensations!
+- A partir de 3 ans. Il est recommandé de jouer sous la supervision d’un adulte.
 - Mon Poney Sauteur Gonflable
+- Cheval gonflable à 4 pattes, très stable, idéal pour des heures de saut et de rebondissement en toute sécurité !
 - Une pompe manuelle est comprise pour gonfler le cheval.
 
 [🛒 Achète-le!!]({{< param buyurl >}})

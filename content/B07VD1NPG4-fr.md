@@ -29,8 +29,8 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 ℹ️:
 
 - Rembourrage
-- Légères
 - Bonne prise en main
+- Légères
 - Ingrédients extra durables
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})

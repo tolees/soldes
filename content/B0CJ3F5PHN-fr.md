@@ -28,9 +28,9 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Type de fermeture : Lacet
-- Matériau extérieur : Tissu
 - Type de Talon : Plat
+- Matériau extérieur : Tissu
+- Type de fermeture : Lacet
 - Matériau unique : 100% EVA
 
 [🛒 Achète-le!!]({{< param buyurl >}})

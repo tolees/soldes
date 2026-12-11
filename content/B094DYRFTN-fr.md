@@ -28,9 +28,9 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
+- Matériau supérieur
 - Tissu résistant
 - Matériel: Polyester
-- Matériau supérieur
 - Department: Mixte
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})

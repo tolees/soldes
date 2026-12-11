@@ -28,15 +28,15 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
+- Un flipper de table électronique avec un superbe design Spider-Man! Jouez seul ou défiez vos amis!
+- Garantie : 2 ans.
+- Score numérique: affichage du score le plus élevé sur lécran LCD
 - Alimentation : 3 piles LR14 / C de 1,5V (non incluses)
 - Bouton de réinitialisation et possibilité de couper la musique
-- Un flipper de table électronique avec un superbe design Spider-Man! Jouez seul ou défiez vos amis!
-- Score numérique: affichage du score le plus élevé sur lécran LCD
-- 4 flippers (leviers) et 5 bumpers (obstacles)
-- Musique, effets sonores et lumineux comme dans un vrai jeu de flipper
 - 1 balle à lintérieur
+- Musique, effets sonores et lumineux comme dans un vrai jeu de flipper
 - Conçu et développé en Europe - Fabriqué en Chine.
-- Garantie : 2 ans.
+- 4 flippers (leviers) et 5 bumpers (obstacles)
 - 2 supports pour avoir langle parfait pour jouer.
 
 [🛒 Achète-le!!]({{< param buyurl >}})

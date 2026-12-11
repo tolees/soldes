@@ -28,11 +28,11 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Découvrez toutes les meilleures marques chez EMP!
 - Mesures: Taille standard
-- Cadeaux, Chats, Gothic, Horreur
 - Statuette || Marchandises fun et de fans || Motif: Uni
 - Statuette présentant les caractéristiques suivantes:
+- Découvrez toutes les meilleures marques chez EMP!
+- Cadeaux, Chats, Gothic, Horreur
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})
 {{<world>}}B08GY12MY4{{</world>}}

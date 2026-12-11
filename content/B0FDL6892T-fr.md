@@ -28,12 +28,12 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Col ras-du-cou
-- Standard
-- Bande emblématique à lintérieur du col
 - Branding Tommy Hilfiger
-- Drapeau Tommy Hilfiger brodé sur la poitrine
+- Standard
 - Pur coton
+- Col ras-du-cou
+- Drapeau Tommy Hilfiger brodé sur la poitrine
+- Bande emblématique à lintérieur du col
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})
 {{<world>}}B0FDL6892T{{</world>}}

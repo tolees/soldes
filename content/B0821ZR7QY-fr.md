@@ -28,11 +28,11 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Largeur de la chaussure : Moyen
-- Dessus : Cuir-Synthétique/PU
 - Fermeture : A Enfiler
 - Doublure : Synthétique
 - Matériau de semelle : Caoutchouc
+- Dessus : Cuir-Synthétique/PU
+- Largeur de la chaussure : Moyen
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B0821ZR7QY{{</world>}}

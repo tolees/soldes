@@ -28,11 +28,11 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
+- Coupe décontractée
+- Coutures renforcées pour plus de durabilité
+- Fermeture par bouton et zip
 - Taille basse
 - Poches pratiques multiples
-- Fermeture par bouton et zip
-- Coutures renforcées pour plus de durabilité
-- Coupe décontractée
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B0FVMDD9RF{{</world>}}

@@ -29,9 +29,9 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 ℹ️:
 
 - Brand : NUCLEAR BLAST / ADA
+- Product Type : ABIS_MUSIC
 - Item Package Weight: 0.399 kilograms
 - Item Package Dimensions: (38.3 x 2.4 x 32.2) centimeters
-- Product Type : ABIS_MUSIC
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})
 {{<world>}}B0CDF8Z8BN{{</world>}}

@@ -29,9 +29,9 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 ℹ️:
 
 - Fonction Electronic Speed Control Bosch permettant d’adapter automatiquement la vitesse via la gâchette lors des perçages
-- Légère (1,7 kg), compacte et ergonomique pour un maniement facile
 - Mandrin automatique Autolock pour des changements de forets rapides et pratiques
 - Lieferumfang: Poignée supplémentaire;Butée de profondeur;Coffret de transport
+- Légère (1,7 kg), compacte et ergonomique pour un maniement facile
 - Perçage sans effort jusqu’à 13 mm dans la maçonnerie et jusqu’à 25 mm dans le bois
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})

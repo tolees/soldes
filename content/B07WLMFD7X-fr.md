@@ -28,9 +28,9 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Coupe régulière
 - Department: Garçon
 - Pattern: Uni
+- Coupe régulière
 - 100% polyester
 
 [🛒 Achète-le!!]({{< param buyurl >}})

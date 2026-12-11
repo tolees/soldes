@@ -28,10 +28,10 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Les petits adorent... et les plus grands aussi.
-- Idéal pour tous les types de cheveux.
-- Utile et avec un design super amusant.
 - Élastique à cheveux avec nœud et imprimé de licornes Wonder.
+- Idéal pour tous les types de cheveux.
+- Les petits adorent... et les plus grands aussi.
+- Utile et avec un design super amusant.
 - Produit original de Mr. Wonderful.
 
 [🛒 Achète-le!!]({{< param buyurl >}})

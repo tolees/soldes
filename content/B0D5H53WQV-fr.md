@@ -30,8 +30,8 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 - Semelle spécifique pour usage intérieur
 - Coupe basse pour une agilité accrue
-- Amorti FLYTEFOAM et GEL
 - Idéal pour le volley-ball et les sauts explosifs
+- Amorti FLYTEFOAM et GEL
 - Tige respirante et durable
 
 [🛒 Achète-le!!]({{< param buyurl >}})

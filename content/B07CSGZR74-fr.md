@@ -28,8 +28,8 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Réf : M9160C_39
 - Matière(s) : - Type de baskets : Montantes
+- Réf : M9160C_39
 - Délais de livraison : 48h à 72H
 - Type de fermeture : Lacet
 - Noir
