@@ -31,8 +31,8 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 - Le Gymsack est un design léger avec une fermeture à cordon
 - Le compartiment principal se ferme pour un accès facile à votre équipement
 - Matériel: 100% polyester (recyclé)
-- La poche extérieure vous permet de séparer les petits articles
 - Conseils dentretien: lavage en machine, ne pas utiliser dadoucissant
+- La poche extérieure vous permet de séparer les petits articles
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B08R7GZL19{{</world>}}

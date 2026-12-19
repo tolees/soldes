@@ -28,11 +28,11 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Matériau extérieur : 100 % cuir de vachette
 - Doublure : 100 % PET recyclé
 - Semelle extérieure : 100 % EVA
-- Couleur : noir
+- Matériau extérieur : 100 % cuir de vachette
 - Better Leather,Better Linings
+- Couleur : noir
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})
 {{<world>}}B0CRBLWFGL{{</world>}}

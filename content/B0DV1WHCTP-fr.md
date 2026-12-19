@@ -28,8 +28,8 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Skechers Chaussures mains libres pour un ajustement facile
 - Skechers Semelle intérieure confortable en mousse à mémoire de forme refroidie à lair
+- Skechers Chaussures mains libres pour un ajustement facile
 - Logo « S » contrasté
 - Dessus en cuir dura synthétique à lacets et daim de porc
 

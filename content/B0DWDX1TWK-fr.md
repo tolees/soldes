@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'LEGO Minecraft La tour de l’Enderman 21279 | Jouet pour garçon ou fille dès 9 ans figurines mob d’Enderman et portail du Nether cadeau pour gamer 867 pièces'
-date: 2026-12-16 18:24:33
+date: 2026-12-18 22:11:02
 image: 'https://m.media-amazon.com/images/I/5151XoKXAZL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇫🇷'
 brand: ''
 buyurl: 'https://www.amazon.fr/dp/B0DWDX1TWK/?tag=tolees0d-21'
 descuento: '30.00'
-average: '75.156666666666666'
+average: '74.418571428571426'
 ---
 
 C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:

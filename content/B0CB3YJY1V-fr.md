@@ -28,8 +28,8 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Bout fermé
 - Non étanche
+- Bout fermé
 - Style décontracté
 
 [🛒 Achète-le!!]({{< param buyurl >}})

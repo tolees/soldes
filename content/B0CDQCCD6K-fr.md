@@ -29,10 +29,10 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 ℹ️:
 
 - Doublure synthétique.
+- La tige contient 50 % minimum de matières recyclées.
+- Fermeture à lacets.
 - Semelle extérieure en caoutchouc.
 - Chaussant standard.
-- Fermeture à lacets.
-- La tige contient 50 % minimum de matières recyclées.
 - Tige en matière synthétique.
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})

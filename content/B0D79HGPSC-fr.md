@@ -28,10 +28,10 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Collaboration spéciale Kei
 - partie supérieure de qualité supérieure
-- Confort au quotidien
+- Collaboration spéciale Kei
 - Design de style de vie exclusif
+- Confort au quotidien
 - Amorti en gel
 
 [🛒 Achète-le!!]({{< param buyurl >}})

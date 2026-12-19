@@ -28,26 +28,26 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- doublure de la mentonnière et nuque en Tricot brossé
-- doublure du corps en maillefilet
+- Tissu DryVent2 épaisseurs imperméable, respirant et à coutures scellées
 - Capuche fixe avec Cordon de serrage unidirectionnel
-- doublure du corps en maillefilet
-- Tissu DryVent2 épaisseurs imperméable, respirant et à coutures scellées
-- Fermeture zippée sur lavant avec glissière inversée et finition résistante à leau
-- doublure de la mentonnière et nuque en Tricot brossé
-- Deux poches principales zippées à rabat
-- Logo Imprimé par transfert thermique
-- Logo Imprimé par transfert thermique
-- finition déperlante DWR
-- Cordon de serrage élastique à la capuche et à lourlet
-- Manchettes élastiquées
-- Tissu DryVent2 épaisseurs imperméable, respirant et à coutures scellées
 - Fermeture zippée sur lavant avec glissière inversée et finition résistante à leau
 - finition déperlante DWR
-- Manchettes élastiquées
-- Capuche fixe avec Cordon de serrage unidirectionnel
-- Deux poches principales zippées à rabat
 - Cordon de serrage élastique à la capuche et à lourlet
+- doublure du corps en maillefilet
+- finition déperlante DWR
+- Manchettes élastiquées
+- Logo Imprimé par transfert thermique
+- doublure de la mentonnière et nuque en Tricot brossé
+- Cordon de serrage élastique à la capuche et à lourlet
+- Capuche fixe avec Cordon de serrage unidirectionnel
+- Manchettes élastiquées
+- doublure de la mentonnière et nuque en Tricot brossé
+- Tissu DryVent2 épaisseurs imperméable, respirant et à coutures scellées
+- Logo Imprimé par transfert thermique
+- doublure du corps en maillefilet
+- Fermeture zippée sur lavant avec glissière inversée et finition résistante à leau
+- Deux poches principales zippées à rabat
+- Deux poches principales zippées à rabat
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})
 {{<world>}}B00G36YYJI{{</world>}}

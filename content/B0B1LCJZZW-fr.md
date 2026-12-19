@@ -29,8 +29,8 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 ℹ️:
 
 - Welt pocket
-- Twill with stretch for movement
 - Slim Fit
+- Twill with stretch for movement
 - Original Chino Slim
 - Zip fly
 

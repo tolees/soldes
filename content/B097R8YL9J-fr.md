@@ -28,11 +28,11 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
+- Vis spéciale pour des réglages de densité fluides et précis
+- Bague exclusive compatible grand-angle
+- Echelle de densité de 1,5 à 9 diaphs
 - Permet dutiliser un bouchon optique dune taille supérieure au filtre
 - Idéal pour des vidéos au loook cinéma
-- Echelle de densité de 1,5 à 9 diaphs
-- Bague exclusive compatible grand-angle
-- Vis spéciale pour des réglages de densité fluides et précis
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B097R8YL9J{{</world>}}

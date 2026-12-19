@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'LEGO City La bétonnière 60478 | Camion jouet pour enfant dès 7 ans jeu éducatif maquette de véhicule de chantier 3 minifigurines cadeau 371 pièces'
-date: 2026-12-17 18:09:54
+date: 2026-12-18 22:10:56
 image: 'https://m.media-amazon.com/images/I/51C47TEif1L._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇫🇷'
 brand: ''
 buyurl: 'https://www.amazon.fr/dp/B00EBIGSBW/?tag=tolees0d-21'
 descuento: '32.93'
-average: '25.208571428571428'
+average: '25.348695652173912'
 ---
 
 Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:

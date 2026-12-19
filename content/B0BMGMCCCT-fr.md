@@ -28,9 +28,9 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Manteau pour femme de la marque danoise VERO MODA
-- Manches : manches longues
 - Les couleurs foncées doivent être lavées séparément
+- Manches : manches longues
+- Manteau pour femme de la marque danoise VERO MODA
 - Ne pas repasser
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})

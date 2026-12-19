@@ -29,8 +29,8 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 ℹ️:
 
 - Lit pour poupon avec compartiment darmoire pour ranger les accessoires de la poupée (incl. 3 cintres)
-- Chaise haute avec table à langer intégre et lit pour poupée avec mobile
 - Lit poupée avec literie pour poupée fasse de beaux rêves
+- Chaise haute avec table à langer intégre et lit pour poupée avec mobile
 - Pour de nombreux jeux de rôle avec la poupée
 - Lit de poupée avec chaise haute intégrée
 

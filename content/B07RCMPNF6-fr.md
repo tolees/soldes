@@ -28,16 +28,16 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Parfaite pour les finitions précises, les travaux de rénovation, le ponçage de meubles ou de moulures
-- Système Hyperlock exclusif avec 1 tonne de force de serrage pour maintenir les têtes fermement en place
-- Garantie 3 ans (2 + 1 offert) sous réserve d’enregistrement sous 30 jours sur worx-europe.com
-- Ponceuse sans fil WORX 20V 5-en-1 pour ponçage orbital, de finition, de détail, de contour et à bande étroite
-- Microfiltre DustStop avec sac à poussière pour capter efficacement la poussière et garder votre espace de travail propre
-- Changement rapide des têtes sans outil grâce au système de fixation innovant WORX
-- Livrée avec plusieurs têtes interchangeables : patin classique, plateau ROS, tête de ponçage de détail, doigt de ponçage
-- Design ergonomique et compact pour une manipulation facile même à une main
-- Compatible avec toutes les batteries WORX PowerShare 20V, 40V, 80V MAX (version vendue sans batterie ni chargeur)
 - Ponceuse électrique multifonction idéale pour le bois, le métal, les angles serrés et les surfaces complexes
+- Garantie 3 ans (2 + 1 offert) sous réserve d’enregistrement sous 30 jours sur worx-europe.com
+- Système Hyperlock exclusif avec 1 tonne de force de serrage pour maintenir les têtes fermement en place
+- Parfaite pour les finitions précises, les travaux de rénovation, le ponçage de meubles ou de moulures
+- Livrée avec plusieurs têtes interchangeables : patin classique, plateau ROS, tête de ponçage de détail, doigt de ponçage
+- Compatible avec toutes les batteries WORX PowerShare 20V, 40V, 80V MAX (version vendue sans batterie ni chargeur)
+- Ponceuse sans fil WORX 20V 5-en-1 pour ponçage orbital, de finition, de détail, de contour et à bande étroite
+- Design ergonomique et compact pour une manipulation facile même à une main
+- Changement rapide des têtes sans outil grâce au système de fixation innovant WORX
+- Microfiltre DustStop avec sac à poussière pour capter efficacement la poussière et garder votre espace de travail propre
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})
 {{<world>}}B07RCMPNF6{{</world>}}

@@ -28,11 +28,11 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- 🐾 BIEN-ÊTRE DES ANIMAUX : le bien-être des animaux est toujours une priorité lors de la production
-- 🍃 COMPOSITION : conforme à lespèce, proche de la nature et de la ruche
 - 🔎 CONTRÔLÉ : les ingrédients sont soumis à un contrôle de qualité strict
-- 👩‍🌾 REGIONAL : composé dingrédients issus dune agriculture écologique et régionale
+- 🍃 COMPOSITION : conforme à lespèce, proche de la nature et de la ruche
 - 💚 100% BIO : Aliment complet sans céréales et naturel pour chats avec une teneur en viande extra élevée - monoprotéine
+- 🐾 BIEN-ÊTRE DES ANIMAUX : le bien-être des animaux est toujours une priorité lors de la production
+- 👩‍🌾 REGIONAL : composé dingrédients issus dune agriculture écologique et régionale
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B0CZ4DJ5X1{{</world>}}

@@ -28,8 +28,8 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Bon produit de bonne qualité
 - Le rapport qualité prix
+- Bon produit de bonne qualité
 - Facile à utiliser
 
 [🛒 Achète-le!!]({{< param buyurl >}})

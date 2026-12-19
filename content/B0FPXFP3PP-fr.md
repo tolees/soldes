@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'LEGO Star Wars Chez Grogu 75443 | Jouet pour enfant dès 4 ans figurine de Grogu et grenouille de Sorgan catapulte macarons bleus idée cadeau 107 pièces'
-date: 2026-12-17 18:16:37
+date: 2026-12-18 22:14:05
 image: 'https://m.media-amazon.com/images/I/51VCxZfnyuL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇫🇷'
 brand: ''
 buyurl: 'https://www.amazon.fr/dp/B0FPXFP3PP/?tag=tolees0d-21'
 descuento: '44.02'
-average: '12.178661087866153'
+average: '12.170456431535314'
 ---
 
 C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:

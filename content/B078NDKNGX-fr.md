@@ -28,12 +28,12 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Largeur : normale, largeur G
-- Fabrication : Rieker
-- Catégorie : baskets de trekking Rieker
-- Forme du talon : plat
 - Hauteur du talon : 1 cm
 - Taille : taille normalement, commander en taille normale
+- Forme du talon : plat
+- Largeur : normale, largeur G
+- Catégorie : baskets de trekking Rieker
+- Fabrication : Rieker
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})
 {{<world>}}B078NDKNGX{{</world>}}

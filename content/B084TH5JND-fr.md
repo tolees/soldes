@@ -28,10 +28,10 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Panama Jack Sandales à lanières pour femme - Or/doré
+- Fabriquées en Espagne
 - Numéro darticle du fabricant : Julia Shine B3
 - Hauteur du talon : 6,50 cm
-- Fabriquées en Espagne
+- Panama Jack Sandales à lanières pour femme - Or/doré
 - Matière principale : nappa, matériau de la doublure : cuir matière de semelle : mousse EVA semelle intérieure amovible insert : non
 
 [🛒 Achète-le!!]({{< param buyurl >}})

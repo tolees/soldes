@@ -29,10 +29,10 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 ℹ️:
 
 - Sadapte sur la housse de siège auto existante sans retirer le harnais
-- Lavable en machine jusquà 30 c
-- Offre un confort supplémentaire grâce à son tissu en coton éponge doux
-- Fabriquée en matériau absorbant pour éliminer la transpiration de bébé plus rapidement
 - Housse éponge compatible avec les Cosis Groupe 0+ Sièges auto Maxi-cosi Pebble Plus et Pebble Pro
+- Lavable en machine jusquà 30 c
+- Fabriquée en matériau absorbant pour éliminer la transpiration de bébé plus rapidement
+- Offre un confort supplémentaire grâce à son tissu en coton éponge doux
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B07ZXJ711P{{</world>}}

@@ -28,10 +28,10 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Matériau de semelle: Synthétique
+- Doublure: Textile
 - Semelle intérieure: Synthetic
 - Dessus: Smooth Leather
-- Doublure: Textile
+- Matériau de semelle: Synthétique
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B083FL9KZQ{{</world>}}

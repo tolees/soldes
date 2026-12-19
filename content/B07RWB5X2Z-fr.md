@@ -28,11 +28,11 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Appliquez sur les zones du visage que vous voulez mettre en valeur ou amplifier
 - Résiste à tout et tenue longue
-- Appliquez lapplicateur-doe-foot directement sur lœil, en estompant au besoin
-- Sutilise comme fard à paupières et topper
+- Appliquez sur les zones du visage que vous voulez mettre en valeur ou amplifier
 - Pigment intense et irisé nuancé
+- Sutilise comme fard à paupières et topper
+- Appliquez lapplicateur-doe-foot directement sur lœil, en estompant au besoin
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})
 {{<world>}}B07RWB5X2Z{{</world>}}

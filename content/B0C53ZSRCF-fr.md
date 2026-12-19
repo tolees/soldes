@@ -28,11 +28,11 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Chaussant standard
-- Fermeture à lacets
-- Tige en suède
-- Semelle intermédiaire à amorti
 - Doublure textile
+- Semelle intermédiaire à amorti
+- Chaussant standard
+- Tige en suède
+- Fermeture à lacets
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B0C53ZSRCF{{</world>}}

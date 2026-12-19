@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'LEGO Technic Monster Jam Sparkle Smash à rétrofriction 42220 | Jouet camion pour enfant dès 7 ans maquette de voiture de course rose design licorne cadeau d’anniversaire 243 pièces'
-date: 2026-12-17 18:14:35
+date: 2026-12-18 22:11:57
 image: 'https://m.media-amazon.com/images/I/51yKwGmeKrL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇫🇷'
 brand: ''
 buyurl: 'https://www.amazon.fr/dp/B0FPXD7PQV/?tag=tolees0d-21'
 descuento: '35.11'
-average: '18.891739130434779'
+average: '18.915416666666662'
 ---
 
 C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:

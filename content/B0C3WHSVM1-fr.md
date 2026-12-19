@@ -28,11 +28,11 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Semelle intermédiaire Cloudfoam
-- Doublure textile
-- Chaussant standard
-- Tige en matière synthétique souple
 - Fermeture à lacets
+- Doublure textile
+- Tige en matière synthétique souple
+- Semelle intermédiaire Cloudfoam
+- Chaussant standard
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B0C3WHSVM1{{</world>}}

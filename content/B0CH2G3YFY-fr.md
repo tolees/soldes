@@ -28,16 +28,16 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Taille : A3 29,7 x 42 cm
-- Les informations ci-dessous sappliquent à chaque unité du pack
-- Certifié FSC
 - Rigide et résistant
-- Fabriqué en France
 - Grammage : 200g/m2
-- Sans acide
 - Papier adapté au dessin et aux activités créatives, facile à manipuler et à plier
-- Bloc collé en tête
+- Les informations ci-dessous sappliquent à chaque unité du pack
+- Fabriqué en France
 - La siguiente información se aplica a cada unidad del paquete
+- Bloc collé en tête
+- Sans acide
+- Certifié FSC
+- Taille : A3 29,7 x 42 cm
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B0CH2G3YFY{{</world>}}

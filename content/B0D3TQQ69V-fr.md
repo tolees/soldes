@@ -28,8 +28,8 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Avec logo
 - Manches longues, poignets côtelés
+- Avec logo
 - Col rond, encolure avec bordure côtelée
 - Maille fine
 

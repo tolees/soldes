@@ -28,11 +28,11 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Position extra haute
 - Grille pain 2 tranches
+- Thermostat 6 positions
 - Pieds antidérapants
 - Contrôle électronique
-- Thermostat 6 positions
+- Position extra haute
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})
 {{<world>}}B00BL8QLTY{{</world>}}

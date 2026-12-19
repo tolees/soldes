@@ -28,8 +28,8 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Pliable dans très peu despace
 - Dos en maille élastique rayée
+- Pliable dans très peu despace
 - Tissu avant en microfibre coupe-vent
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})

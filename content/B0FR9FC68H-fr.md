@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'LEGO Bluey La Famille de Bluey en Briques 11217 | Jouet pour garçon ou Fille 5 Ans Set Montessori 4 Figurines & Accessoires Jeu créatif Cadeau d’Anniversaire 466 pièces'
-date: 2026-12-17 18:09:00
+date: 2026-12-18 22:09:32
 image: 'https://m.media-amazon.com/images/I/417sR6evsPL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇫🇷'
 brand: ''
 buyurl: 'https://www.amazon.fr/dp/B0FR9FC68H/?tag=tolees0d-21'
 descuento: '42.86'
-average: '42.859047619047608'
+average: '42.792325581395339'
 ---
 
 Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:

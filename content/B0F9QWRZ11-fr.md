@@ -29,9 +29,9 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 ℹ️:
 
 - Semelle extérieure en caoutchouc à haute adhérence pour une traction optimale
-- Semelle intermédiaire en EVA pour un amorti avancé
-- Technologie GORE-TEX pour une imperméabilité supérieure
 - Tige légère et respirante pour un confort durable
+- Technologie GORE-TEX pour une imperméabilité supérieure
+- Semelle intermédiaire en EVA pour un amorti avancé
 - Conception polyvalente adaptée aussi bien au trail quà une utilisation quotidienne
 
 [🛒 Achète-le!!]({{< param buyurl >}})

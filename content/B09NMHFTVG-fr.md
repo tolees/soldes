@@ -29,8 +29,8 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 ℹ️:
 
 - Cuir
-- Enfiler
 - Plat
+- Enfiler
 - Synthetic
 
 [🛒 Achète-le!!]({{< param buyurl >}})

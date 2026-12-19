@@ -28,8 +28,8 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Taille 4 Ans
 - Poches, taille elastiquee avec cordon de serrage, jersey 100 % coton
+- Taille 4 Ans
 - Pantalon de Jogging HUGO pour enfant, coloris Bleu
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})

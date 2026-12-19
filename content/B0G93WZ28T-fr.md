@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Geox D Annytah MOC B Amocassin pour Femme Noir 38 EU'
-date: 2026-12-13 20:54:22
+date: 2026-12-18 21:43:43
 image: 'https://m.media-amazon.com/images/I/31AFTyvS70L._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇫🇷'
 brand: ''
 buyurl: 'https://www.amazon.fr/dp/B0G93WZ28T/?tag=tolees0d-21'
 descuento: '47.24'
-average: '59.98'
+average: '59.333333333333329'
 ---
 
 Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:

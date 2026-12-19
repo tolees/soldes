@@ -28,9 +28,9 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Liberte de mouvements absolue
-- Nike Air Max SC Mens Shoes
 - Confort de port eleve
+- Nike Air Max SC Mens Shoes
+- Liberte de mouvements absolue
 - Enfiler
 - Plat
 

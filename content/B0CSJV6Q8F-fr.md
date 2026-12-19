@@ -30,9 +30,9 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 - Chaussure de basket Nike Precision 7 pour homme
 - Chaussure de basket Nike Precision 7 pour homme
-- Le col bas offre une mobilité à la cheville
-- Tissu respirant
 - Logo Swoosh moulé
+- Tissu respirant
+- Le col bas offre une mobilité à la cheville
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})
 {{<world>}}B0CSJV6Q8F{{</world>}}

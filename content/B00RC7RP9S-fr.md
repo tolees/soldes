@@ -28,11 +28,11 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Une basket contemporaine à lacets longs conçue en cuirs pleine fleur et nubuck pour un résultat doux et léger
+- Ajustement anatomique ECCO FLUIDFORM pour une sensation naturelle
 - La semelle extérieure crantée en PU et TPU assure une adhérence accrue permettant de s’adapter aux différents types de terrain et de conditions météorologiques
 - Doublure textile douce et confortable pour un climat intérieur idéal
 - Une forme anatomique complète assure un ajustement et un port extrêmement confortables
-- Ajustement anatomique ECCO FLUIDFORM pour une sensation naturelle
+- Une basket contemporaine à lacets longs conçue en cuirs pleine fleur et nubuck pour un résultat doux et léger
 - Semelle intérieure revêtue de cuir, conçue avec le système ECFS. La semelle intérieure est amovible pour offrir plus de largeur si besoin
 
 [🛒 Achète-le!!]({{< param buyurl >}})

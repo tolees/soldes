@@ -29,11 +29,11 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 ℹ️:
 
 - Chaussant standard.
+- Tige textile.
+- Semelle extérieure en caoutchouc.
 - Doublure textile.
 - Semelle intermédiaire Cloudfoam.
-- Tige textile.
 - Fermeture à lacet.
-- Semelle extérieure en caoutchouc.
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})
 {{<world>}}B0CYTD58KN{{</world>}}

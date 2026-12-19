@@ -29,8 +29,8 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 ℹ️:
 
 - Broderie graphique GANT sur la poche poitrine
-- Coupe normale
 - Plis cave avec boucle Locker Loop dans le dos
+- Coupe normale
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B0BRL7WR57{{</world>}}

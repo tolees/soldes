@@ -28,16 +28,16 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Semelle de propreté antimicrobienne OrthoLite
-- Semelle extérieure Adiwear
-- Doublure textile
-- Tige en mesh
 - Poids : 275 g (pointure 38 2/3)
-- Amorti Bounce 2.0 et semelle intermédiaire Cloudfoam
-- Fermeture à lacets
 - Drop semelle intermédiaire : 10 mm (talon 34 mm/avant-pied 24 mm)
-- Drop semelle intermédiaire : 10 mm (talon 34 mm / avant-pied 24 mm).
 - Coupe standard
+- Doublure textile
+- Semelle extérieure Adiwear
+- Fermeture à lacets
+- Drop semelle intermédiaire : 10 mm (talon 34 mm / avant-pied 24 mm).
+- Semelle de propreté antimicrobienne OrthoLite
+- Amorti Bounce 2.0 et semelle intermédiaire Cloudfoam
+- Tige en mesh
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})
 {{<world>}}B0CKS1H2YW{{</world>}}

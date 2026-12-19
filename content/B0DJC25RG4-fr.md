@@ -28,11 +28,11 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Doublure : Textile
-- Semelle extérieure : Caoutchouc
-- Bout : Arrondi
 - Largeur : Régulière
+- Bout : Arrondi
 - Fermeture : À lacets
+- Semelle extérieure : Caoutchouc
+- Doublure : Textile
 - Talon : Plat
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})

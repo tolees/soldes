@@ -28,10 +28,10 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Fermeture: Cordon de serrage
-- 82% Coton, 18% Polyester
 - Taille normale
+- Fermeture: Cordon de serrage
 - Lavage en machine
+- 82% Coton, 18% Polyester
 - slim
 
 [🛒 Achète-le!!]({{< param buyurl >}})

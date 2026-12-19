@@ -28,8 +28,8 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Coating: PFC free hydrophobic treatment
 - Water repellent
+- Coating: PFC free hydrophobic treatment
 - __Collection:__ Everyday collection
 - __Fit:__ Straight leg fit
 

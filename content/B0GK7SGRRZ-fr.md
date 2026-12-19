@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'LEGO Pokémon SMART Play : Chasse au trésor d’Évoli et Lokhlass 72162 | SMART Brique non incluse set Compatible 3 Tags 2 Figurines idée cadeau pour garçon ou fille dès 8 ans 623 pièces'
-date: 2026-12-17 18:13:37
+date: 2026-12-18 22:10:46
 image: 'https://m.media-amazon.com/images/I/514x+lTUrJL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇫🇷'
 brand: ''
 buyurl: 'https://www.amazon.fr/dp/B0GK7SGRRZ/?tag=tolees0d-21'
 descuento: '33.34'
-average: '39.470649350649353'
+average: '39.483797468354432'
 ---
 
 C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:

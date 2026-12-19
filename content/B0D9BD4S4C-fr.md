@@ -28,10 +28,10 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- 💚 MjAMjAM : aliment complet avec un pourcentage de viande extra élevé, des vitamines et des minéraux essentiels, sans céréales
-- 👵DÉLICATION : recette spéciale pour les chats seniors à partir denviron 11 ans
 - 👩‍🌾 REGIONAL : composé dingrédients provenant de fermes régionales
 - 🍃 COMPOSITION : conforme à lespèce, proche de la nature et de la ruche
+- 👵DÉLICATION : recette spéciale pour les chats seniors à partir denviron 11 ans
+- 💚 MjAMjAM : aliment complet avec un pourcentage de viande extra élevé, des vitamines et des minéraux essentiels, sans céréales
 - 🔎 CONTRÔLÉ : les ingrédients sont soumis à un contrôle de qualité strict
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})

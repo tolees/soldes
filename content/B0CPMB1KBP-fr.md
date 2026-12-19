@@ -28,8 +28,8 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Ruban adhésif simple
 - Facile et rapide à mettre en place
+- Ruban adhésif simple
 - Fermeture à lacets élastiques
 
 [🛒 Achète-le!!]({{< param buyurl >}})

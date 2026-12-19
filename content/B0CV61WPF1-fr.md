@@ -28,8 +28,8 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Ideal for all hair types, especially frizzy hair
 - Moisturizing shampoo for frizz-free hair
+- Ideal for all hair types, especially frizzy hair
 - Leaves hair soft, shiny, and more manageable
 
 [🛒 Achète-le!!]({{< param buyurl >}})

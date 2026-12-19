@@ -28,9 +28,9 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Mascara 99% dingrédients dorigine naturelle Vegan Formule soin Longue tenue
-- 002 brun noir
 - bonne qualité.
+- 002 brun noir
+- Mascara 99% dingrédients dorigine naturelle Vegan Formule soin Longue tenue
 - Bourjois
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})

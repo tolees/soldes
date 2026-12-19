@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Schott NYC 210100RS Blouson Mixte DARK BROWN M'
-date: 2026-12-13 11:10:41
+date: 2026-12-18 17:43:54
 image: 'https://m.media-amazon.com/images/I/41XzNuxT-TL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇫🇷'
 brand: ''
 buyurl: 'https://www.amazon.fr/dp/B09VTJ17C7/?tag=tolees0d-21'
 descuento: '48.24'
-average: '108.32'
+average: '106.72'
 ---
 
 C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:

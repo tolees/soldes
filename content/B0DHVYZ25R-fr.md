@@ -28,10 +28,10 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Tige ripstop avec empiècements.
 - Chaussant standard.
-- Doublure textile.
 - Fermeture à lacets.
+- Tige ripstop avec empiècements.
+- Doublure textile.
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B0DHVYZ25R{{</world>}}

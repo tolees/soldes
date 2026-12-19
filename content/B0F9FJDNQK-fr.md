@@ -28,10 +28,10 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Pantalon de pluie de cyclisme pour femme, imperméable, coupe-vent et respirant
 - Taille avec élastique et cordon de serrage
 - Léger et compact avec sac de rangement
 - Fessiers doublés
+- Pantalon de pluie de cyclisme pour femme, imperméable, coupe-vent et respirant
 - Pantalon 2,5 couches, genoux préformés
 
 [🛒 Achète-le!!]({{< param buyurl >}})

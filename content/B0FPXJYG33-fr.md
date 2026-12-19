@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'LEGO Minecraft Le Dragon de l Ender 21595 | Jouet pour enfant dès 10 ans jeu interactif décoration de chambre figurine ailes articulées cadeau gaming 710 pièces'
-date: 2026-12-17 18:08:09
+date: 2026-12-18 22:08:53
 image: 'https://m.media-amazon.com/images/I/41o9FTGOVvL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇫🇷'
 brand: ''
 buyurl: 'https://www.amazon.fr/dp/B0FPXJYG33/?tag=tolees0d-21'
 descuento: '33.49'
-average: '38.786201550387503'
+average: '38.803206106870135'
 ---
 
 C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:

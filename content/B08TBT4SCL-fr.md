@@ -28,11 +28,11 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
+- Normale
 - Fermeture: Fermeture éclair
+- Manche longue
 - Lavage à la main seulement
 - 100% Polyester
-- Normale
-- Manche longue
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})
 {{<world>}}B08TBT4SCL{{</world>}}

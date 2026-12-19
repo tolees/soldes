@@ -28,8 +28,8 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Pattern: graphique
 - Logo Nike sur le devant
+- Pattern: graphique
 - Sechage rapide
 - Ajustement régulier
 - Tissu doux

@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'LEGO City Avion camion d’assistance et aéroglisseur modulable 60505 | Jouet pour enfant dès 7 ans 3 minifigurines maquettes de véhicules de secours à combiner idée cadeau 990 pièces'
-date: 2026-12-17 18:14:19
+date: 2026-12-18 22:11:41
 image: 'https://m.media-amazon.com/images/I/516wPg6gqXL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇫🇷'
 brand: ''
 buyurl: 'https://www.amazon.fr/dp/B0FPXCRR93/?tag=tolees0d-21'
 descuento: '33.58'
-average: '46.640000000000008'
+average: '46.626363636363642'
 ---
 
 C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:

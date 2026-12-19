@@ -30,10 +30,10 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 - BB Crème Healthy Mix Clean de Bourjois
 - 81% dingrédients dorigine naturelle
+- Vitamines C, E et B5
+- Formule clean et vegan
 - Jusquà 24h dhydratation
 - Couvrance complète
-- Formule clean et vegan
-- Vitamines C, E et B5
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B0DLGX57B9{{</world>}}

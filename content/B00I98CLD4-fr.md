@@ -28,8 +28,8 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Ingrédients responsables :
 - Booster de lénergie au quotidien
+- Ingrédients responsables :
 - Facile à utiliser
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})

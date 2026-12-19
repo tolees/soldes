@@ -30,8 +30,8 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 - COMME DANS TA SERIE ANIMEE: Retrouve Masha et Michka pour vivre et revivre de super aventures.
 - TAILLE: La poupée Masha mesure 12 cm environ et la peluche Michka 20 cm.
-- INSERAPARABLES: Retrouve ton nouveau coffret avec Masha et Michka.
 - AGE : Pour les enfants à partir de 3 ans.
+- INSERAPARABLES: Retrouve ton nouveau coffret avec Masha et Michka.
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B0CN98J1HP{{</world>}}

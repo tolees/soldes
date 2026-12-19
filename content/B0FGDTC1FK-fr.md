@@ -28,11 +28,11 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Appareil photo 50 MP
-- Résistance aux chocs de niveau militaire
-- Résistance à la poussière et à l’eau IP65
 - Écran super lumineux 1000 nits
 - Batterie durable 5 ans & charge rapide 45W
+- Résistance aux chocs de niveau militaire
+- Appareil photo 50 MP
+- Résistance à la poussière et à l’eau IP65
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B0FGDTC1FK{{</world>}}

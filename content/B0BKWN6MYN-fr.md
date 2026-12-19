@@ -28,9 +28,9 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Emballage: Boîte
-- Entièrement doublé
 - Lacets
+- Entièrement doublé
+- Emballage: Boîte
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})
 {{<world>}}B0BKWN6MYN{{</world>}}

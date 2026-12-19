@@ -28,10 +28,10 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
+- Jolis détails au niveau de la couture
+- Tige en cuir et matière synthétique
 - Design de talon enveloppant
 - Semelle de propreté en textile
-- Tige en cuir et matière synthétique
-- Jolis détails au niveau de la couture
 - Semelle de propreté en textile
 - Chaussant standard
 - Lacets

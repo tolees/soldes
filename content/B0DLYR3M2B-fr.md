@@ -28,10 +28,10 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Semelle extérieure X10 : caoutchouc de carbone durable qui ralentit l’usure.
 - Languette à goussets : Doublure extensible qui épouse excellemment et confortablement le pied.
 - Muzino Enerzy NXT : la nouvelle génération de matériau de semelle intermédiaire MIZUNO ENERZY. Maximise le retour dénergie et lamorti pour des performances optimales.
 - Tige en maille jacquard.
+- Semelle extérieure X10 : caoutchouc de carbone durable qui ralentit l’usure.
 - Mizuno Wave : la plaque MIZUNO WAVE répartit lénergie de limpact sur une zone plus large pour offrir une plateforme stable et un amorti supérieur.
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})

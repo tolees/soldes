@@ -28,9 +28,9 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- REF PRFU8050 Kit de combustion du bois 5 mètres
 - Livraison rapide 48h à 72h
 - Marque neuf et
+- REF PRFU8050 Kit de combustion du bois 5 mètres
 - Home equipment
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})

@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'LEGO Editions Kylian Mbappé – Best of 43013 | Jouet pour garçon ou fille dès 10 ans minifigurine collector déco de chambre jeu de football idée cadeau 490 pièces'
-date: 2026-12-17 18:15:06
+date: 2026-12-18 22:12:30
 image: 'https://m.media-amazon.com/images/I/51lreRpv2xL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇫🇷'
 brand: ''
 buyurl: 'https://www.amazon.fr/dp/B0FPXDCDX2/?tag=tolees0d-21'
 descuento: '33.34'
-average: '19.917888888888893'
+average: '19.918681318681323'
 ---
 
 Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:

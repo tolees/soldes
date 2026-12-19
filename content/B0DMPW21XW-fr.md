@@ -28,11 +28,11 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Logo imprimé sur la languette
 - Semelle intérieure luxcomfort
-- Embout perforé et embout renforcé
-- Semelle intermédiaire en eva
 - Logo sur le talon et fenêtre de la marque
+- Embout perforé et embout renforcé
+- Logo imprimé sur la languette
+- Semelle intermédiaire en eva
 - Manche et languette rembourrés
 
 [🛒 Achète-le!!]({{< param buyurl >}})

@@ -28,10 +28,10 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
+- Tissu doux
+- Ajustement régulier
 - Department: Homme
 - Logo Nike sur le devant
-- Ajustement régulier
-- Tissu doux
 - Ras du cou
 
 [🛒 Achète-le!!]({{< param buyurl >}})

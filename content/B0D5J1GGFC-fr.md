@@ -28,12 +28,12 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Doublure textile.
-- Doublure textile.
-- Tige en cuir et matière synthétique.
 - Chaussant standard.
+- Doublure textile.
 - Fermeture à lacets.
 - Semelle extérieure en caoutchouc.
+- Tige en cuir et matière synthétique.
+- Doublure textile.
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B0D5J1GGFC{{</world>}}

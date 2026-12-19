@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'LEGO Pokémon Poké Ball Moments Culte de Dresseur - Maquette pour Adulte avec Figurines de Pikachu Évoli & 2 Minifigurines - Décoration Intérieure DIY - Idée de Cadeau Gaming Collector 72154'
-date: 2026-12-17 18:10:10
+date: 2026-12-18 22:10:26
 image: 'https://m.media-amazon.com/images/I/41FLXPtvnzL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇫🇷'
 brand: ''
 buyurl: 'https://www.amazon.fr/dp/B0GGSVDK17/?tag=tolees0d-21'
 descuento: '32.73'
-average: '175.0475'
+average: '175.03111111111113'
 ---
 
 C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:

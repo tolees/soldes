@@ -30,9 +30,9 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 - Fonctions supplémentaires : horloge, verrouillage de sécurité enfant, démarrage rapide, boutons plus/moins.
 - Système i-Wave.
-- Puissance : four micro-ondes de 1 100 W, grill de 950 W, convection maximale de 1 850 W, niveaux de puissance 5.
 - Capacité de 39 l.
 - Cuisine, réchauffe et décongèle de manière uniforme.
+- Puissance : four micro-ondes de 1 100 W, grill de 950 W, convection maximale de 1 850 W, niveaux de puissance 5.
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B01MXPHD3O{{</world>}}

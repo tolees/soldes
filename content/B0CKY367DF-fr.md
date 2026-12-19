@@ -28,9 +28,9 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
+- Chaussant standard.
 - Doublure textile.
 - Tige textile et synthétique.
-- Chaussant standard.
 - Fermeture à lacets.
 
 [🛒 Achète-le!!]({{< param buyurl >}})

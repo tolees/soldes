@@ -28,8 +28,8 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Rembourrage OrthoLite qui offre du confort
 - Semelle extérieure rainurée pour une traction idéale
+- Rembourrage OrthoLite qui offre du confort
 - Chaussure haute avec tige en toile résistante
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})

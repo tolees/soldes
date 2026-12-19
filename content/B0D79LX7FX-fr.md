@@ -28,10 +28,10 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Tige respirante et légère
-- PureGEL évolué pour un confort supérieur
 - Idéal pour lentraînement quotidien et les distances moyennes
+- PureGEL évolué pour un confort supérieur
 - FF BLAST pour un meilleur retour dénergie
+- Tige respirante et légère
 - Semelle extérieure AHAR+ résistante
 
 [🛒 Achète-le!!]({{< param buyurl >}})

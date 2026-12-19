@@ -28,8 +28,8 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- POLICE
 - INTERNATIONAL
+- POLICE
 - MUSIC
 - R&P INTERNATIONAL
 

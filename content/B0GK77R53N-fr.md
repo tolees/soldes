@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'LEGO Pokémon Smart Play : Affrontement Entre Osselait et Ectoplasma 72166 | Smart Brique Non Incluse Set Compatible 4 Tags 2 Figurines idée Cadeau pour garçon ou Fille dès 8 Ans 782 pièces'
-date: 2026-12-17 18:10:31
+date: 2026-12-18 22:10:35
 image: 'https://m.media-amazon.com/images/I/51+Fgj8wXfL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇫🇷'
 brand: ''
 buyurl: 'https://www.amazon.fr/dp/B0GK77R53N/?tag=tolees0d-21'
 descuento: '37.88'
-average: '56.441818181818178'
+average: '56.396666666666668'
 ---
 
 C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:

@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Cafetière Nespresso Automatique 19bars Blanc - YY2912FD | Cafetière capsule pour espresso et lungo - 19 bars de pression - Arrêt automatique - Design ultra compact pour petit espace'
-date: 2026-12-13 16:10:00
+date: 2026-12-18 20:23:25
 image: 'https://m.media-amazon.com/images/I/31yN3096czL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇫🇷'
 brand: ''
 buyurl: 'https://www.amazon.fr/dp/B07CV1RHZX/?tag=tolees0d-21'
 descuento: '30.77'
-average: '89.907435897435889'
+average: '89.911463414634142'
 ---
 
 C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:

@@ -28,9 +28,9 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Matériau intérieur : non aplicable
-- Fermeture : Lace-Up
 - Semelle : caoutchouc
+- Fermeture : Lace-Up
+- Matériau intérieur : non aplicable
 - Matériau extérieur : cuir
 
 [🛒 Achète-le!!]({{< param buyurl >}})

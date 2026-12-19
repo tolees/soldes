@@ -28,10 +28,10 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Abriebfeste Gummisohle
-- Futter en maille
-- Leder-, Nubukleder- und/oder Wildlederobermaterial
 - Construktion de la semelle enveloppante
+- Futter en maille
+- Abriebfeste Gummisohle
+- Leder-, Nubukleder- und/oder Wildlederobermaterial
 - Mit Schaumstoff gepolsterte Zunge und Einstieg für mehr Komfort und Support
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})

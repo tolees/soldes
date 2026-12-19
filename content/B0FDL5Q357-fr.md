@@ -28,12 +28,12 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Piqué de coton extensible
+- Branding Tommy Hilfiger
+- Standard
 - Patte à deux boutons
 - Bande emblématique à lintérieur du col
-- Standard
-- Branding Tommy Hilfiger
 - Drapeau Tommy Hilfiger brodé sur la poitrine
+- Piqué de coton extensible
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B0FDL5Q357{{</world>}}

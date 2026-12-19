@@ -28,11 +28,11 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Fabriqué en France
 - acier galvanisé pré-laqué et gabarits de pose
-- en acier galvanisé, pour grillage ou mur de 6 à 30 mm dépaisseur
-- adapté aux boîtes aux lettres NF BURG-WÄCHTER , taille standard
 - Facile à poser
+- Fabriqué en France
+- adapté aux boîtes aux lettres NF BURG-WÄCHTER , taille standard
+- en acier galvanisé, pour grillage ou mur de 6 à 30 mm dépaisseur
 - Garantie 10 ans contre la corrosion
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})

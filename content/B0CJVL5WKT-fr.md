@@ -28,10 +28,10 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- En aluminium, qualité alimentaire, ultra résistants, et très facile à utiliser
-- Pour un démoulage facile, beurrez et farinez chaque petit moule.
 - Pour réaliser facilement mini savarins, mini babas au rhum, et toutes sortes de mini gâteaux et pâtisseries sucrés, salés
 - Bonne conductivité thermique, répartition de la chaleur de façon uniforme pour une cuisson parfaite et des recettes toujours réussies
+- Pour un démoulage facile, beurrez et farinez chaque petit moule.
+- En aluminium, qualité alimentaire, ultra résistants, et très facile à utiliser
 - Utilisable dans votre four, jusqu’à 230 °. Idéal pour cuire flans, tartes….
 
 [🛒 Achète-le!!]({{< param buyurl >}})

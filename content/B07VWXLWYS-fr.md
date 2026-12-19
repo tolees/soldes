@@ -30,8 +30,8 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 - Matériau extérieur : cuir
 - Fermeture : synthétique
-- Matériau intérieur : sans doublure
 - Forme du talon : talon bloc
+- Matériau intérieur : sans doublure
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B07VWXLWYS{{</world>}}

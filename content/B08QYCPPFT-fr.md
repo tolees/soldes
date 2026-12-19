@@ -30,9 +30,9 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 - Normale.
 - Fermeture: Pull On
-- Manche longue
-- 80% Coton, 20% Polyester
 - Lavage à la main seulement
+- 80% Coton, 20% Polyester
+- Manche longue
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})
 {{<world>}}B08QYCPPFT{{</world>}}

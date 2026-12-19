@@ -28,8 +28,8 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Prédisposé à recevoir un film Pinlock
 - Traité anti-rayures
+- Prédisposé à recevoir un film Pinlock
 - En polycarbonate
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})

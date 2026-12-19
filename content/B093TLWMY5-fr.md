@@ -28,8 +28,8 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Confort de port eleve
 - Liberte de mouvements
+- Confort de port eleve
 - Haute qualite
 
 [🛒 Achète-le!!]({{< param buyurl >}})

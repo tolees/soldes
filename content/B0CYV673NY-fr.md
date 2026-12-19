@@ -28,16 +28,16 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
+- Chaussant standard.
+- Doublure textile.
 - Fermeture à lacets.
 - Drop semelle intermédiaire : 10 mm (talon : 30 mm / avant-pied : 20 mm).
 - Contient au moins 20 % de matériaux recyclés.
-- Chaussant standard.
-- Semelle de propreté OrthoLite.
 - Semelle extérieure Traxion
-- Amorti LIGHTMOTION.
-- Poids : 347 g (pointure 42 2/3).
 - Tige en mesh avec empiècements synthétiques.
-- Doublure textile.
+- Poids : 347 g (pointure 42 2/3).
+- Amorti LIGHTMOTION.
+- Semelle de propreté OrthoLite.
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B0CYV673NY{{</world>}}

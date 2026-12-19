@@ -28,12 +28,12 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Jack Wolfskin Vojo 3 Texapore MID M Chaussures de marche Kaki Phantom 40 EU, Kaki Phantom, 40 EU
-- respirant
-- chaussure de randonnée multifonctionnelle
 - étanche
+- respirant
 - très bon amortissement
+- Jack Wolfskin Vojo 3 Texapore MID M Chaussures de marche Kaki Phantom 40 EU, Kaki Phantom, 40 EU
 - semelle de randonnée robuste
+- chaussure de randonnée multifonctionnelle
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B0B25M4P7Q{{</world>}}

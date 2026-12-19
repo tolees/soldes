@@ -28,12 +28,12 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Hand Wash Only
-- Fermeture: Enfiler
-- Regular
-- Type de col: Col une pièce
-- Manche mi longue
 - 100% Polyester
+- Manche mi longue
+- Fermeture: Enfiler
+- Type de col: Col une pièce
+- Hand Wash Only
+- Regular
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})
 {{<world>}}B09XMSZ2HP{{</world>}}

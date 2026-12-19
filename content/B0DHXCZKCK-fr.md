@@ -28,11 +28,11 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Doublure textile
+- Semelle extérieure en caoutchouc
+- Chaussant standard
 - Fermeture à lacets
 - Tige textile
-- Chaussant standard
-- Semelle extérieure en caoutchouc
+- Doublure textile
 - Poids : 246 grammes (pointure FR 42 2/3)
 - Drop semelle intermédiaire : 6 mm (talon 27 mm/avant-pied 21 mm)
 

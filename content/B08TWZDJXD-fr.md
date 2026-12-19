@@ -28,11 +28,11 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- 4 pieds en bois massif de pin.
-- 1 niche et 1 tiroir de rangement.
 - Dimensions : L40 x P39,5 x H50cm
-- Table de chevet ULOS.
+- 4 pieds en bois massif de pin.
 - Revêtement en papier décor blanc.
+- Table de chevet ULOS.
+- 1 niche et 1 tiroir de rangement.
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})
 {{<world>}}B08TWZDJXD{{</world>}}

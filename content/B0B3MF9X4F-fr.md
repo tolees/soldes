@@ -28,10 +28,10 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Semelle intérieure confortable en mousse à mémoire de forme refroidie par air
+- Semelle extérieure en caoutchouc flexible
 - Tige Durabuck lisse et perforée en synthétique
 - Forme compensée avec talon caché de 2,5 cm
-- Semelle extérieure en caoutchouc flexible
+- Semelle intérieure confortable en mousse à mémoire de forme refroidie par air
 - Semelle intermédiaire rembourrée Skech-Air visible
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})

@@ -28,12 +28,12 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Fourni avec des accessoires dinstallation
+- Fabriqué en Allemagne
+- Convient pour leau douce et leau de mer (sauf le thermofiltre - pour leau douce uniquement)
 - Easy Clean - nettoyage facile et sûr du média filtrant à laide du couvercle de nettoyage
 - Réglages individuels des programmes : Débit constant, mode bio, mode pulsé et mode manuel
-- Convient pour leau douce et leau de mer (sauf le thermofiltre - pour leau douce uniquement)
-- Fabriqué en Allemagne
 - 3 ans de garantie
+- Fourni avec des accessoires dinstallation
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})
 {{<world>}}B00584MEZM{{</world>}}

@@ -29,8 +29,8 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 ℹ️:
 
 - Maille athlétique douce et tige synthétique
-- Baskets dentraînement confortables et sportives à enfiler
 - Semelle intérieure confortable en mousse à mémoire de forme refroidie à lair
+- Baskets dentraînement confortables et sportives à enfiler
 - Semelle intermédiaire très flexible et semelle extérieure en caoutchouc
 
 [🛒 Achète-le!!]({{< param buyurl >}})

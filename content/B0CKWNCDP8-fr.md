@@ -28,10 +28,10 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- BPA Free and Dishwasher Safe Lid
-- Spill Proof: Silicone Straw Lid is designed to prevent spills (Not Intended for Hot or Carbonated Liquids)
 - Durable: Made of premium stainless steel
+- Spill Proof: Silicone Straw Lid is designed to prevent spills (Not Intended for Hot or Carbonated Liquids)
 - Limited Lifetime Warranty & Patent Pending
+- BPA Free and Dishwasher Safe Lid
 - Cupholder Friendly: Tapered shape with handle makes it the ideal cup for life on the go
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})

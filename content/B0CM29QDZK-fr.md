@@ -28,11 +28,11 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Configuration gratuite de la télécommande via l’application My Nevo
-- Raccourcis vers vos applications de streaming préférées
-- Rétroéclairage intégral pour une lisibilité aussi bien le jour que la nuit
-- Permet de contrôler jusquà 6 appareils
 - Commande vocale pour TV Android/Google
+- Raccourcis vers vos applications de streaming préférées
+- Permet de contrôler jusquà 6 appareils
+- Rétroéclairage intégral pour une lisibilité aussi bien le jour que la nuit
+- Configuration gratuite de la télécommande via l’application My Nevo
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B0CM29QDZK{{</world>}}

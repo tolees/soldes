@@ -29,8 +29,8 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 ℹ️:
 
 - Utilisation universelle
-- Puissance de serrage jusquà 1500 N
 - Léger et maniable
+- Puissance de serrage jusquà 1500 N
 - Grandes surfaces de serrage parallèles
 - Pour tous types de serrages
 

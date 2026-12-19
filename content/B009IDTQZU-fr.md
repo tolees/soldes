@@ -28,10 +28,10 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Extérieur robuste en nylon 600 deniers
-- Comprend une bandoulière rembourrée et une étiquette didentification
 - Sécurisé par une fermeture rapide à crochet et boucle
+- Extérieur robuste en nylon 600 deniers
 - Poignée de transport rembourrée
+- Comprend une bandoulière rembourrée et une étiquette didentification
 - Disponible en violet
 
 [🛒 Achète-le!!]({{< param buyurl >}})

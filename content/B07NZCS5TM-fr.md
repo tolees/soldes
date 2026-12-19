@@ -28,9 +28,9 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Fermeture : lacets
-- Semelle : caoutchouc
 - Matériau extérieur : cuir
+- Semelle : caoutchouc
+- Fermeture : lacets
 - Matériau intérieur : synthétique
 
 [🛒 Achète-le!!]({{< param buyurl >}})

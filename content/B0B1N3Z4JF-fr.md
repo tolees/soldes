@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Reebok Mixte Glide Mocassin Cblack/Purgry/Cblack 42 EU'
-date: 2026-10-13 15:54:58
+date: 2026-12-18 14:04:42
 image: 'https://m.media-amazon.com/images/I/21wiLiqTLwL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -9,17 +9,17 @@ author: 'tole.es'
 slug: 'B0B1N3Z4JF-fr Reebok Mixte Glide Mocassin Cblack/Purgry/Cblack 42 EU'
 sku: 'B0B1N3Z4JF-fr'
 tags: [ '🇫🇷', ]
-actualPrice: 52.71 EUR
+actualPrice: 35.99 EUR
 currency: EUR
-price: 52.71
+price: 35.99
 comparePrice: 70.0 EUR
 prodname: 'Reebok Mixte Glide Mocassin Cblack/Purgry/Cblack 42 EU'
 country: 'fr'
 flag: '🇫🇷'
 brand: ''
 buyurl: 'https://www.amazon.fr/dp/B0B1N3Z4JF/?tag=tolees0d-21'
-descuento: '24.70'
-average: '43.85'
+descuento: '48.59'
+average: '41.23'
 ---
 
 Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:

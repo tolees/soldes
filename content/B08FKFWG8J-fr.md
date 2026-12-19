@@ -28,10 +28,10 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Formule hypoallergénique
-- Composé à 99% deau pure
 - Jetable dans les toilettes
+- Formule hypoallergénique
 - Sans parabène, sans phénoxyéthanol, Sans parfum
+- Composé à 99% deau pure
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})
 {{<world>}}B08FKFWG8J{{</world>}}

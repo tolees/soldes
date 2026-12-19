@@ -30,9 +30,9 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 - Assise et dossier gonflables amovibles et ajustables
 - Vinyle renforcé très résistant
-- Usage eau douce + lac
 - Zone de stockage: petite sacoche hermétique
 - 3 chambres à air indépendantes
+- Usage eau douce + lac
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})
 {{<world>}}B07LH2XZNF{{</world>}}

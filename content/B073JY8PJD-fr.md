@@ -29,9 +29,9 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 ℹ️:
 
 - Convient pour Control 150 M, Control Pro 250 M, 250 R, 350 M et 350 R
+- Extension (filetage G) avec porte-buse pour une grande portée
 - Léger, facile à coupler
 - Application de peinture ergonomique confortable sur les plafonds, murs hauts ou planchers
-- Extension (filetage G) avec porte-buse pour une grande portée
 - Longueur : 30 cm
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})

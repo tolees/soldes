@@ -28,10 +28,10 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- 75x220mm
-- En inox.
-- Conique
 - Tamis en maille fine avec poignée métallique.
+- 75x220mm
+- Conique
+- En inox.
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})
 {{<world>}}B09TNY88KL{{</world>}}

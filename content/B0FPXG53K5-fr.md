@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'LEGO DC La Batmobile de The Batman 76332 | Jouet pour enfant dès 9 ans maquette collector de super-héros minifigurine voiture cadeau d’anniversaire 330 pièces'
-date: 2026-12-17 10:47:51
+date: 2026-12-18 14:34:37
 image: 'https://m.media-amazon.com/images/I/51vbB1MmXIL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇫🇷'
 brand: ''
 buyurl: 'https://www.amazon.fr/dp/B0FPXG53K5/?tag=tolees0d-21'
 descuento: '33.34'
-average: '20.439999999999998'
+average: '20.383749999999996'
 ---
 
 C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:

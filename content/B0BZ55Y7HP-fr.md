@@ -28,10 +28,10 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Produit Original
+- Premium Qualite
 - Fiable
 - Marque: Tsume
-- Premium Qualite
+- Produit Original
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B0BZ55Y7HP{{</world>}}

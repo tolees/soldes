@@ -29,8 +29,8 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 ℹ️:
 
 - En partie doublé
-- Fermeture haut: À enfiler
 - Emballage: Boîte
+- Fermeture haut: À enfiler
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B0DKPXGW11{{</world>}}

@@ -28,10 +28,10 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Équipement Perma
-- Détails sportifs
 - Jean classique à cinq poches en denim authentique
+- Équipement Perma
 - Composé dun mélange de coton de qualité supérieure
+- Détails sportifs
 - Jambes droites
 
 [🛒 Achète-le!!]({{< param buyurl >}})

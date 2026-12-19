@@ -30,8 +30,8 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 - Compatible NVIDIA G-Sync
 - Taux de rafraîchissement de 175 Hz
-- Temps de réponse 0,5 ms (MPRT) / 1 ms (GTG)
 - Technologie Quantum Dot IPS
+- Temps de réponse 0,5 ms (MPRT) / 1 ms (GTG)
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})
 {{<world>}}B094RJ5ZT2{{</world>}}

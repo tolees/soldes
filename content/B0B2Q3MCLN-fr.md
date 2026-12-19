@@ -28,11 +28,11 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
+- Fabriqué à Arques, dans le Nord de la France.
 - Fabriqué en Krysta, un cristallin haut de gamme.
+- Produit expédié dans un emballage renforcé, dédié à la vente en ligne.
 - Vendu en boite de 6 pièces.
 - Ultra transparent et très résistant.
-- Produit expédié dans un emballage renforcé, dédié à la vente en ligne.
-- Fabriqué à Arques, dans le Nord de la France.
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B0B2Q3MCLN{{</world>}}

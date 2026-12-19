@@ -29,9 +29,9 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 ℹ️:
 
 - Trous daération
-- Système de fermeture à pédale
-- Sol avec bord incliné qui protège de la boue et de leau
 - Finition affection bois
+- Sol avec bord incliné qui protège de la boue et de leau
+- Système de fermeture à pédale
 - Dimensions : 132 x 71,5 x 113,5 cm
 - Supports internes intégrés pour montage détagères
 

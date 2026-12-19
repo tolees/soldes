@@ -31,8 +31,8 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 - Excellente neutralité colorimétrique et rendu des contrastes
 - Traitement optique multicouches exclusif Accu-ND double-face
 - Absorption 10 diaphs (ND 3.0)
-- Filtre Densité neutre pour photo & vidéo
 - Verre optique minéral ultra-clear à très haute résolution
+- Filtre Densité neutre pour photo & vidéo
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B09LCYHYLR{{</world>}}

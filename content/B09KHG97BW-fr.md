@@ -28,16 +28,16 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Parfait pour l’entretien des grandes allées, pelouses, terrasses et jardins
-- Design ergonomique et léger pour un travail confortable à une main
 - Vitesse de soufflerie jusqu’à 335 km/h pour déloger feuilles et débris tenaces
-- Sac de collecte 35 l pour nettoyer de grandes surfaces sans interruption
-- Garantie 3 ans (2 + 1 offert) sous réserve d’enregistrement sous 30 jours sur worx-europe.com
-- 2 en 1 : passe facilement du mode souffleur au mode aspirateur sans outil
-- Sélecteur 2 vitesses pour adapter la puissance selon les besoins du jardin
-- Support à roues inclus pour une aspiration sans effort sur les longues sessions
 - Puissance d’aspiration de 575 m³/h avec broyage automatique intégré (ratio 12:1)
+- Garantie 3 ans (2 + 1 offert) sous réserve d’enregistrement sous 30 jours sur worx-europe.com
+- Parfait pour l’entretien des grandes allées, pelouses, terrasses et jardins
+- Support à roues inclus pour une aspiration sans effort sur les longues sessions
+- Sélecteur 2 vitesses pour adapter la puissance selon les besoins du jardin
+- 2 en 1 : passe facilement du mode souffleur au mode aspirateur sans outil
 - Compatible avec toutes les batteries worx powershare 20v, 40v et 80v max (non incluse)
+- Design ergonomique et léger pour un travail confortable à une main
+- Sac de collecte 35 l pour nettoyer de grandes surfaces sans interruption
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B09KHG97BW{{</world>}}

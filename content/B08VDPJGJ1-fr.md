@@ -29,10 +29,10 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 ℹ️:
 
 - Semelle intermédiaire amortissante en EVA
-- Tige robuste en cuir velours
 - protection cousue des orteils et du talon
 - TEXAPORE CORE - protection fiable contre les intempéries, imperméable et respirant
 - Crochets de fermeture en métal
+- Tige robuste en cuir velours
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B08VDPJGJ1{{</world>}}

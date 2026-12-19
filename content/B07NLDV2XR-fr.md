@@ -28,11 +28,11 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
+- Semelle extérieure / Caracteristiques : Caoutchouc pour une bonne adhérence
+- Doublure :
 - Semelle intérieure : OrthoLite pour plus damorti et de respirabilité
 - Couleur : noir
-- Semelle extérieure / Caracteristiques : Caoutchouc pour une bonne adhérence
 - Tige : Cuir de vachette
-- Doublure :
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})
 {{<world>}}B07NLDV2XR{{</world>}}

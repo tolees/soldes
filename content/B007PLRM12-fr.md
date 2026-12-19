@@ -28,8 +28,8 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Reign
 - supreme
+- Reign
 - Dying
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})

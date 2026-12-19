@@ -28,11 +28,11 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Sous licence officielle de The Pokémon Company International
-- Contient une boîte de présentation à construire avec chemin caillouteux animé
-- Coffret de construction Pikachu entièrement mécanisé conçu pour les constructeurs adultes
 - Tournez la manivelle pour faire courir les jambes et les pattes de Pikachu et remuer sa queue
 - Les 1 092 briques et pièces de ce coffret sont compatibles avec tous les coffrets de construction MEGA Pokémon et d’autres grandes marques
+- Contient une boîte de présentation à construire avec chemin caillouteux animé
+- Sous licence officielle de The Pokémon Company International
+- Coffret de construction Pikachu entièrement mécanisé conçu pour les constructeurs adultes
 - Idéal à partir de 12 ans, ce jouet développe la créativité et la capacité à résoudre les problèmes
 
 [🛒 Achète-le!!]({{< param buyurl >}})

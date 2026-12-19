@@ -29,8 +29,8 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 ℹ️:
 
 - Sécurisé, protecteur et silencieux
-- Sèche les cheveux et le corps de bébé en douceur
 - 2 combinaisons de température - ventilation
+- Sèche les cheveux et le corps de bébé en douceur
 - 500 W
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})

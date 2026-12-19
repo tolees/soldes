@@ -28,11 +28,11 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Thème: Animaux
 - Argent 925/1000
 - Style: Créoles
-- Pierre: Zircon cubique
 - Couleur: argent
+- Thème: Animaux
+- Pierre: Zircon cubique
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})
 {{<world>}}B09RTCN4KR{{</world>}}

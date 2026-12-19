@@ -28,9 +28,9 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Couleur: multicolore
-- Poids du colis: 7.94 Kg
 - Étagère datelier DeWalt DWST1-75694.
+- Poids du colis: 7.94 Kg
+- Couleur: multicolore
 - Matériau: métal
 
 [🛒 Achète-le!!]({{< param buyurl >}})

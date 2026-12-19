@@ -28,11 +28,11 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Lavage en machine
 - Manche mi-longue
 - Fermeture: Enfiler
-- 80 Pour cent coton, 20 Pour cent polyester
 - Type de col: Français
+- Lavage en machine
+- 80 Pour cent coton, 20 Pour cent polyester
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})
 {{<world>}}B07KD8FF8H{{</world>}}

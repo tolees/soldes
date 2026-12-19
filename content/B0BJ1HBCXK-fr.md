@@ -28,16 +28,16 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Durable : grille de protection qui assure sécurité et robustesse.
-- Rechargeable avec câble USB inclus. Temps de charge : 45 minutes / Autonomie : 5 minutes.
-- Adapté pour les enfants et pour l’apprentissage des cascades et des loopings.
-- Le tout premier drone à induction Lexibook volant jusqu’à 5km/h (3 miles).
-- Utilisation facile et adaptée aux enfants.
-- Effets lumineux !
 - Peut être utilisé à l’intérieur comme à l’extérieur.
-- Facile à utiliser et contrôlable sans télécommande grâce à son détecteur de mouvement.
+- Le tout premier drone à induction Lexibook volant jusqu’à 5km/h (3 miles).
+- Rechargeable avec câble USB inclus. Temps de charge : 45 minutes / Autonomie : 5 minutes.
 - Maintien de laltitude !
+- Effets lumineux !
+- Utilisation facile et adaptée aux enfants.
+- Durable : grille de protection qui assure sécurité et robustesse.
+- Adapté pour les enfants et pour l’apprentissage des cascades et des loopings.
 - Contrôle gestuel : Il vous suivra partout avec le simple geste de votre main.
+- Facile à utiliser et contrôlable sans télécommande grâce à son détecteur de mouvement.
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B0BJ1HBCXK{{</world>}}

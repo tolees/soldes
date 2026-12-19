@@ -28,10 +28,10 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Semelle extérieure à crampons pour une meilleure adhérence sur les chemins de terre
-- FF BLAST+ Eco léger et réactif
-- Idéal pour les itinéraires mixtes route-chemin
 - Version Trail avec adhérence améliorée
+- Semelle extérieure à crampons pour une meilleure adhérence sur les chemins de terre
+- Idéal pour les itinéraires mixtes route-chemin
+- FF BLAST+ Eco léger et réactif
 - PureGEL pour une absorption des chocs efficace
 
 [🛒 Achète-le!!]({{< param buyurl >}})

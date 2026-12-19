@@ -30,8 +30,8 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 - Ourlet ajustable
 - Capuche ajustable
-- Poignets élastiques
 - Poche poitrine
+- Poignets élastiques
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B0D9HGPPLH{{</world>}}

@@ -28,15 +28,15 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
+- Le coussin dair Merrell dans le talon absorbe les chocs et ajoute de la stabilité
+- Semelle intermédiaire légère en mousse EVA pour plus de stabilité et de confort
+- Semelle intérieure amovible en polyuréthane doublé de maille 100 % recyclée
+- La membrane imperméable scelle leau et laisse lhumidité séchapper
+- Doublure en microfibre recyclée X%
+- Lacets et sangles 100 % recyclés
 - Semelle en caoutchouc Vibram TC5+
 - Tige en nylon moulé
 - Dessus en cuir pleine fleur
-- Le coussin dair Merrell dans le talon absorbe les chocs et ajoute de la stabilité
-- Lacets et sangles 100 % recyclés
-- Doublure en microfibre recyclée X%
-- Semelle intermédiaire légère en mousse EVA pour plus de stabilité et de confort
-- La membrane imperméable scelle leau et laisse lhumidité séchapper
-- Semelle intérieure amovible en polyuréthane doublé de maille 100 % recyclée
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B094YL1XH1{{</world>}}

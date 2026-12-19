@@ -28,12 +28,12 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Couleur: Noir, Argent
 - Fréquence dentrée AC: 60 Hz
-- Dimensions du produits (LxHxP): 434 x 381 x 122 mm
-- Tension dentrée AC: 80-260 V
-- Description du produit: Denon DP-300F
 - Consommation électrique: 2 W
+- Tension dentrée AC: 80-260 V
+- Dimensions du produits (LxHxP): 434 x 381 x 122 mm
+- Description du produit: Denon DP-300F
+- Couleur: Noir, Argent
 - Poids: 5,5 kg
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})

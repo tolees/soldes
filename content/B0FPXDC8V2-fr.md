@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'LEGO Icons Ferrari F2004 et Michael Schumacher 11375 | Set pour adulte moteur V10 et minifigurine collector de pilote décoration maquette de voiture F1 idée cadeau 735 pièces'
-date: 2026-12-17 18:14:54
+date: 2026-12-18 22:12:18
 image: 'https://m.media-amazon.com/images/I/41Wg0bAL7fL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇫🇷'
 brand: ''
 buyurl: 'https://www.amazon.fr/dp/B0FPXDC8V2/?tag=tolees0d-21'
 descuento: '33.34'
-average: '59.5668'
+average: '59.583076923076924'
 ---
 
 Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:

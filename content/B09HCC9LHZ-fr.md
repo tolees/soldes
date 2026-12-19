@@ -28,10 +28,10 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Col et languette rembourrés
-- Logo brodé au niveau du talon
-- Logo sur la languette
 - Dessus en cuir synthétique et empiècements en daim
+- Logo brodé au niveau du talon
+- Col et languette rembourrés
+- Logo sur la languette
 - Fermeture à lacets sur le devant
 
 [🛒 Achète-le!!]({{< param buyurl >}})

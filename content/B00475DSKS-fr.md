@@ -28,9 +28,9 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Siphon avec tuyau flexible (34 cm) en plastique.
-- Convient pour les raccords muraux de 40 mm ; 50 mm.
 - 2 clapets anti-odeurs inclus. Conforme à la norme DIN EN 274/19545.
+- Convient pour les raccords muraux de 40 mm ; 50 mm.
+- Siphon avec tuyau flexible (34 cm) en plastique.
 - Avec deux raccords siphons 1 (2,54 cm) pour les lave-linges et lave-vaisselles.
 - Contenu : 1x Siphon 1 1/2" flexible, 2x Raccords siphons et 2x Clapets anti-odeurs.
 

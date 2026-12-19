@@ -28,11 +28,11 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Un véritable attrape-loeil pour chez vous!
-- Films, Jeux, Merchandising Pop Culture, Séries TV
 - Mesures: Taille standard
 - Figurine de collection || Marchandises fun et de fans || Motif: Uni
+- Films, Jeux, Merchandising Pop Culture, Séries TV
 - Funko Pop! présentant les caractéristiques suivantes:
+- Un véritable attrape-loeil pour chez vous!
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})
 {{<world>}}B0CJFRFQQ6{{</world>}}

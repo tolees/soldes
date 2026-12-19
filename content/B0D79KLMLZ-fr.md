@@ -28,10 +28,10 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- PureGEL pour un amorti tout en douceur
-- Idéal pour les séances dentraînement du soir ou du matin
-- Détails réfléchissants à 360° pour une visibilité nocturne
 - Tige respirante et moderne
+- Détails réfléchissants à 360° pour une visibilité nocturne
+- Idéal pour les séances dentraînement du soir ou du matin
+- PureGEL pour un amorti tout en douceur
 - FF BLAST+ Eco pour une réactivité accrue
 
 [🛒 Achète-le!!]({{< param buyurl >}})

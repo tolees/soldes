@@ -28,9 +28,9 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Résistant jusquà 450kg
-- Compatible 513 / 530 & 560 mm
 - Pieds réglables
+- Compatible 513 / 530 & 560 mm
+- Résistant jusquà 450kg
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B0GGJGH771{{</world>}}

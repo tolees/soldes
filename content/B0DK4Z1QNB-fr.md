@@ -28,13 +28,13 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Doublure textile
 - Chaussant standard
-- Doublure textile
-- Fermeture à lacets
 - Contient au moins 20 % de matériaux recyclés.
-- Semelle Cupsole en caoutchouc
 - Tige en suède
+- Doublure textile
+- Doublure textile
+- Semelle Cupsole en caoutchouc
+- Fermeture à lacets
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B0DK4Z1QNB{{</world>}}

@@ -29,8 +29,8 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 ℹ️:
 
 - Fondante Poudre matifiante longue tenue Miroir
-- Poudre compacte anti-fatigue Formule clean
 - Vegan Prolonge le maquillage Poudre matifiante pour un teint éclatant
+- Poudre compacte anti-fatigue Formule clean
 - Eponge intégrés
 
 [🛒 Achète-le!!]({{< param buyurl >}})

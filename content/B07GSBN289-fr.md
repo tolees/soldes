@@ -30,8 +30,8 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 - Fournit une protection contre lhumidité, les UV et la chaleur.
 - fixation extra forte
-- Contrôle total pour un fini impeccable.
 - spray de finition cheveux
+- Contrôle total pour un fini impeccable.
 - Tenue Niveau 4.
 
 [🛒 Achète-le!!]({{< param buyurl >}})

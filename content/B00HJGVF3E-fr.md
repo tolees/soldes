@@ -28,10 +28,10 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Étui "Light"
-- Tête, Corps Et Clés Argentés
-- Mécaniques En Ligne
 - Plateaux Creux
+- Tête, Corps Et Clés Argentés
+- Étui "Light"
+- Mécaniques En Ligne
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B00HJGVF3E{{</world>}}

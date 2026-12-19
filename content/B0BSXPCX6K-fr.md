@@ -28,10 +28,10 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Rechargeable par USB : Une charge complète dure jusquà 72 heures.
 - Sons apaisants et volume réglable : Trois sons naturels - bruit blanc, pluie et battements de cœur - et trois berceuses classiques au choix.
-- CrySensor : La technologie intégrée entend leurs pleurs et les apaise automatiquement pour quils se rendorment.
 - Lavable en machine : Le tissu pelucheux dOllieChouette est lavable en machine.
+- Rechargeable par USB : Une charge complète dure jusquà 72 heures.
+- CrySensor : La technologie intégrée entend leurs pleurs et les apaise automatiquement pour quils se rendorment.
 - Lumière réconfortante : Trois niveaux de lumière chaleureuse et rassurante à choisir pour créer lenvironnement de sommeil parfait.
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})

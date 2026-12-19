@@ -29,10 +29,10 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 ℹ️:
 
 - Grammage : 75 g/m² ; Format: A4
+- Papier pour impression laser et jet dencre noir & blanc
+- Certifié Ecolabel européen
 - Plus léger pour moins d’impact sur l’environnement
 - Excellente fiabilité
-- Certifié Ecolabel européen
-- Papier pour impression laser et jet dencre noir & blanc
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})
 {{<world>}}B0DGLZHJFB{{</world>}}

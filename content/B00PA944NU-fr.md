@@ -29,8 +29,8 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 ℹ️:
 
 - Spools économiques
-- 1000 m
 - 8,5 kg
+- 1000 m
 - 0,33 mm
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})

@@ -28,10 +28,10 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Sécurité avec un arrêt automatique et un bouton marchearrêt
-- Générateur dions pour un lissage professionnel, sans frisottis
 - Revêtement céramique avancée avec diffuseur dun soin kératine et huile damande
 - Effet brillance et cheveux nourris
+- Générateur dions pour un lissage professionnel, sans frisottis
+- Sécurité avec un arrêt automatique et un bouton marchearrêt
 - 3 niveaux de température (150 - 190 - 230°C) et une chauffe rapide (30 secondes)
 
 [🛒 Achète-le!!]({{< param buyurl >}})

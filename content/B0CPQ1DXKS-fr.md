@@ -28,8 +28,8 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Enfilage facile et rapide
 - Fermeture à un scratch et lacets élastiques
+- Enfilage facile et rapide
 - Bretelles intérieures
 
 [🛒 Achète-le!!]({{< param buyurl >}})

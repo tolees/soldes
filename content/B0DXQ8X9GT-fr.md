@@ -28,11 +28,11 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
+- Son signé HyperX
+- Commandes audio intuitives
 - Jusqu’à 25 heures d’autonomie; Confort HyperX toute la journée
 - Micro pivotant avec coupure audio automatique
-- Son signé HyperX
 - Double connexion sans fil pour une compatibilité multi-plateforme
-- Commandes audio intuitives
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B0DXQ8X9GT{{</world>}}

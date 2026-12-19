@@ -28,14 +28,14 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Fermeture à lacets.
-- Semelle intermédiaire en EVA LIGHTMOTION.
-- Doublure textile.
-- Drop semelle intermédiaire : 12 mm (talon : 32 mm/avant-pied : 20 mm).
 - Semelle extérieure en caoutchouc Continental.
 - Tige ripstop avec empiècements.
-- Poids : 393 grammes (taille FR 38 2/3).
+- Drop semelle intermédiaire : 12 mm (talon : 32 mm/avant-pied : 20 mm).
 - Chaussant standard.
+- Doublure textile.
+- Poids : 393 grammes (taille FR 38 2/3).
+- Fermeture à lacets.
+- Semelle intermédiaire en EVA LIGHTMOTION.
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})
 {{<world>}}B0DHVZGFZT{{</world>}}

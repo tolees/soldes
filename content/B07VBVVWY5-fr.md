@@ -29,9 +29,9 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 ℹ️:
 
 - Dessus : cuir (cuir de veau)
-- Hauteur :
-- Couleur : noir
 - Semelle extérieure/caractéristiques : EVA pour la légèreté
+- Couleur : noir
+- Hauteur :
 - Coutures à 360° pour plus de durabilité
 
 [🛒 Achète-le!!]({{< param buyurl >}})

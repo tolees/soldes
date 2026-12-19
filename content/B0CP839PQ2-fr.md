@@ -29,8 +29,8 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 ℹ️:
 
 - Couleur : gris
-- Marque: Samsung
 - tablette samsung galaxy tab a9 11 graphite 64 go wifi
+- Marque: Samsung
 - Samsung
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})

@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'LEGO Marvel Groot en tenue de Ravageur 76341 | Jouet pour enfant dès 10 ans jouet collector de super-héros déco pour chambre ou bureau cadeau d’anniversaire 604 pièces'
-date: 2026-12-17 18:15:49
+date: 2026-12-18 22:13:13
 image: 'https://m.media-amazon.com/images/I/41phQbwTkML._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇫🇷'
 brand: ''
 buyurl: 'https://www.amazon.fr/dp/B0FPXF62K2/?tag=tolees0d-21'
 descuento: '35.01'
-average: '38.058783783783667'
+average: '38.071199999999891'
 ---
 
 Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:

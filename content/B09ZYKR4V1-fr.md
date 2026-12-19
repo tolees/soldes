@@ -30,8 +30,8 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 - Saison : Printemps Été
 - Fermeture : Lacets
-- Couleur : Gris
 - Taille : 46 EU
+- Couleur : Gris
 - Matière : Coton
 
 [🛒 Achète-le!!]({{< param buyurl >}})

@@ -28,11 +28,11 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Ajuster la norme pour un confort détendu
+- Type de tissu : 82 % coton, 18 % polyester
 - Cagoulé de larme pour ajuster le toit
 - Les poignets et lourlet aident à maintenir le haut en place comme vous le déplacez
+- Ajuster la norme pour un confort détendu
 - Que vous soyez d entraînement à la maison ou en compétition sur le terrain
-- Type de tissu : 82 % coton, 18 % polyester
 - Conseils dentretien : lavage en machine
 
 [🛒 Achète-le!!]({{< param buyurl >}})

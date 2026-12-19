@@ -28,9 +28,9 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Cuir souple
-- Cuir responsable
 - Poids léger
+- Cuir responsable
+- Cuir souple
 - Confortable
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})

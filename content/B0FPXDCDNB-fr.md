@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'LEGO Speed Champions Voiture de course F1 ACADEMY LEGO 77258 | Jeu de construction pour enfant dès 10 ans maquette minifigurine de femme pilote de F1 cadeau d’anniversaire 201 pièces'
-date: 2026-12-17 18:14:59
+date: 2026-12-18 22:12:24
 image: 'https://m.media-amazon.com/images/I/51afU3ZrWAL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇫🇷'
 brand: ''
 buyurl: 'https://www.amazon.fr/dp/B0FPXDCDNB/?tag=tolees0d-21'
 descuento: '35.73'
-average: '17.916853932584271'
+average: '17.917666666666666'
 ---
 
 Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:

@@ -28,8 +28,8 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Lamour entre deux personnes peut être indestructible
 - Compatible avec : Bracelets Pandora Moments
+- Lamour entre deux personnes peut être indestructible
 - Deux cœurs en argent 925/1000e, dont lun a été ornée de pierres étincelantes d’oxyde de zirconium
 - Représenter ce lien très fort avec ce charm pendentif cœur entrelacés
 

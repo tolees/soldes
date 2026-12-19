@@ -28,8 +28,8 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Doublure : tissu
 - Matériau de la semelle : cuir synthétique
+- Doublure : tissu
 - Tige : daim et nubuck
 
 [🛒 Achète-le!!]({{< param buyurl >}})

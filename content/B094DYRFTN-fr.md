@@ -28,8 +28,8 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Matériau supérieur
 - Matériel: Polyester
+- Matériau supérieur
 - Department: Mixte
 - Tissu résistant
 

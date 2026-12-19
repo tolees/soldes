@@ -28,8 +28,8 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Confortable
 - Lot de 3
+- Confortable
 - Belle matière
 - Ceinture élastique
 

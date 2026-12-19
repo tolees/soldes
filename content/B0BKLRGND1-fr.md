@@ -28,11 +28,11 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Polartec
-- Coutures plates pour un faible encombrement
 - Logo HH brodé sur la poitrine
-- FERMETURE À GLISSIÈRE YKK
 - Ouverture frontale YKK coil 1/2 zip
+- Polartec
+- FERMETURE À GLISSIÈRE YKK
+- Coutures plates pour un faible encombrement
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B0BKLRGND1{{</world>}}

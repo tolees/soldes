@@ -28,11 +28,11 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
+- 2 parties croisées
 - Se range à plat
 - Stable et facile à installer
-- 2 parties croisées
-- Léger et pratique
 - Patins antiglisse
+- Léger et pratique
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B000RW1P5K{{</world>}}

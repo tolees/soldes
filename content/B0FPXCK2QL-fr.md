@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'LEGO Harry Potter Le château de Poudlard : l’infirmerie 76463 | Jouet pour fille ou garçon dès 9 ans 7 minifigurines dont Hermione maquette miniature DIY Ron idée cadeau 907 pièces'
-date: 2026-12-17 18:14:04
+date: 2026-12-18 22:11:30
 image: 'https://m.media-amazon.com/images/I/51jtks9ml2L._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇫🇷'
 brand: ''
 buyurl: 'https://www.amazon.fr/dp/B0FPXCK2QL/?tag=tolees0d-21'
 descuento: '35.09'
-average: '65.973239436619664'
+average: '65.958333333333286'
 ---
 
 Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:

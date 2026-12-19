@@ -28,9 +28,9 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- couleur bleu
-- Couleur: bleu/vert
 - caoutchouc particuliérement résistant
+- Couleur: bleu/vert
+- couleur bleu
 - Frisbee 25,4 CM
 
 [🛒 Achète-le!!]({{< param buyurl >}})

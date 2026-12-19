@@ -28,12 +28,12 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Standard
 - 82% Coton, 18% Polyester
+- Fermeture: Pull On
 - Lavage à la main seulement
 - Manche longue
 - Type de col: sweatshirt
-- Fermeture: Pull On
+- Standard
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})
 {{<world>}}B08QYQ8Y8Y{{</world>}}

@@ -30,9 +30,9 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 - Fermeture : Lacets
 - Matière : Toile
-- Saison : Printemps Été
 - Couleur : Noir
 - Taille : 43 EU
+- Saison : Printemps Été
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})
 {{<world>}}B0031QP6WC{{</world>}}

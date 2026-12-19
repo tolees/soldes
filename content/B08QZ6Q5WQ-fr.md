@@ -28,12 +28,12 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- La capuche avec cordon de serrage vous permet dajuster votre couverture.
 - Poignets et ourlet côtelés pour maintenir le sweat à capuche en place
 - Coupe standard pour une sensation détendue et facile
-- Poche kangourou sur le devant
-- Poche avant
 - Zip entier
+- Poche avant
+- Poche kangourou sur le devant
+- La capuche avec cordon de serrage vous permet dajuster votre couverture.
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B08QZ6Q5WQ{{</world>}}

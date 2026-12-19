@@ -28,13 +28,13 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Col boutonné
 - Poignets arrondis à un bouton
-- Popeline de pur coton
-- Bande emblématique à lintérieur du col
-- Branding Tommy Hilfiger
-- Standard
 - Drapeau Tommy Hilfiger brodé sur la poitrine
+- Bande emblématique à lintérieur du col
+- Standard
+- Branding Tommy Hilfiger
+- Col boutonné
+- Popeline de pur coton
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})
 {{<world>}}B0FDGFNZL6{{</world>}}

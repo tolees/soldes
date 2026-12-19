@@ -28,8 +28,8 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Fenêtres supérieures pour une meilleure respirabilité
 - Style moderne pour une esthétique élégante et simple
+- Fenêtres supérieures pour une meilleure respirabilité
 - Dessus contemporain
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})

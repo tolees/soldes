@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'LEGO Disney Pixar Kevin et Doug 43290 | Jouet pour Enfant dès 9 Ans Golden Retriever Oiseau Exotique décoration de Chambre DIY Cadeau d’Anniversaire 628 pièces'
-date: 2026-12-17 18:15:38
+date: 2026-12-18 22:13:02
 image: 'https://m.media-amazon.com/images/I/51oyOT6o0iL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇫🇷'
 brand: ''
 buyurl: 'https://www.amazon.fr/dp/B0FPXDZ8VH/?tag=tolees0d-21'
 descuento: '33.34'
-average: '39.171999999999983'
+average: '39.210952380952364'
 ---
 
 Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:

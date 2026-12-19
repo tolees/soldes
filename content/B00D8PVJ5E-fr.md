@@ -28,11 +28,11 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Sexe : pour elle / pour homme / pour femme.
-- Type de produit : Eau de parfum (EDP)
-- Contenu : 50 ml
-- Gamme : Happy
 - Designer - Fabricant : Clinique.
+- Gamme : Happy
+- Sexe : pour elle / pour homme / pour femme.
+- Contenu : 50 ml
+- Type de produit : Eau de parfum (EDP)
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B00D8PVJ5E{{</world>}}

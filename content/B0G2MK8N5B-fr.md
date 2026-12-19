@@ -29,8 +29,8 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 ℹ️:
 
 - Semelle intermédiaire FlyteFoam pour un confort tout en légèreté
-- Tige en mesh technique pour une meilleure respirabilité
 - Technologie GEL pour un amorti supérieur
+- Tige en mesh technique pour une meilleure respirabilité
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B0G2MK8N5B{{</world>}}

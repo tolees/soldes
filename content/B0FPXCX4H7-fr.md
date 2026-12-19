@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'LEGO Botanicals Les fleurs de lune 11504 | Set de plante artificielle pour adulte fausses fleurs blanches décoration chambre ou salon cadeau pour femme 474 pièces'
-date: 2026-12-17 18:14:29
+date: 2026-12-18 22:11:50
 image: 'https://m.media-amazon.com/images/I/41ux1EplRKL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇫🇷'
 brand: ''
 buyurl: 'https://www.amazon.fr/dp/B0FPXCX4H7/?tag=tolees0d-21'
 descuento: '38.34'
-average: '40.125000000000007'
+average: '39.988695652173917'
 ---
 
 C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:

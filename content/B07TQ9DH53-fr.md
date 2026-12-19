@@ -28,10 +28,10 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Les parents peuvent également enregistrer leur propre histoire ou chanson personnelle
 - Trop mignon, le petit chien réagit et sanime différemment selon le conte de fées choisi
-- Interactif : les différentes voix des personnages et des conteurs, les sons réalistes et les mélodies donnent vie à des histoires
+- Les parents peuvent également enregistrer leur propre histoire ou chanson personnelle
 - Projection: La projection accompagne des histoires et des chansons
+- Interactif : les différentes voix des personnages et des conteurs, les sons réalistes et les mélodies donnent vie à des histoires
 - Jusquà 10 minutes denregistrement
 
 [🛒 Achète-le!!]({{< param buyurl >}})

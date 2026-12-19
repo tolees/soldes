@@ -28,10 +28,10 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Textile homme Blouson - veste textile homme
-- 5
 - 10
+- 5
 - Schott Veste Schott Cyclone2 ref_jaj37957-noir - XL
+- Textile homme Blouson - veste textile homme
 - Schott
 
 [🛒 Achète-le!!]({{< param buyurl >}})

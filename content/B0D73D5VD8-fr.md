@@ -30,9 +30,9 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 - La construction imperméable Gore-Tex assure des pieds secs et confortables par temps humide
 - Semelle bi-composant à injection directe composée de semelle intermédiaire en polyuréthane thermoplastique et semelle extérieure en polyuréthane thermoplastique
-- Semelle intérieure amovible recouverte de cuir avec ECFS pour une meilleure circulation de lair et une largeur supplémentaire en option
-- Semelle légère, flexible et très confortable avec adhérence exceptionnelle
 - Dessus en cuir pleine fleur respirant combiné avec du nubuck huilé durable
+- Semelle légère, flexible et très confortable avec adhérence exceptionnelle
+- Semelle intérieure amovible recouverte de cuir avec ECFS pour une meilleure circulation de lair et une largeur supplémentaire en option
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})
 {{<world>}}B0D73D5VD8{{</world>}}

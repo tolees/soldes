@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'LEGO Creator 3-en-1 Les adorables animaux : le chiot joueur 31382 | Chien jouet pour enfant 8 ans jeu de construction figurine animal transformable en écureuil ou canard cadeau 336 pièces'
-date: 2026-12-17 18:13:58
+date: 2026-12-18 22:11:25
 image: 'https://m.media-amazon.com/images/I/51wdqeWG5IL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇫🇷'
 brand: ''
 buyurl: 'https://www.amazon.fr/dp/B0FPXCHLDX/?tag=tolees0d-21'
 descuento: '33.64'
-average: '19.338079999999909'
+average: '19.346929133858179'
 ---
 
 Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:

@@ -28,13 +28,13 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Doublure textile.
-- Tige en cuir.
 - Contient au moins 20 % de matériaux recyclés.
+- Chaussant standard.
+- Doublure textile.
+- Bout renforcé.
 - Doublure textile.
 - Fermeture à lacets.
-- Bout renforcé.
-- Chaussant standard.
+- Tige en cuir.
 - Semelle extérieure en caoutchouc.
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})

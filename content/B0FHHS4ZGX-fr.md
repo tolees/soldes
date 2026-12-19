@@ -28,10 +28,10 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Petit mini-sac fourre-tout
-- Compartiment principal zippé et compartiment à stylos
 - Tiré du Kipling x Anna Sui Collection
 - Poche avant extérieure zippée et 3 poches intérieures
+- Compartiment principal zippé et compartiment à stylos
+- Petit mini-sac fourre-tout
 - Bretelle amovible et ajustable et bretelles à longueur fixe
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})

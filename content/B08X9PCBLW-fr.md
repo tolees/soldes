@@ -31,10 +31,10 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 - 3 puissances
 - Oscillant
 - Dimensions : 27 x 27 x 18 cm
-- Consommation : 50 W
 - Boutons-poussoirs numériques
-- 3 modes de fonctionnement
+- Consommation : 50 W
 - Minuteur et télécommande
+- 3 modes de fonctionnement
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B08X9PCBLW{{</world>}}

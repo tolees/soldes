@@ -29,9 +29,9 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 ℹ️:
 
 - Sous licence officielle de The Pokémon Company International
-- Convenant aux enfants de 7 ans et plus, ces jouets de construction développent la créativité et la capacité de réflexion
 - Inclut les figurines Pikachu, Roucool et Moumouton, un moulin et un décor rural à assembler
 - Coffret de construction de 240 pièces, dont la nouvelle brique de mouvement pour animer la scène
+- Convenant aux enfants de 7 ans et plus, ces jouets de construction développent la créativité et la capacité de réflexion
 - Les coffrets Concepteur d’Aventures se connectent les uns aux autres pour construire tout un monde Pokémon animé
 
 [🛒 Achète-le!!]({{< param buyurl >}})

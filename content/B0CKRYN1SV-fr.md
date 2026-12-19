@@ -29,15 +29,15 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 ℹ️:
 
 - Semelle intermédiaire Bounce 2.0
+- Semelle de propreté antimicrobienne OrthoLite
+- Drop semelle intermédiaire : 10 mm (talon 35 mm / avant-pied 25 mm).
+- Coupe standard
 - Tige en mesh
 - Poids : 324 g (pointure 38 2/3)
-- Coupe standard
-- Semelle extérieure Adiwear
-- Drop semelle intermédiaire : 10 mm (talon 35 mm / avant-pied 25 mm).
 - Drop semelle intermédiaire : 10 mm (talon 35 mm/avant-pied 25 mm)
-- Fermeture à lacets
+- Semelle extérieure Adiwear
 - Doublure textile
-- Semelle de propreté antimicrobienne OrthoLite
+- Fermeture à lacets
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B0CKRYN1SV{{</world>}}

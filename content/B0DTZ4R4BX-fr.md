@@ -28,8 +28,8 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Compilation de 6 jeux Astérix :
 - Astérix & Obélix – XXL Romastered / XXL2 / XXL3 / XXXL
+- Compilation de 6 jeux Astérix :
 - Astérix et Obélix - Baffez-les Tous ! 1 et 2
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})

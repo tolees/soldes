@@ -28,11 +28,11 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Semelle intermédiaire en caoutchouc
-- Détails brandés PUMA sur la tige, la languette et le talon
 - Tige en cuir synthétique
-- Semelle extérieure en caoutchouc
 - Bande PUMA Formstrip sur les côtés intérieurs et extérieurs
+- Détails brandés PUMA sur la tige, la languette et le talon
+- Semelle extérieure en caoutchouc
+- Semelle intermédiaire en caoutchouc
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B0C33R3XK9{{</world>}}

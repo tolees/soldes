@@ -28,11 +28,11 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Lacets.
 - Semelle extérieure synthétique.
+- Lacets.
+- Semelle de propreté en textile.
 - Synthetic upper
 - Chaussant standard.
-- Semelle de propreté en textile.
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})
 {{<world>}}B0F1XJTVB4{{</world>}}

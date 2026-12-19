@@ -28,11 +28,11 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Compatible système d’hydratation
 - Petite poche avant zippée
 - Construction légère
-- Grande poche principale avec fermeture éclair
 - 0
+- Grande poche principale avec fermeture éclair
+- Compatible système d’hydratation
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B0CSKPMW85{{</world>}}

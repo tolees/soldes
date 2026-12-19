@@ -28,11 +28,11 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Ouverture focale maximum :500
 - unknown_modifier
-- stabilisateur dimages
 - Stabilisation dimage :Y
+- Ouverture focale maximum :500
 - Ouverture focale minimum :200
+- stabilisateur dimages
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B013D1BI9Y{{</world>}}

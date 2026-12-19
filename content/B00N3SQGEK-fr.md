@@ -29,9 +29,9 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 ℹ️:
 
 - Conçu pour les étudiants et les débutants
+- Idéal pour tous les types de jeu
 - Rim forme: moyen large
 - Convient pour trombone, baryton et euphonium
-- Idéal pour tous les types de jeu
 - Coupe diamètre: 24.50 mm
 
 [🛒 Achète-le!!]({{< param buyurl >}})

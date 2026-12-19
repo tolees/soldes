@@ -29,10 +29,10 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 ℹ️:
 
 - Coutures renforcées pour plus de durabilité
-- Poches pratiques multiples
 - Coupe décontractée
-- Fermeture par bouton et zip
+- Poches pratiques multiples
 - Taille basse
+- Fermeture par bouton et zip
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B0FVMDD9RF{{</world>}}

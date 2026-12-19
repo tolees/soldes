@@ -28,9 +28,9 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- La lumière diffuse au travers du nom WRC découpé dans le dôme. 6 diodes permettent 3 types déclairage : permanent, alterné, tournant.
-- Pommeau boule lumineux bleu. Aluminium brossé et base brillante.
 - Montage universel. Piles et accessoires de montage fournis.
+- Pommeau boule lumineux bleu. Aluminium brossé et base brillante.
+- La lumière diffuse au travers du nom WRC découpé dans le dôme. 6 diodes permettent 3 types déclairage : permanent, alterné, tournant.
 - Interrupteur marche/arrêt des diodes.
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})

@@ -28,10 +28,10 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Doublure textile.
 - Clip en caoutchouc au talon.
-- Fermeture à lacets.
+- Doublure textile.
 - Chaussant standard.
+- Fermeture à lacets.
 - Tige en textile et matière synthétique.
 
 [🛒 Achète-le!!]({{< param buyurl >}})

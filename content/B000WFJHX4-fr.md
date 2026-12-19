@@ -28,8 +28,8 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Dimensions de lemballage de larticle: 16.8 x 12.8 x 4.2 Cm
 - Couleur: noir
+- Dimensions de lemballage de larticle: 16.8 x 12.8 x 4.2 Cm
 - Fabriqué en Chine
 - Quantité darticles: 1
 

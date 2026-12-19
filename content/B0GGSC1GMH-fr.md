@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'LEGO Jurassic World Bébé Dinosaure : Le ptéranodon 77977 | Jouet pour garçon ou fille dès 7 ans figurine articulée et pieuvre jouet interactif dino cadeau d’anniversaire 373 pièces'
-date: 2026-12-17 18:09:24
+date: 2026-12-18 22:09:58
 image: 'https://m.media-amazon.com/images/I/51rWOeA1sdL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇫🇷'
 brand: ''
 buyurl: 'https://www.amazon.fr/dp/B0GGSC1GMH/?tag=tolees0d-21'
 descuento: '38.02'
-average: '15.6775'
+average: '15.656666666666666'
 ---
 
 C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:

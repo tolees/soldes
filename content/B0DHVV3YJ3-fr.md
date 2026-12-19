@@ -28,15 +28,15 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Semelle de propreté antimicrobienne Ortholite
-- Drop semelle intermédiaire : 10 mm (talon : 30 mm/avant-pied : 20 mm)
-- Poids : 366,2 grammes (taille UK 8,5)
 - CLIMAPROOF
-- Semelle extérieure Traxion
+- Drop semelle intermédiaire : 10 mm (talon : 30 mm/avant-pied : 20 mm)
 - Tige en textile et synthétique
-- Amorti LIGHTMOTION
-- Fermeture à lacets
 - Coupe standard
+- Fermeture à lacets
+- Poids : 366,2 grammes (taille UK 8,5)
+- Semelle de propreté antimicrobienne Ortholite
+- Semelle extérieure Traxion
+- Amorti LIGHTMOTION
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B0DHVV3YJ3{{</world>}}

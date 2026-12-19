@@ -30,8 +30,8 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 - LICENCE OFFICIELLE NARUTO - Figurine collector issue de la série Naruto Shippuden
 - COLLECTION ANIME HEROES - Collectionnez toutes les figurines Anime Heroes de Bandai
-- FIGURINE ARTICULÉE - Figurine de 17 cm, très détaillée avec 16 points darticulation
 - ACCESSOIRES INCLUS - Plusieurs mains disponibles pour recréer toutes les scènes de la série Naruto
+- FIGURINE ARTICULÉE - Figurine de 17 cm, très détaillée avec 16 points darticulation
 - FIGURINE MANGA - Personnage : Naruto Uzumaki, célèbre ninja de Konoha qui est le héros du manga et animé Naruto.
 
 [🛒 Achète-le!!]({{< param buyurl >}})

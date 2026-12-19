@@ -28,11 +28,11 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Forme légère et symétrique
-- Jusquà 100 heures dautonomie | Résistance à leau et à la poussière
 - Capteur optique 400 IPS et 19 000 DPI| Câble USB-C amovible avec charge rapide
-- Mode 2,4 GHz (performance) + Bluetooth 5.2 (polyvalence)
+- Forme légère et symétrique
 - Interrupteurs optiques testés pour 100 millions de clics
+- Jusquà 100 heures dautonomie | Résistance à leau et à la poussière
+- Mode 2,4 GHz (performance) + Bluetooth 5.2 (polyvalence)
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B097BYZMKM{{</world>}}

@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'LEGO Disney Princess Maison de village et pirogue de Vaiana 43282 | Jouet pour enfant dès 4 ans jeu éducatif 2 mini-poupées animal de Pua bateau cadeau d’anniversaire 85 pièces'
-date: 2026-12-17 18:07:19
+date: 2026-12-18 22:08:06
 image: 'https://m.media-amazon.com/images/I/512mVUgOs3L._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇫🇷'
 brand: ''
 buyurl: 'https://www.amazon.fr/dp/B0FPXH1Y8Z/?tag=tolees0d-21'
 descuento: '32.97'
-average: '13.530000000000001'
+average: '13.515555555555556'
 ---
 
 Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:

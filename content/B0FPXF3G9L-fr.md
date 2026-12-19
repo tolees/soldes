@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'LEGO Fortnite Ravitaillement 77080 | Jouet pour garçon ou fille dès 10 ans minifigurines de Poiscaille Léviathan bleuvage déco gaming idée cadeau 314 pièces'
-date: 2026-12-17 18:15:44
+date: 2026-12-18 22:13:08
 image: 'https://m.media-amazon.com/images/I/51MVnSPkNwL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇫🇷'
 brand: ''
 buyurl: 'https://www.amazon.fr/dp/B0FPXF3G9L/?tag=tolees0d-21'
 descuento: '32.51'
-average: '26.703130434782672'
+average: '26.708034188034247'
 ---
 
 C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:

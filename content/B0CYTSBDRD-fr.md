@@ -28,10 +28,10 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Chaussant standard.
 - Fermeture à lacet.
-- Tige textile.
+- Chaussant standard.
 - Doublure textile.
+- Tige textile.
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})
 {{<world>}}B0CYTSBDRD{{</world>}}

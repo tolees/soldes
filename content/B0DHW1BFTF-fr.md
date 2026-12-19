@@ -28,10 +28,10 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Fermeture à lacets.
-- Chaussant standard.
-- Tige textile avec bout renforcé.
 - Semelle intermédiaire en EVA.
+- Fermeture à lacets.
+- Tige textile avec bout renforcé.
+- Chaussant standard.
 - Doublure textile.
 
 [🛒 Achète-le!!]({{< param buyurl >}})

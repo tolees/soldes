@@ -30,8 +30,8 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 - Antidérapant
 - Soutien maximal
-- Enfilage, retrait faciles
 - Amorti réactif
+- Enfilage, retrait faciles
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B07L4VS1C7{{</world>}}

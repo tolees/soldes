@@ -28,10 +28,10 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Tige en suède
-- Semelle intermédiaire à amorti
-- Doublure textile
 - Fermeture à lacets
+- Semelle intermédiaire à amorti
+- Tige en suède
+- Doublure textile
 - Chaussant standard
 
 [🛒 Achète-le!!]({{< param buyurl >}})

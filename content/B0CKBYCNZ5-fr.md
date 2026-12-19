@@ -29,10 +29,10 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 ℹ️:
 
 - Offre du confort
-- Braguette à boutons
-- Poches dos
 - Étiquette G-STAR au dos, en tissu de papier imitant le cuir
+- Braguette à boutons
 - Poches à empiècements renforcées par des rivets, poche à monnaie à lintérieur de la ceinture
+- Poches dos
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B0CKBYCNZ5{{</world>}}

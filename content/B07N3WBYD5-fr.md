@@ -28,11 +28,11 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
+- Mouvement
+- - Forme de la Boîtier: Rond
 - Boîtier
 - - Couleur de la Boîte: Or
 - - Matérial de la Boîtier: Acier inoxydable
-- Mouvement
-- - Forme de la Boîtier: Rond
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B07N3WBYD5{{</world>}}

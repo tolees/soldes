@@ -28,11 +28,11 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Bluetooth Smart
-- Lap Memory 200
-- odomètre
-- Fonction dheure universelle
 - Chronomètre 1/100 s - 24 heures
+- odomètre
+- Lap Memory 200
+- Fonction dheure universelle
+- Bluetooth Smart
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B07GB8M7WJ{{</world>}}

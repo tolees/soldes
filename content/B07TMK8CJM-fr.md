@@ -28,9 +28,9 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
+- piscine datterrissage
 - PVC durable
 - Contenu : 1 toboggan, 2 planches de surf, 1 rustine de réparation
-- piscine datterrissage
 - Longueur : 488 cm
 - Pulvérisateur deau intégré pour un arrosage régulier
 

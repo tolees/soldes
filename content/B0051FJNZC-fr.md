@@ -29,9 +29,9 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 ℹ️:
 
 - haute qualité
+- Ceinture et bas de jambe avec cordon de serrage extra large
 - dans un style vintage
 - look militaire élégant
-- Ceinture et bas de jambe avec cordon de serrage extra large
 - matériau très robuste
 
 [🛒 Achète-le!!]({{< param buyurl >}})

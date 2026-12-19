@@ -28,9 +28,9 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
+- Empiècement de talon avec languette supérieure
 - Semelle intérieure confortable en mousse à mémoire de forme refroidie à lair
 - Baskets de marche sportives à lacets élastiques à enfiler
-- Empiècement de talon avec languette supérieure
 - Col et languette rembourrés
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})

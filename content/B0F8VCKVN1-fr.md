@@ -28,8 +28,8 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Conception légère pour une agilité et une vitesse accrues.
 - Amorti en gel pour un confort supérieur pendant la course.
+- Conception légère pour une agilité et une vitesse accrues.
 - Semelle extérieure en caoutchouc résistant pour une adhérence optimale sur les terrains difficiles.
 
 [🛒 Achète-le!!]({{< param buyurl >}})

@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'LEGO Speed Champions La Jaguar Project 7 et le Land Rover Defender 77264 | Jouet pour enfant dès 10 ans 2 voitures jouets 2 minifigurines de pilotes maquette STEM cadeau d’anniversaire 740 pièces'
-date: 2026-12-17 18:09:30
+date: 2026-12-18 22:10:04
 image: 'https://m.media-amazon.com/images/I/41z4MRBeynL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇫🇷'
 brand: ''
 buyurl: 'https://www.amazon.fr/dp/B0GGSHJWPS/?tag=tolees0d-21'
 descuento: '34.72'
-average: '36.364444444444452'
+average: '36.318000000000005'
 ---
 
 Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:

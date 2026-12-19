@@ -28,26 +28,26 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Capuche fixe avec Cordon de serrage unidirectionnel
-- doublure de la mentonnière et nuque en Tricot brossé
-- finition déperlante DWR
-- Logo Imprimé par transfert thermique
-- doublure de la mentonnière et nuque en Tricot brossé
-- Logo Imprimé par transfert thermique
-- doublure du corps en maillefilet
+- Tissu DryVent2 épaisseurs imperméable, respirant et à coutures scellées
 - Manchettes élastiquées
 - Deux poches principales zippées à rabat
+- Fermeture zippée sur lavant avec glissière inversée et finition résistante à leau
+- Cordon de serrage élastique à la capuche et à lourlet
 - Capuche fixe avec Cordon de serrage unidirectionnel
-- Manchettes élastiquées
-- Deux poches principales zippées à rabat
+- Tissu DryVent2 épaisseurs imperméable, respirant et à coutures scellées
 - finition déperlante DWR
+- doublure de la mentonnière et nuque en Tricot brossé
+- Manchettes élastiquées
 - Fermeture zippée sur lavant avec glissière inversée et finition résistante à leau
-- Tissu DryVent2 épaisseurs imperméable, respirant et à coutures scellées
-- Cordon de serrage élastique à la capuche et à lourlet
+- Logo Imprimé par transfert thermique
+- Logo Imprimé par transfert thermique
+- finition déperlante DWR
 - doublure du corps en maillefilet
-- Tissu DryVent2 épaisseurs imperméable, respirant et à coutures scellées
-- Fermeture zippée sur lavant avec glissière inversée et finition résistante à leau
 - Cordon de serrage élastique à la capuche et à lourlet
+- Capuche fixe avec Cordon de serrage unidirectionnel
+- Deux poches principales zippées à rabat
+- doublure du corps en maillefilet
+- doublure de la mentonnière et nuque en Tricot brossé
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})
 {{<world>}}B00RUYP28O{{</world>}}

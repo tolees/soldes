@@ -28,10 +28,10 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Constant Light pour un flux lumineux constant sur une longue période
-- Smart Light Technology pour personnaliser toutes les fonctions déclairage
 - Protection extrêmement élevée contre la poussière et leau (indice de protection IP68) grâce à la technologie Flex Sealing
 - Recharge pratique de la batterie grâce au dispositif Magnetic Charge System
+- Smart Light Technology pour personnaliser toutes les fonctions déclairage
+- Constant Light pour un flux lumineux constant sur une longue période
 - Technologie Advanced Focus System pour un éclairage efficace et sur mesure dans les états focalisé et défocalisé
 
 [🛒 Achète-le!!]({{< param buyurl >}})

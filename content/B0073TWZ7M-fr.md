@@ -28,11 +28,11 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Dimension : 8 cm
 - Entretien: Nettoyage avec un chiffon sec et doux / Ne pas le mettre en contact de leau ou au lave-vaisselle / Aucun produit ou détergent ne doit être utilisé
-- Couleur : Noir
-- Réglage Mouture Manuel
 - Garantie : Mécanisme Peugeot garanti à vie, Moulin garanti 5 ans
+- Dimension : 8 cm
+- Réglage Mouture Manuel
+- Couleur : Noir
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B0073TWZ7M{{</world>}}

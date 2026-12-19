@@ -28,12 +28,12 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Drapeau Tommy Hilfiger brodé sur la poitrine
-- Bande emblématique à lintérieur du col
-- Tissu en pur coton
 - Branding Tommy Hilfiger
+- Drapeau Tommy Hilfiger brodé sur la poitrine
 - Col en V
 - Standard
+- Tissu en pur coton
+- Bande emblématique à lintérieur du col
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B0FDGFG99C{{</world>}}

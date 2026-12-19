@@ -28,13 +28,13 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Kayak gonflable
+- Technologie : PVC Laminé et Dropstitch
+- Largeur : 93 cm / 36"
 - Longueur : 399 cm / 13"
 - Charge Maximale : 180 kg
-- Technologie : PVC Laminé et Dropstitch
-- Capacité : 2 personnes
 - Garantie : 2 ans
-- Largeur : 93 cm / 36"
+- Capacité : 2 personnes
+- Kayak gonflable
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B0GVP7MFTF{{</world>}}

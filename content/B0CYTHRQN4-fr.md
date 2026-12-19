@@ -28,16 +28,16 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Tige textile avec empiècements en matière synthétique.
-- Fermeture à lacets.
-- Poids : 312 g (pointure 38 2/3).
-- Doublure textile.
-- Drop semelle intermédiaire : 6 mm (talon : 21 mm / avant-pied : 15 mm).
-- Membrane GORE-TEX.
-- Chaussant standard.
 - Semelle extérieure Traxion à crampons.
+- Membrane GORE-TEX.
+- Fermeture à lacets.
+- Drop semelle intermédiaire : 6 mm (talon : 21 mm / avant-pied : 15 mm).
 - Contient au moins 20 % de matériaux recyclés.
+- Doublure textile.
+- Chaussant standard.
 - Semelle intermédiaire en EVA.
+- Tige textile avec empiècements en matière synthétique.
+- Poids : 312 g (pointure 38 2/3).
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})
 {{<world>}}B0CYTHRQN4{{</world>}}

@@ -28,9 +28,9 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Semelle extérieure flexible
-- Élastique
 - Semelle extérieure légère
+- Élastique
+- Semelle extérieure flexible
 - Anti-stress
 - Rembourrage sous la semelle intérieure
 

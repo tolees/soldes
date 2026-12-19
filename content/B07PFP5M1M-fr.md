@@ -29,10 +29,10 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 ℹ️:
 
 - Grandes poches sur les jambes, une avec une poche extérieure supplémentaire
+- Pantalon confortable
 - Type de tissu : 73% Polyamide, 27% Coton
 - Department : Homme
 - Fermetures éclair à hauteur de genou qui les transforment en short
-- Pantalon confortable
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B07PFP5M1M{{</world>}}

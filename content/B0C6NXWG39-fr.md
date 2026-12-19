@@ -28,11 +28,11 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Fermeture : lacets
 - Semelle : caoutchouc
-- Matériau intérieur : synthétique
-- Forme du talon : plat
 - Matériau extérieur : cuir
+- Fermeture : lacets
+- Forme du talon : plat
+- Matériau intérieur : synthétique
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B0C6NXWG39{{</world>}}

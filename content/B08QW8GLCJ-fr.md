@@ -28,9 +28,9 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Grande impression logo Nike
-- propriétés élastiques légers
 - Rundhalskrasen
+- propriétés élastiques légers
+- Grande impression logo Nike
 - T-shirt pour la formation ou la présentation
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})

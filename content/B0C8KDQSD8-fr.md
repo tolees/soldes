@@ -28,9 +28,9 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Couleur : bleu pastel
 - Extérieur : 100 % cuir de vache
 - Better Leather
+- Couleur : bleu pastel
 - Semelle : 70 % EVA, 30 % EVA naturel
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})

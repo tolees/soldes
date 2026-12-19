@@ -29,12 +29,12 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 ℹ️:
 
 - Doublure textile.
-- Bout renforcé en suède.
-- Tige en cuir.
-- Chaussant standard.
-- Semelle cupsole en caoutchouc.
-- Doublure textile.
 - Lacets élastiques avec scratch par-dessus.
+- Tige en cuir.
+- Doublure textile.
+- Semelle cupsole en caoutchouc.
+- Bout renforcé en suède.
+- Chaussant standard.
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B0CKXVQ93C{{</world>}}

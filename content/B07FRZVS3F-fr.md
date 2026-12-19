@@ -28,11 +28,11 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Couleur : noir
-- Matériau extérieur : cuir (cuir de vache)
 - Coutures tout autour pour une longue durée de vie
 - XL EXTRALIGHT pour plus de légèreté et damortissement des chocs
+- Couleur : noir
 - Semelle extérieure : semelle extérieure en EVA pour un poids léger
+- Matériau extérieur : cuir (cuir de vache)
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B07FRZVS3F{{</world>}}

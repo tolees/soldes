@@ -29,8 +29,8 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 ℹ️:
 
 - Semelle intermédiaire absorbant les chocs
-- Semelle extérieure flexible
 - Design léger
+- Semelle extérieure flexible
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})
 {{<world>}}B0CNY88JDC{{</world>}}

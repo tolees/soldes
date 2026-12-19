@@ -28,9 +28,9 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Construction étanche garantissant la fiabilité dans diverses conditions météorologiques
 - Les optiques entièrement multicouches améliorent la clarté et la luminosité de limage
 - Capuchons amovibles pour un entretien et une utilisation pratiques
+- Construction étanche garantissant la fiabilité dans diverses conditions météorologiques
 - Système de capuchon dobjectif à ouverture rapide pour un accès facile
 - Jumelles pratiques et polyvalentes conçues pour une utilisation en extérieur
 

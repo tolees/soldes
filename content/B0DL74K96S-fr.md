@@ -28,13 +28,13 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Tige en matière synthétique.
 - Chaussant standard.
+- Tige en matière synthétique.
 - Semelle extérieure en caoutchouc.
-- Languette en mesh.
 - Sans lacets.
 - Languette en mesh.
 - Semelle intermédiaire aux 3/4 en EVA.
+- Languette en mesh.
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})
 {{<world>}}B0DL74K96S{{</world>}}

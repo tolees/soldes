@@ -30,9 +30,9 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 - Jean fuselé, taille normale, jambe fuselée
 - Style à cinq poches
-- Coutures sur les poches arrière
-- Braguette zippée
 - Pepe Jeans Logo sur la cinquième poche
+- Braguette zippée
+- Coutures sur les poches arrière
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})
 {{<world>}}B0BV6X66LS{{</world>}}

@@ -29,8 +29,8 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 ℹ️:
 
 - Contenu - 300 ml
-- Marque - Garnier
 - Un produit de beauté et santé original et etxclusif.
+- Marque - Garnier
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B00X9UAQES{{</world>}}

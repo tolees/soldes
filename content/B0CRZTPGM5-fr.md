@@ -28,11 +28,11 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Braguette zippée
-- Poches intérieures
-- Poches dos passepoilées, bouton-pression dissimulé et un côté avec bouton visible
-- Une allure originale
 - Offre du confort
+- Une allure originale
+- Braguette zippée
+- Poches dos passepoilées, bouton-pression dissimulé et un côté avec bouton visible
+- Poches intérieures
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B0CRZTPGM5{{</world>}}
