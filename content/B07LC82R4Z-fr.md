@@ -28,8 +28,8 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Frotter dans la paume des mains, travailler sur les cheveux secs pour donner du mouvement, séparer et sculpter.
 - Argile minérale au fini mat.
+- Frotter dans la paume des mains, travailler sur les cheveux secs pour donner du mouvement, séparer et sculpter.
 - Pour de la tenue et une texture longue durée.
 - Avec un parfum stimulant de bergamote et poivre rose pour une fraîcheur intense.
 

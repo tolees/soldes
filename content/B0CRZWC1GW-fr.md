@@ -28,10 +28,10 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Poches intérieures
 - Fermeture zippée et boutonnée
-- Une allure originale
 - Poches passepoilées au dos
+- Une allure originale
+- Poches intérieures
 - Offre du confort
 
 [🛒 Achète-le!!]({{< param buyurl >}})

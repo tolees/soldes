@@ -28,9 +28,9 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Nadir a une capacité de 3 litres et convient à tous les animaux de compagnie, chiens et chats de petite et moyenne taille. Disponible en différentes couleurs.
-- Confortable grâce à la poignée ergonomique qui permet une prise en main facile et sûre. Le distributeur est également hygiénique et facile à nettoyer.
 - Distributeur deau pour chat et chien en plastique robuste avec couvercle amovible
+- Confortable grâce à la poignée ergonomique qui permet une prise en main facile et sûre. Le distributeur est également hygiénique et facile à nettoyer.
+- Nadir a une capacité de 3 litres et convient à tous les animaux de compagnie, chiens et chats de petite et moyenne taille. Disponible en différentes couleurs.
 - Réservoir transparent amovible avec échelle graduée pour vérifier la capacité dingestion de lanimal. Leau est rationnée automatiquement en tombant dans le bol extérieur au fur et à mesure que lanimal la consomme.
 - Confortable grâce à la poignée ergonomique qui permet une prise en main facile et sûre. Le distributeur est également hygiénique et facile à nettoyer.
 

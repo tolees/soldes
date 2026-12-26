@@ -28,9 +28,9 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Mode économie dénergie avec fonction réveil automatique.
-- Système de montage facile pour onduleur et support.
 - La tension de sortie sinusoïdale pure de 230 V AC est adaptée aux appareils électriques sensibles.
+- Système de montage facile pour onduleur et support.
+- Mode économie dénergie avec fonction réveil automatique.
 - Redémarrage automatique après surcharge, surtension ou sous-tension
 - Large plage de tension dentrée DC - Idéal pour les véhicules conformes aux normes européennes 6
 

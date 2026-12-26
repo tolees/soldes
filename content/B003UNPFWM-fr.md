@@ -28,10 +28,10 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Séchage rapide & transparent 5 à 10 minutes
-- Sans solvant sans acide nettoyage des outils à leau savonneuse
 - Extra forte Permet également de réaliser des créations en utilisant la technique de lacrylique pouring
+- Sans solvant sans acide nettoyage des outils à leau savonneuse
 - Colle forte multi-usagers papier carton bois terre cuite mousse plastique faïence liège etc
+- Séchage rapide & transparent 5 à 10 minutes
 - Ne t che pas
 
 [🛒 Achète-le!!]({{< param buyurl >}})

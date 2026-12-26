@@ -28,8 +28,8 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- ultra compact
 - AC1200
+- ultra compact
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B077BSSYPX{{</world>}}

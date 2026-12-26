@@ -28,13 +28,13 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
+- Courant dessai à froid: 740 A
+- Modèle no. 580406074
+- Tension: 12 V
 - Poids de larticle: 19,21 kg
 - Dimensions (L x P x H): 315 x 175 x 175 mm
-- Courant dessai à froid: 740 A
-- Technologie de la batterie: batterie humide
-- Tension: 12 V
-- Modèle no. 580406074
 - Capacité (Ah): 80 Ah
+- Technologie de la batterie: batterie humide
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})
 {{<world>}}B00RZ56HSC{{</world>}}

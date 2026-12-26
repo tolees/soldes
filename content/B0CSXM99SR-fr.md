@@ -29,9 +29,9 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 ℹ️:
 
 - Dimensions de qualité supérieure :
-- Matériau de qualité supérieure
 - Robustesse
 - Les informations ci-dessous sappliquent à chaque unité du pack
+- Matériau de qualité supérieure
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B0CSXM99SR{{</world>}}

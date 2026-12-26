@@ -28,10 +28,10 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Lavage en machine
 - Type de col: Rond
-- Synthétique
 - Fermeture: Fermeture éclair
+- Lavage en machine
+- Synthétique
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})
 {{<world>}}B094NWG18B{{</world>}}

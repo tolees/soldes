@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Hoover HE510HM Aspirateur Traineau Sac Puissant 800W Grande Capacité 3 5L Rayon Action 10m Silencieux 69db Brosse Parquet'
-date: 2026-12-23 21:10:12
+date: 2026-12-25 11:39:56
 image: 'https://m.media-amazon.com/images/I/31zpxLoFqJL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas

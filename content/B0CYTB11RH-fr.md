@@ -29,9 +29,9 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 ℹ️:
 
 - Tige en cuir.
-- Doublure textile.
-- Fermeture à lacet.
 - Chaussant standard.
+- Fermeture à lacet.
+- Doublure textile.
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B0CYTB11RH{{</world>}}

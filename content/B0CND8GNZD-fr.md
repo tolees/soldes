@@ -29,10 +29,10 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 ℹ️:
 
 - argent sterling
-- Émail
-- Taille 58
-- Noir
 - Fabriqué en cristal
+- Émail
+- Noir
+- Taille 58
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})
 {{<world>}}B0CND8GNZD{{</world>}}

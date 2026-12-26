@@ -30,8 +30,8 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 - Mouvement chronographe à quartz
 - Résistance à leau 5 ATM Peut être portée sous la douche ou lors de la nage, mais pas lors de plongée sous-marine
-- Cadran noir brossé verticalement
 - Diamètre du boîtier 42 mm, Épaisseur du boîtier 10,4mm
+- Cadran noir brossé verticalement
 - Bracelet en acier inoxydable
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})

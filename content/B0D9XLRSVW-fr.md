@@ -28,13 +28,13 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Cadre & fourche rigide acier
+- Transmission Mono vitesse - Pignon Fixe
+- 1 frein avant Caliper
 - Panier avant - Klaxon - Garde-boues
+- Norme EN71 ( Rétropédalage obligatoire )
+- Cadre & fourche rigide acier
 - Pneus EVA increvables - Jantes avec roues bâtons - Roulements nylons sur direction et pédalier
 - Carter de Protection - 2 Stabilisateurs avec montage sans outils
-- Norme EN71 ( Rétropédalage obligatoire )
-- 1 frein avant Caliper
-- Transmission Mono vitesse - Pignon Fixe
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B0D9XLRSVW{{</world>}}

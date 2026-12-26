@@ -28,8 +28,8 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- <b>Garantie du fabricant</b>: 2 ans
 - <b>Diamètre</B>: 52 mm
+- <b>Garantie du fabricant</b>: 2 ans
 - <b>Type de produit</b>: Filtre Black Pro-Mist 1/4
 - <b>Description du produit</b>: Tiffen - 52BPM14
 

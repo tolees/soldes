@@ -28,9 +28,9 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
+- Type de talon:Plat
 - Matériau intérieur:Synthétique
 - Matériau de la semelle:Caoutchouc synthétique
-- Type de talon:Plat
 - Matériau extérieur:Synthétique
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})

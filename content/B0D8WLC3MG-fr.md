@@ -30,8 +30,8 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 - Col montant
 - Poignets côtelés, bord incurvé
-- Zip court
 - Empiècements côtelés sur les côtés et à la taille
+- Zip court
 - Broderie G- STAR sur la poitrine
 
 [🛒 Achète-le!!]({{< param buyurl >}})

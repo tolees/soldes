@@ -28,10 +28,10 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- PROTECTION HELLY TECH
-- Construction à 2 couches
-- Détails réfléchissants
 - Coutures entièrement scellées
+- Détails réfléchissants
+- Construction à 2 couches
+- PROTECTION HELLY TECH
 - PrimaLoft NOIR Eco
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})

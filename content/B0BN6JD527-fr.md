@@ -28,8 +28,8 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Semelle : caoutchouc
 - Forme du talon : plat
+- Semelle : caoutchouc
 - Matériau intérieur : synthétique
 - Matériau extérieur : synthétique
 - Fermeture : fermeture éclair

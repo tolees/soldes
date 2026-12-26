@@ -28,11 +28,11 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Type de fermeture : SANS LACETS
-- Matériau unique : Caoutchouc
-- Type de talon : Sans talon
 - Matériau extérieur :Cuir - Synthétique/PU
+- Type de talon : Sans talon
+- Matériau unique : Caoutchouc
 - Matériau intérieur : Feutre
+- Type de fermeture : SANS LACETS
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B0CKRZSRD3{{</world>}}

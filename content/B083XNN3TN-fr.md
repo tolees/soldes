@@ -28,9 +28,9 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
+- 1 tiroir de rangement
 - décor blanc et chêne avec motifs
 - Composition du lot : 1 table de chevet
-- 1 tiroir de rangement
 - Pieds en bois massif
 - Dimensions : L40 x P33 x H49cm
 

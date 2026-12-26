@@ -28,15 +28,15 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Fermeture éclair intégrale YKK
-- Logo hh brodé sur la poitrine
 - coutures plates pour moins dépaisseur
-- ouverture à lavant avec zip spirale ykk
-- Polartec
-- Polartec 100 g
-- Cette fermeture éclair intégrale ultra-légère est un must
-- Design en polaire super léger avec fermeture éclair intégrale
 - Avec une excellente polyvalence toute lannée, ce haut léger en polaire brossé convient aussi bien pour le sport que pour les loisirs
+- Fermeture éclair intégrale YKK
+- Polartec
+- Cette fermeture éclair intégrale ultra-légère est un must
+- ouverture à lavant avec zip spirale ykk
+- Design en polaire super léger avec fermeture éclair intégrale
+- Logo hh brodé sur la poitrine
+- Polartec 100 g
 - Poches pour les mains avec zip ykk
 
 [🛒 Achète-le!!]({{< param buyurl >}})

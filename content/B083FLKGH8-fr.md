@@ -28,8 +28,8 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Doublure : Textile
 - Dessus : Smooth Leather
+- Doublure : Textile
 - Semelle intérieure : Synthetic
 - Matériau de semelle : Synthetic
 

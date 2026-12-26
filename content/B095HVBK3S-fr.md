@@ -28,8 +28,8 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Durable
 - Excellent rapport qualité/prix
+- Durable
 - Bonne qualité
 
 [🛒 Achète-le!!]({{< param buyurl >}})

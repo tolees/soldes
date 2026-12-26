@@ -28,12 +28,12 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Rugged Flex Denim
-- COUPE AJUSTÉE, JAMBES FUSELÉES
-- Pantalons longs
-- Poche à monnaie dans la poche avant droite
 - Rugged Flex - Grande facilité de mouvement
+- Rugged Flex Denim
+- Poche à monnaie dans la poche avant droite
+- COUPE AJUSTÉE, JAMBES FUSELÉES
 - Deux poches avant
+- Pantalons longs
 - Repose légèrement sous la taille
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})

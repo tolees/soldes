@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Bosch Pompe à air sans fil - EasyInflate 18V-500 livré dans un carton avec 1 batterie 2 0 Ah; 18 V; Gonfler/Dégonfler Matelas pneumatiques pataugeoires et autres Vert'
-date: 2026-12-20 09:24:34
+date: 2026-12-25 13:10:40
 image: 'https://m.media-amazon.com/images/I/41L1DnW9RpL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇫🇷'
 brand: ''
 buyurl: 'https://www.amazon.fr/dp/B0BWFSPV37/?tag=tolees0d-21'
 descuento: '21.02'
-average: '69.015'
+average: '68.72'
 ---
 
 C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:

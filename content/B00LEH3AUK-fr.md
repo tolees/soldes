@@ -30,9 +30,9 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 - Capacité: 280 ml / 0,28 L
 - Ajoutez un crochet pour être facile à accrocher et à retirer.
-- Très facile à nettoyer.
-- Mangeoire en acier inoxydable ou drainage pour les oiseaux
 - Mesure: 10 x 12,5 x 6,5 cm
+- Mangeoire en acier inoxydable ou drainage pour les oiseaux
+- Très facile à nettoyer.
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B00LEH3AUK{{</world>}}

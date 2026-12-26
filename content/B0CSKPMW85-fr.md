@@ -28,11 +28,11 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Construction légère
-- 0
-- Petite poche avant zippée
 - Grande poche principale avec fermeture éclair
+- Petite poche avant zippée
 - Compatible système d’hydratation
+- 0
+- Construction légère
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B0CSKPMW85{{</world>}}

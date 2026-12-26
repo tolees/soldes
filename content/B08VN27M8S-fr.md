@@ -29,10 +29,10 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 ℹ️:
 
 - Benne contraste avec les manches et le col
-- 100% Coton
-- 3 patte de boutonnage
 - tricot classique en piquŽ
 - coupe pr s du corps
+- 100% Coton
+- 3 patte de boutonnage
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})
 {{<world>}}B08VN27M8S{{</world>}}

@@ -28,12 +28,12 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- 100% Polyamides
-- Manche longue
-- Classique
-- Fermeture éclair
 - Zip
+- 100% Polyamides
+- Classique
 - Lavage en machine
+- Manche longue
+- Fermeture éclair
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B09VTHVCCV{{</world>}}

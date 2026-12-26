@@ -28,11 +28,11 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Compartiment de rangement séparé pour ordinateur portable.
-- Sac à dos dordinateur
-- Poids de larticle : 648 g
 - Niveau de résistance à leau : non résistant à leau
 - Type de sangle : bandoulière
+- Poids de larticle : 648 g
+- Compartiment de rangement séparé pour ordinateur portable.
+- Sac à dos dordinateur
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})
 {{<world>}}B08P25R6MD{{</world>}}

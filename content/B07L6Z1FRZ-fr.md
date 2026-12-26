@@ -30,9 +30,9 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 - Garantie 5 ans - Garantie et SAV en France
 - Grand écran LCD rétroéclairé (82 x 45 mm) - Hauteur des caractères 30 mm - 3 décimales
-- Capacité 50 kg - Graduation : 5 g de 0 à 15 kg / 10 g de 15 à 50 kg
-- Fonction HOLD : Maintien laffichage après avoir retiré le colis. Cest pratique !
 - Large plateau inox amovible, facilement lavable : 300 x 230 mm
+- Fonction HOLD : Maintien laffichage après avoir retiré le colis. Cest pratique !
+- Capacité 50 kg - Graduation : 5 g de 0 à 15 kg / 10 g de 15 à 50 kg
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B07L6Z1FRZ{{</world>}}

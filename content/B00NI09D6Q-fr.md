@@ -28,9 +28,9 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- COMPATIBILITE : tous feux dont induction
-- COUVERCLE EGOUTTOIR : couvercle égouttoir et bec verseur pour plus de praticité avec graduations intérieures pour une cuisson précise
 - DIFFUSION OPTIMALE DE LA CHALEUR : pour des résultats de cuisson délicieux
+- COUVERCLE EGOUTTOIR : couvercle égouttoir et bec verseur pour plus de praticité avec graduations intérieures pour une cuisson précise
+- COMPATIBILITE : tous feux dont induction
 - POIGNEES : poignées rivetées en inox, confortables et sûres
 - RESISTANTE ET DURABLE : en acier inoxydable 18/10 de haute qualité
 

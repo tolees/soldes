@@ -28,11 +28,11 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Manche avec insert en inox
-- Matière : Plastique
-- Coloris : Noir et Rouge
-- Garantie : 1 an(s)
 - Lame en acier
+- Matière : Plastique
+- Manche avec insert en inox
+- Garantie : 1 an(s)
+- Coloris : Noir et Rouge
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B00WULCP9G{{</world>}}

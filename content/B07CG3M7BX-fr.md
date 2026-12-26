@@ -30,8 +30,8 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 - Composition : 100 % coton.
 - Tricot étroit.
-- En coton agréable.
 - Petite étiquette au look denim sur le côté.
+- En coton agréable.
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B07CG3M7BX{{</world>}}

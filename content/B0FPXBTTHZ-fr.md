@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'LEGO Star Wars Le vaisseau des Anzellans 75445 | Jouet pour enfant dès 9 ans 3 figurines et établi de droïde The Mandalorian and Grogu cadeau d’anniversaire 701 pièces'
-date: 2026-12-24 10:32:01
+date: 2026-12-25 14:16:02
 image: 'https://m.media-amazon.com/images/I/51EW8lLaLFL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇫🇷'
 brand: ''
 buyurl: 'https://www.amazon.fr/dp/B0FPXBTTHZ/?tag=tolees0d-21'
 descuento: '33.34'
-average: '50.560624999999995'
+average: '50.527058823529409'
 ---
 
 Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:

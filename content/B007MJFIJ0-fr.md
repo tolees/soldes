@@ -29,10 +29,10 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 ℹ️:
 
 - Capacité 454 litres
-- Traité anti UV
-- Sans entretien
-- Verrouillable
 - Etanche
+- Verrouillable
+- Sans entretien
+- Traité anti UV
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})
 {{<world>}}B007MJFIJ0{{</world>}}

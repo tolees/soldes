@@ -28,9 +28,9 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
+- Gants de rétroviseur de voiture
 - accessoire mignon pour les vrais fans de boxe
 - Dimensions: 1 x 1 m.
-- Gants de rétroviseur de voiture
 - Fabriqué en : Pakistan
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})

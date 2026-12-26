@@ -28,10 +28,10 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Fermeture : éthylène-acétate de vinyle
-- Collection : printemps-été 19
 - Cuir : textile
 - Talon plat
+- Collection : printemps-été 19
+- Fermeture : éthylène-acétate de vinyle
 - 11.0629921147 pouces
 
 [🛒 Achète-le!!]({{< param buyurl >}})

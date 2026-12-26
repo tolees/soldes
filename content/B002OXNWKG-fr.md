@@ -28,10 +28,10 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Matière(s) : - Type de baskets : Basses
 - Noir
-- Réf : M5039_39
+- Matière(s) : - Type de baskets : Basses
 - Type de fermeture : Lacet
+- Réf : M5039_39
 - Délais de livraison : 48h à 72H
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})

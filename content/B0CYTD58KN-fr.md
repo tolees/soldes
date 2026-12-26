@@ -29,10 +29,10 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 ℹ️:
 
 - Doublure textile.
-- Semelle intermédiaire Cloudfoam.
-- Tige textile.
 - Chaussant standard.
+- Tige textile.
 - Semelle extérieure en caoutchouc.
+- Semelle intermédiaire Cloudfoam.
 - Fermeture à lacet.
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})

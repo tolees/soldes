@@ -28,9 +28,9 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Semelle extérieure souple et durable en TPR
 - Doublure en maille de polyester
 - Tige en cuir lisse
+- Semelle extérieure souple et durable en TPR
 - Motif quadrillé dinspiration NYC sur la semelle inférieure
 - Semelle de propreté confortable en mousse
 - Traction exceptionnelle

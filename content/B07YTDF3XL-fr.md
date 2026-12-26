@@ -30,9 +30,9 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 - First It Giveth
 - No One Knows
+- Song For The Dead
 - You Think I Aint Worth A Dollar, But I Feel Like A Millionaire
 - The Sky Is Fallin
-- Song For The Dead
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B07YTDF3XL{{</world>}}

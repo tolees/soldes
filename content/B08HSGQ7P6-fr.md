@@ -28,16 +28,16 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Adaptez la vitesse à vos besoins avec un variateur à 2 niveaux (0–450 / 0–2000 tr/min) pour un perçage ou un vissage optimal.
-- Percez facilement dans le bois, la brique ou le béton grâce à son mode percussion intégré, idéal pour les travaux domestiques exigeants.
-- Changez facilement de direction avec l’inverseur de rotation intégré pour visser et dévisser sans effort.
 - Optimisez votre performance sur des chantiers variés avec une machine conçue pour la maçonnerie, le béton ou les rénovations.
-- Réglez avec précision le couple grâce à 22+1+1 positions et un couple max de 60 Nm pour visser sans abîmer les matériaux.
-- Travaillez tous matériaux avec un mandrin métallique 13 mm qui assure maintien parfait et compatibilité avec les forets standards.
-- Bénéficiez d’un moteur brushless puissant pour une meilleure autonomie, plus de couple et une durée de vie moteur prolongée.
-- Garantie 5 ans (2 + 3 offerts) sous réserve d’enregistrement sous 30 jours sur eu.worx.com
+- Changez facilement de direction avec l’inverseur de rotation intégré pour visser et dévisser sans effort.
 - Percez en toute confiance avec une perceuse compacte et légère (1,5 kg), idéale pour les zones difficiles d’accès.
+- Adaptez la vitesse à vos besoins avec un variateur à 2 niveaux (0–450 / 0–2000 tr/min) pour un perçage ou un vissage optimal.
+- Garantie 5 ans (2 + 3 offerts) sous réserve d’enregistrement sous 30 jours sur eu.worx.com
+- Réglez avec précision le couple grâce à 22+1+1 positions et un couple max de 60 Nm pour visser sans abîmer les matériaux.
+- Percez facilement dans le bois, la brique ou le béton grâce à son mode percussion intégré, idéal pour les travaux domestiques exigeants.
+- Bénéficiez d’un moteur brushless puissant pour une meilleure autonomie, plus de couple et une durée de vie moteur prolongée.
 - Batterie PowerShare compatible avec tous les outils Worx 20V, 40V et 80V MAX.
+- Travaillez tous matériaux avec un mandrin métallique 13 mm qui assure maintien parfait et compatibilité avec les forets standards.
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})
 {{<world>}}B08HSGQ7P6{{</world>}}

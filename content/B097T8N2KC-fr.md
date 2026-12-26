@@ -28,10 +28,10 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- doublure en textile
-- Dessus en cuir
 - semelle extérieure en caoutchouc
 - semelle intermédiaire en EVA découpée
+- doublure en textile
+- Dessus en cuir
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})
 {{<world>}}B097T8N2KC{{</world>}}

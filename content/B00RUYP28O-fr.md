@@ -29,25 +29,25 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 ℹ️:
 
 - doublure du corps en maillefilet
-- Deux poches principales zippées à rabat
-- doublure de la mentonnière et nuque en Tricot brossé
-- Manchettes élastiquées
 - Logo Imprimé par transfert thermique
-- finition déperlante DWR
-- Manchettes élastiquées
+- Deux poches principales zippées à rabat
+- Cordon de serrage élastique à la capuche et à lourlet
+- Tissu DryVent2 épaisseurs imperméable, respirant et à coutures scellées
 - Fermeture zippée sur lavant avec glissière inversée et finition résistante à leau
+- Deux poches principales zippées à rabat
+- Manchettes élastiquées
+- Capuche fixe avec Cordon de serrage unidirectionnel
+- Fermeture zippée sur lavant avec glissière inversée et finition résistante à leau
+- Tissu DryVent2 épaisseurs imperméable, respirant et à coutures scellées
+- doublure de la mentonnière et nuque en Tricot brossé
+- doublure de la mentonnière et nuque en Tricot brossé
+- finition déperlante DWR
+- Capuche fixe avec Cordon de serrage unidirectionnel
+- finition déperlante DWR
 - doublure du corps en maillefilet
-- Cordon de serrage élastique à la capuche et à lourlet
-- doublure de la mentonnière et nuque en Tricot brossé
-- Tissu DryVent2 épaisseurs imperméable, respirant et à coutures scellées
 - Logo Imprimé par transfert thermique
-- Fermeture zippée sur lavant avec glissière inversée et finition résistante à leau
-- Capuche fixe avec Cordon de serrage unidirectionnel
-- Capuche fixe avec Cordon de serrage unidirectionnel
-- Tissu DryVent2 épaisseurs imperméable, respirant et à coutures scellées
-- Deux poches principales zippées à rabat
 - Cordon de serrage élastique à la capuche et à lourlet
-- finition déperlante DWR
+- Manchettes élastiquées
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})
 {{<world>}}B00RUYP28O{{</world>}}

@@ -29,9 +29,9 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 ℹ️:
 
 - Couvercle en polycarbonate transparent avec encoches pour le maintien des compartiments
-- Pas de poignée
-- Attaches latérales permettant d’assembler plusieurs organiseurs: accroît la capacité de stockage - Attaches plastiques
 - Gamme FATMAX : encore plus robuste et ergonomique, pour les usages intensifs
+- Attaches latérales permettant d’assembler plusieurs organiseurs: accroît la capacité de stockage - Attaches plastiques
+- Pas de poignée
 - Joint d’étanchéité sous le couvercle : IP53
 
 [🛒 Achète-le!!]({{< param buyurl >}})

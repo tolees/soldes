@@ -28,11 +28,11 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Logo PUMA sur le talon
+- Tige en cuir
+- Semelle intermédiaire en caoutchouc
 - Bande PUMA Formstrip sur les côtés
 - Semelle extérieure en caoutchouc
-- Semelle intermédiaire en caoutchouc
-- Tige en cuir
+- Logo PUMA sur le talon
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})
 {{<world>}}B09YY8DQB8{{</world>}}

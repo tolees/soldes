@@ -28,10 +28,10 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Raccordement jusquà 8 conducteurs
-- Boîtier transparent
 - Raccord conducteur confortable de 0,5 à 2,5 mm²
 - Température ambiante maximale : 60 °C
+- Raccordement jusquà 8 conducteurs
+- Boîtier transparent
 - Pour conducteurs monofilaires
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})

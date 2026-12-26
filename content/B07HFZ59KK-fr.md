@@ -28,11 +28,11 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Basics
-- Coupe: Coupe classique
+- Veste mi-saison présentant les caractéristiques suivantes:
 - Découvrez toutes les meilleures marques chez EMP!
 - Veste || Coupe classique || Couleur intense || Matière longue durée
-- Veste mi-saison présentant les caractéristiques suivantes:
+- Basics
+- Coupe: Coupe classique
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B07HFZ59KK{{</world>}}

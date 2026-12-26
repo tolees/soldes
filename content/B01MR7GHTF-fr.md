@@ -28,11 +28,11 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- A la fois ludique et esthétique, ce doudou marionnette Ours Petit Chou permet des moments de complicité
-- Dès la naissance
 - 100% Polyester, lavable à 30°
+- A la fois ludique et esthétique, ce doudou marionnette Ours Petit Chou permet des moments de complicité
 - Produit bénéficiant de la Garantie Doudou. Grace à son numéro unique, doudou perdu est vite retrouvé! Plus de renseignements sur doudouetcompagnie.com
 - Présenté dans un sac de protection individuel
+- Dès la naissance
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B01MR7GHTF{{</world>}}

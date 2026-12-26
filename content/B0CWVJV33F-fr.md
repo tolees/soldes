@@ -28,10 +28,10 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Mascara Waterproof Healthy Mix Clean de Bourjois, pour un volume qui dure toute la journée
-- Formule waterproof très douce, végan et composée à 95 % d’ingrédients d’origine naturelle
-- Application innovante grâce à une brosse en silicone qui enveloppe les cils et offre plus de volume
 - Enrichi en beurre de karité et en huile de jojoba hydratants et revitalisants
+- Formule waterproof très douce, végan et composée à 95 % d’ingrédients d’origine naturelle
+- Mascara Waterproof Healthy Mix Clean de Bourjois, pour un volume qui dure toute la journée
+- Application innovante grâce à une brosse en silicone qui enveloppe les cils et offre plus de volume
 - Formule sans bavures et sans paquets qui sèche rapidement
 
 [🛒 Achète-le!!]({{< param buyurl >}})

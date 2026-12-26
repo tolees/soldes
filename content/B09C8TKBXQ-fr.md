@@ -29,9 +29,9 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 ℹ️:
 
 - 100% coton
+- Pantalon Army Ceinture Schott nyc
 - Entretien: lavage machine
 - coupe ajustée
-- Pantalon Army Ceinture Schott nyc
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})
 {{<world>}}B09C8TKBXQ{{</world>}}

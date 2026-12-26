@@ -28,12 +28,12 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
+- Livraison le lendemain
+- Fabrication européenne
 - Vilebrequin à cliquet 4 mors
 - 404
-- Fabrication européenne
 - Convient à la plupart des véhicules
 - Fabriqué selon les normes de lue
-- Livraison le lendemain
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B0001K9PFU{{</world>}}

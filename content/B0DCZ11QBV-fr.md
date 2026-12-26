@@ -28,10 +28,10 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- APPLICATION - Adapté aux ampoules dun diamètre de 50 mm comme GU10 ou LED Coins Paulmann
+- NE PAS OUBLIER - commander lampoule adaptée en même temps !
 - FABRICANT DE MARQUES - Depuis 40 ans, Paulmann a fait de la lumière sa passion.
 - RENDU LUMINEUX - Ce luminaire encastré haut de gamme crée une atmosphère agréable et confère un confort supplémentaire à chaque pièce
-- NE PAS OUBLIER - commander lampoule adaptée en même temps !
+- APPLICATION - Adapté aux ampoules dun diamètre de 50 mm comme GU10 ou LED Coins Paulmann
 - KIT - kit de 3 bagues de montage. Les bagues de montage sont faciles à installer.
 
 [🛒 Achète-le!!]({{< param buyurl >}})

@@ -28,9 +28,9 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
+- 2 combinaisons de température - ventilation
 - 500 W
 - Sécurisé, protecteur et silencieux
-- 2 combinaisons de température - ventilation
 - Sèche les cheveux et le corps de bébé en douceur
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})

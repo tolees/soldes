@@ -31,8 +31,8 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 - Doublure :
 - Coutures à 360° pour une meilleure durabilité
 - Tige : Cuir (Cuir de vachette)
-- Semelle extérieure / Caracteristiques : En caoutchouc pour une adhérence exceptionnelle
 - Couleur : marron
+- Semelle extérieure / Caracteristiques : En caoutchouc pour une adhérence exceptionnelle
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})
 {{<world>}}B00OMPHZNE{{</world>}}

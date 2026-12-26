@@ -28,9 +28,9 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Excellent rapport qualité/prix
-- Stabilité latérale pour des changements rapides
 - Tige respirante et légère
+- Stabilité latérale pour des changements rapides
+- Excellent rapport qualité/prix
 - Amorti EVA et GEL
 - Semelle polyvalente pour intérieur offrant une adhérence maximale
 

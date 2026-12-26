@@ -29,11 +29,11 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 ℹ️:
 
 - Manche longue
-- Standard
-- Lavage à la main seulement
 - Fermeture: Pull On
 - Type de col: sweatshirt
 - 82% Coton, 18% Polyester
+- Standard
+- Lavage à la main seulement
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B08QZHJTS1{{</world>}}

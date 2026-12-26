@@ -28,10 +28,10 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Semelle extérieure TrailTack renforcée pour une adhérence accrue
 - Idéal pour les coureurs dendurance
-- Coussinet DNA LOFT v3 plus épais
 - Assistance sur les sentiers longs et ultra-longs
+- Coussinet DNA LOFT v3 plus épais
+- Semelle extérieure TrailTack renforcée pour une adhérence accrue
 - Tige technique respirante et légère
 
 [🛒 Achète-le!!]({{< param buyurl >}})

@@ -28,8 +28,8 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Fermoir : caoutchouc
 - Matériau intérieur : synthétique
+- Fermoir : caoutchouc
 - Matériau supérieur: polyuréthane
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})

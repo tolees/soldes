@@ -28,8 +28,8 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Matière : 76 % coton, 15 % polyester, 9 % viscose.
 - Sweat à capuche pour homme en grande taille.
+- Matière : 76 % coton, 15 % polyester, 9 % viscose.
 - Doté d’un cordon de serrage pour un ajustement adéquat.
 - Sobre et simple.
 

@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'LEGO Animal Crossing Excursion Maritime d Amiral Jouet de Construction Créatif pour Enfants 2 Minifigurines du Jeu Vidéo Dont Mathéo Cadeau d’Anniversaire pour Filles et Garçons Dès 6 Ans 77048'
-date: 2026-12-17 10:47:29
+date: 2026-12-25 14:15:55
 image: 'https://m.media-amazon.com/images/I/51eowYxWLxL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -9,17 +9,17 @@ author: 'tole.es'
 slug: 'B0CFVXRTJL-fr LEGO Animal Crossing Excursion Maritime d Amiral Jouet de...'
 sku: 'B0CFVXRTJL-fr'
 tags: [ '🇫🇷', ]
-actualPrice: 20.88 EUR
+actualPrice: 21.96 EUR
 currency: EUR
-price: 20.88
+price: 21.96
 comparePrice: 29.99 EUR
 prodname: 'LEGO Animal Crossing Excursion Maritime d Amiral Jouet de Construction Créatif pour Enfants 2 Minifigurines du Jeu Vidéo Dont Mathéo Cadeau d’Anniversaire pour Filles et Garçons Dès 6 Ans 77048'
 country: 'fr'
 flag: '🇫🇷'
 brand: ''
 buyurl: 'https://www.amazon.fr/dp/B0CFVXRTJL/?tag=tolees0d-21'
-descuento: '30.38'
-average: '21.687142857142828'
+descuento: '26.78'
+average: '21.705333333333304'
 ---
 
 Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:

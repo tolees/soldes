@@ -29,8 +29,8 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 ℹ️:
 
 - Flexibilité
-- Facile à installer
 - Système damortissement
+- Facile à installer
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B079KBVKMZ{{</world>}}

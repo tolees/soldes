@@ -29,8 +29,8 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 ℹ️:
 
 - Ingrédients : Olaplex N°4P Blonde Enhancer Toning Shampoing 250 ml
-- Nom du parfum : agrumes
 - Pour les cheveux : abîmés
+- Nom du parfum : agrumes
 - Olaplex N°4P Blonde Enhancer Toning Shampoing 250 ml
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})

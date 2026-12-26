@@ -29,9 +29,9 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 ℹ️:
 
 - 38581-BHR5851EU
+- Haute qualité
 - Xiaomi Water Ionic Hair Dryer H500 EU
 - Durable
-- Haute qualité
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B09TB4RL9S{{</world>}}

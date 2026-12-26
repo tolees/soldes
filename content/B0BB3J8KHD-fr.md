@@ -28,8 +28,8 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Fermoir : Mousqueton
 - Bracelet pour femme en chaîne de Lacoste avec détail de crocodile
+- Fermoir : Mousqueton
 - Matériel: Acier inoxydable avec placage ionique (IP) rose clair
 - Circonférence intérieure : 16,5 cm plus extenseur 25 mm
 - Embelli avec logo du crocodile emblématique Lacoste

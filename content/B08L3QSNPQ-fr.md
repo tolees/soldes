@@ -28,10 +28,10 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- BIO-DRI
 - Lavable en machine
-- Mousse à mémoire de forme
 - MF refroidi par air
+- Mousse à mémoire de forme
+- BIO-DRI
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B08L3QSNPQ{{</world>}}

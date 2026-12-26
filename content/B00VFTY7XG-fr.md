@@ -29,10 +29,10 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 ℹ️:
 
 - Fabrication Suisse
-- Câble SuperFlex 3 m
-- Puissance 2400 W
 - Fonction Ionic Care
 - Sèche cheveux professionnel
+- Puissance 2400 W
+- Câble SuperFlex 3 m
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B00VFTY7XG{{</world>}}

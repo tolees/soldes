@@ -28,14 +28,14 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- 100% Polyester
-- Fermeture éclair
 - Classique
-- À capuche
-- polyester
-- Uni
 - Lavage en machine
+- polyester
+- 100% Polyester
+- À capuche
 - Grande longueur
+- Uni
+- Fermeture éclair
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B09VTHMG7F{{</world>}}

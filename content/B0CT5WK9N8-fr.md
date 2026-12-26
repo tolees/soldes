@@ -29,8 +29,8 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 ℹ️:
 
 - Confectionné en molleton très doux
-- Manche longue
 - Orné d’un patch logo tissé ton sur ton sur la poitrine
+- Manche longue
 - À capuche
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})

@@ -28,8 +28,8 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Fermeture à tirer
 - Sans talon
+- Fermeture à tirer
 - Point rond
 
 [🛒 Achète-le!!]({{< param buyurl >}})

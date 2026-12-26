@@ -29,10 +29,10 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 ℹ️:
 
 - Conçu avec précision pour le DJI Mavic 3 Pro
-- Verre CinemaSeries - Il présente un faible indice de réfraction, une neutralité des couleurs et une transmission parfaite de la cible. Fabriqué en Allemagne.
-- Comprend un filtre CP + un étui de protection.
 - Cadre léger en aluminium.
+- Verre CinemaSeries - Il présente un faible indice de réfraction, une neutralité des couleurs et une transmission parfaite de la cible. Fabriqué en Allemagne.
 - Indicateur de polarisation gravé au laser pour un réglage rapide de la force
+- Comprend un filtre CP + un étui de protection.
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})
 {{<world>}}B0C91W8SMY{{</world>}}

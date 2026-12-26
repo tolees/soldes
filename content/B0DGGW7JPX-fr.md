@@ -29,9 +29,9 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 ℹ️:
 
 - L’édition limitée comprend :
-- Un artbook
-- Un skin en DLC
 - La bande son digital
+- Un skin en DLC
+- Un artbook
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B0DGGW7JPX{{</world>}}

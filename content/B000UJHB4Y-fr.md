@@ -28,11 +28,11 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Skin type: Toutes
 - Avec votre annulaire, appliquer avec modération sur la zone oculaire en utilisant un mouvement léger
 - Appropriée pour tous les types de peau
 - Utiliser matin et soir
 - Un produit de beauté unique et exclusif
+- Skin type: Toutes
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})
 {{<world>}}B000UJHB4Y{{</world>}}

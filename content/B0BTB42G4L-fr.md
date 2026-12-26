@@ -28,11 +28,11 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
+- VAISSEAU EMBLÉMATIQUE : Mène l’assaut sur ECHO BASE avec l’AT-AT Walker.
+- PRODUIT OFFICIEL : Produit Jazwares sous licence officielle STAR WARS.
+- ÉQUIPAGE EMBLÉMATIQUE : Comprend cinq micro figurines de 3 cm et un speeder HOTH exclusif.
 - ENTIÈREMENT ÉQUIPÉ : Comprend des éclairages électroniques, des sons authentiques, des jambes articulées et plus encore.
 - ÉCHELLE AUTHENTIQUE : Le vaisseau de 25 cm présente des détails incroyables et une mise à l’échelle authentique.
-- PRODUIT OFFICIEL : Produit Jazwares sous licence officielle STAR WARS.
-- VAISSEAU EMBLÉMATIQUE : Mène l’assaut sur ECHO BASE avec l’AT-AT Walker.
-- ÉQUIPAGE EMBLÉMATIQUE : Comprend cinq micro figurines de 3 cm et un speeder HOTH exclusif.
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})
 {{<world>}}B0BTB42G4L{{</world>}}

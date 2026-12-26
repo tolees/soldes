@@ -28,14 +28,14 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Hauteur du talon : 2,0 cm
-- Imperméable
-- Largeur de la chaussure : moyenne
-- Forme du talon : plat
-- Matériau intérieur : textile
-- Collection : passage (NOS)
-- Fermeture : caoutchouc
 - Matériau extérieur : synthétique
+- Fermeture : caoutchouc
+- Matériau intérieur : textile
+- Forme du talon : plat
+- Imperméable
+- Hauteur du talon : 2,0 cm
+- Collection : passage (NOS)
+- Largeur de la chaussure : moyenne
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})
 {{<world>}}B07HS9GL48{{</world>}}

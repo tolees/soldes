@@ -28,15 +28,15 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Ø: 95mm - Longueur: 43mm - Hauteur: 36mm - Type de lampe: LED - Nombre des LEDs: 17
-- Type de protec. (Code IP): IP67
-- Couleur du carter: noir
-- Type de fixation: pour fixation à lhorizontale
 - Diamètre [mm]: 95
+- Ø: 95mm - Longueur: 43mm - Hauteur: 36mm - Type de lampe: LED - Nombre des LEDs: 17
 - Nombre de fonctions déclairage: 1
-- Marque de conformité: E9 1158, ECE
 - Nombre des LEDs: 17
+- Couleur du carter: noir
 - Fonctions déclairage: 1 - avec feu de brouillard arrière
+- Type de protec. (Code IP): IP67
+- Type de fixation: pour fixation à lhorizontale
+- Marque de conformité: E9 1158, ECE
 - Type de lampe: LED
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})

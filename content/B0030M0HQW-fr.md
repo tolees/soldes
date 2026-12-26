@@ -28,10 +28,10 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- prétendus
-- peau Renaissance
-- Corps Acousticon
 - Frame Drums Renaissance 12", Tambourin, prétendus
+- Corps Acousticon
+- peau Renaissance
+- prétendus
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})
 {{<world>}}B0030M0HQW{{</world>}}

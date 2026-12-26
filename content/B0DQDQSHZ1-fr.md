@@ -29,8 +29,8 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 ℹ️:
 
 - DES PERSONNAGES RÉINVENTÉS AVEC UN STYLE MODERNE !
-- LEXPÉRIENCE ULTIME DU JEU DACTION !
 - UN JEU D’ACTION HALETANT ET STRATÉGIQUE !
+- LEXPÉRIENCE ULTIME DU JEU DACTION !
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B0DQDQSHZ1{{</world>}}

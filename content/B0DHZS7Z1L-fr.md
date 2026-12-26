@@ -29,10 +29,10 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 ℹ️:
 
 - Doublure textile
-- Semelle extérieure en caoutchouc
-- Tige synthétique
-- Coupe standard
 - Fermeture à lacets
+- Coupe standard
+- Tige synthétique
+- Semelle extérieure en caoutchouc
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B0DHZS7Z1L{{</world>}}

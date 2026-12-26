@@ -28,8 +28,8 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Bissectrice automatique pour former la coupe donglet correcte – facilite le travail et réduit le risque derreur
 - Avec des branches télescopiques pour mesurer les angles extérieurs et une butée rabattable pour un tracé simple sur la pièce
+- Bissectrice automatique pour former la coupe donglet correcte – facilite le travail et réduit le risque derreur
 - Pour la mesure dangles muraux entre 30 et 180° puis lalignement de langle sur la scie à onglets
 
 [🛒 Achète-le!!]({{< param buyurl >}})

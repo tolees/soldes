@@ -28,10 +28,10 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
+- Plaque SkyVault optimisée pour une poussée fluide
+- Semelle extérieure TrailTack améliorée pour une durabilité accrue
 - Tige renforcée et respirante
 - ADN FLASH évolué avec un meilleur retour dénergie
-- Semelle extérieure TrailTack améliorée pour une durabilité accrue
-- Plaque SkyVault optimisée pour une poussée fluide
 - Idéal pour la course en sentier de compétition
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})

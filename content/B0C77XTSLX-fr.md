@@ -28,11 +28,11 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Matériau unique : Caoutchouc
-- Type de Talon : Plat
-- Matière intérieur : Synthétique
-- Matériau extérieur : Cuir - Synthétique/PU
 - Type de fermeture : Lacet
+- Matière intérieur : Synthétique
+- Type de Talon : Plat
+- Matériau unique : Caoutchouc
+- Matériau extérieur : Cuir - Synthétique/PU
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B0C77XTSLX{{</world>}}

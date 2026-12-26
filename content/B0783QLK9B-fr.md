@@ -28,11 +28,11 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Taille : 45 EU
-- Matière : Suède
-- Fermeture : Lacets
-- Saison : Printemps Été
 - Couleur : Bleu marine
+- Saison : Printemps Été
+- Matière : Suède
+- Taille : 45 EU
+- Fermeture : Lacets
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B0783QLK9B{{</world>}}

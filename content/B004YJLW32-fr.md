@@ -28,9 +28,9 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
+- Couleur du produit:
 - Type de bande : TZe
 - Ruban titreuse laminé
-- Couleur du produit:
 - Couleur noir sur jaune
 - Compatible devices: products:Brother
 

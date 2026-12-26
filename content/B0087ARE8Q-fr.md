@@ -28,8 +28,8 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Référence :12447835.
 - Fabricant : CP GABA GmbH.
+- Référence :12447835.
 - Quantité :150 ml.
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})

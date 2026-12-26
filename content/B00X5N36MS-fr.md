@@ -28,11 +28,11 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
+- argile sculptante
 - Enrichie de sels minéraux et de cire dabeille
+- tenue légère
 - Tenue niveau 2.
 - effet mat
-- argile sculptante
-- tenue légère
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})
 {{<world>}}B00X5N36MS{{</world>}}

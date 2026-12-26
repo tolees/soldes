@@ -28,11 +28,11 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Les Schtroumpfs : Missions Malfeuille
-- Retrouvez dans cette compilation les jeux suivants (tout sur une cartouche) :
-- Jeux en français
-- Marsupilami : Le secret du Sarcophage
 - Les Sisters : Show Devant !
+- Retrouvez dans cette compilation les jeux suivants (tout sur une cartouche) :
+- Les Schtroumpfs : Missions Malfeuille
+- Marsupilami : Le secret du Sarcophage
+- Jeux en français
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})
 {{<world>}}B0CXQ4D2PZ{{</world>}}

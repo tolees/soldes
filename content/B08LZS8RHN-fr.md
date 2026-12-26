@@ -29,8 +29,8 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 ℹ️:
 
 - 16,7 millions de couleurs daffichage, offrant une plus grande profondeur
-- Cello 32" LED Monitor
 - Faible lumière bleue pour protéger vos yeux
+- Cello 32" LED Monitor
 - Résolution Full HD 1920 x 1080 pixels
 - Écran sans scintillement pour réduire la fatigue oculaire
 

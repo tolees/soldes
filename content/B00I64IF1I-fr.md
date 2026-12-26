@@ -30,8 +30,8 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 - Matériel: plastique
 - Nombre de pièces: 1.0
-- Disponibilité des pièces de rechange après achat du produit : 5 ans
 - Couleur : noir
+- Disponibilité des pièces de rechange après achat du produit : 5 ans
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B00I64IF1I{{</world>}}

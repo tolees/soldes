@@ -29,10 +29,10 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 ℹ️:
 
 - Matériau extérieur : cuir (cuir de vache)
-- Semelle intérieure : semelle EVA amovible avec système damortissement
+- Couleur : marron foncé
 - Semelle extérieure : semelle extérieure en EVA pour un poids léger
 - Doublure :
-- Couleur : marron foncé
+- Semelle intérieure : semelle EVA amovible avec système damortissement
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B003LBSEJY{{</world>}}

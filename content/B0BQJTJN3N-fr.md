@@ -28,10 +28,10 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Ceinture élastique confortable avec logo
-- Coton stretch ultra-doux
-- Devant doublé
 - Ne remontent pas sur les cuisses
+- Ceinture élastique confortable avec logo
+- Devant doublé
+- Coton stretch ultra-doux
 - Confectionnés en coton de culture biologique
 
 [🛒 Achète-le!!]({{< param buyurl >}})

@@ -28,15 +28,15 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- De superbes effets lumineux !
-- Garantie : 2 ans - Conçu et développé en Europe - Fabriqué en Chine.
-- Découvre la musique avec ce e guitare électronique rockn roll !
-- Alimentation : 3 piles LR6/AA de 1.5V (non fournies).
 - Taille : environ 70 cm de long
+- Alimentation : 3 piles LR6/AA de 1.5V (non fournies).
+- De superbes effets lumineux !
 - Lunettes avec micro inclus, pour jouer à la guitare avec style !
-- 6 chansons de démonstration et 2 rythmes inclus
 - Manche de guitare avec 6 touches
+- Découvre la musique avec ce e guitare électronique rockn roll !
 - 2 modes de jeu : Jouez sur des musiques de démonstration ou jouez vos propres mélodies !
+- Garantie : 2 ans - Conçu et développé en Europe - Fabriqué en Chine.
+- 6 chansons de démonstration et 2 rythmes inclus
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B091JMCHRQ{{</world>}}

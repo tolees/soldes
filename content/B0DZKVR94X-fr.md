@@ -28,8 +28,8 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Coutures apparentes
 - Baskets tendance à lacets
+- Coutures apparentes
 - Dessus synthétique texturé en cuir lisse et propre
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})

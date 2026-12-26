@@ -30,8 +30,8 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 - caoutchouc particuliérement résistant
 - Frisbee 25,4 CM
-- Couleur: bleu/vert
 - couleur bleu
+- Couleur: bleu/vert
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B004MZW7LY{{</world>}}

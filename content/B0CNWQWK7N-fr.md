@@ -29,9 +29,9 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 ℹ️:
 
 - Parfait pour les coureurs à la recherche dun confort maximal
+- Des transitions en douceur pour une course naturelle
 - Amorti maximal pour la protection des articulations
 - Semelle intermédiaire DNA LOFT v3 pour plus de confort et de stabilité
-- Des transitions en douceur pour une course naturelle
 - Tige respirante pour le soutien et la ventilation
 
 [🛒 Achète-le!!]({{< param buyurl >}})

@@ -28,9 +28,9 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
+- Ecran externe intelligent 3,6 ’’/ Interne : 6.9 “
 - Assistant personnel à portée de main avec Moto AI
 - Caméra 50 MP avec IA pour des photos exceptionnelles
-- Ecran externe intelligent 3,6 ’’/ Interne : 6.9 “
 - Résistant (IP48) et endurant avec batterie longue durée
 - Contenu de la boîte: coque de protection et câble USB type-C vers USB type-C
 

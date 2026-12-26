@@ -29,8 +29,8 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 ℹ️:
 
 - Retirer la bordure de capuche avant le lavage
-- Classique
 - 100% Polyester
+- Classique
 - Manche longue
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})

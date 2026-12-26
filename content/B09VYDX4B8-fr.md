@@ -28,9 +28,9 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Finitions poignets en bord côte
 - 2 poches basses zippées & 1 poche intérieure zippée
 - Capuche fixe ajustable
+- Finitions poignets en bord côte
 - Fermeture zippée
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})

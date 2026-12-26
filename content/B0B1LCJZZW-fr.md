@@ -29,10 +29,10 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 ℹ️:
 
 - Slim Fit
-- Welt pocket
 - Original Chino Slim
-- Twill with stretch for movement
 - Zip fly
+- Welt pocket
+- Twill with stretch for movement
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B0B1LCJZZW{{</world>}}

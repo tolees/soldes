@@ -28,11 +28,11 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Coutures à 360° pour plus de durabilité
-- Semelle extérieure/caractéristiques : EVA pour la légèreté
-- Couleur : noir
 - Dessus : cuir (cuir de veau)
+- Couleur : noir
 - Hauteur :
+- Semelle extérieure/caractéristiques : EVA pour la légèreté
+- Coutures à 360° pour plus de durabilité
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B07VBVVWY5{{</world>}}

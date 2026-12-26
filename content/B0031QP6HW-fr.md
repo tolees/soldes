@@ -28,11 +28,11 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
+- Genre : Masculin
 - Matière : Textile
 - Fermeture : Lacets
-- Genre : Masculin
-- Age : Adulte
 - Pointure : 46 EU
+- Age : Adulte
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})
 {{<world>}}B0031QP6HW{{</world>}}

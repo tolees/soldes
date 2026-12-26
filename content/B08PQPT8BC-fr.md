@@ -28,9 +28,9 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Belle matière
-- Confortable
 - Lot de 3
+- Confortable
+- Belle matière
 - Ceinture élastique
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})

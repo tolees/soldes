@@ -29,11 +29,11 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 ℹ️:
 
 - Poche kangourou
+- Coupe standard
 - Police et logo de style universitaire
 - Capuche avec cordon de serrage
 - Molleton : 70 % coton, 30 % polyester (100 % recyclé)
 - Zip sur toute la longueur à l’avant
-- Coupe standard
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})
 {{<world>}}B0F4RJCBX2{{</world>}}

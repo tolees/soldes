@@ -28,12 +28,12 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Montage mural apparent
 - GROHE Longlife cartouche en céramique 46 mm
 - Saillie (en mm) : 166
-- Inverseur automatique pour 2 sorties
 - Levier de commande métallique
 - GROHE StarLight Chrome éclatant et durable
+- Montage mural apparent
+- Inverseur automatique pour 2 sorties
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})
 {{<world>}}B00IE9NT2A{{</world>}}

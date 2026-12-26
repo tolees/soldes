@@ -29,8 +29,8 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 ℹ️:
 
 - Matière à effet cuir nacré
-- Tenues décontractées
 - Tige en matière à effet cuir velours
+- Tenues décontractées
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B09N7KNWXW{{</world>}}

@@ -28,8 +28,8 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Avec porte-documents
 - Protection anti-fraude RFID
+- Avec porte-documents
 - Portefeuille homme
 
 [🛒 Achète-le!!]({{< param buyurl >}})

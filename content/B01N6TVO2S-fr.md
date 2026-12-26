@@ -28,11 +28,11 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Manches longues
-- materialFabricComposition: 100% Polyester
 - Care Label:
 - Sweat-shirt
+- Manches longues
 - Regular Fit
+- materialFabricComposition: 100% Polyester
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})
 {{<world>}}B01N6TVO2S{{</world>}}

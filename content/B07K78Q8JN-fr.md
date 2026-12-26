@@ -28,10 +28,10 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
+- Semelle Vibram Fish&Chips S1576 avec compound XS TREK
+- Tige en daim et tissu Kevlar anti-abrasion
 - Pointe en caoutchouc pour la protection du pied
 - Membrane imperméable CLIMAPROTECT
-- Tige en daim et tissu Kevlar anti-abrasion
-- Semelle Vibram Fish&Chips S1576 avec compound XS TREK
 - Système de soutien à la cheville
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})

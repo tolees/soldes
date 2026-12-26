@@ -28,12 +28,12 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Caoutchouc
-- Fermeture éclair + lacets
 - Synthétique
-- Caoutchouc
-- Tissu respirant.
 - Fermeture éclair + lacets
+- Fermeture éclair + lacets
+- Tissu respirant.
+- Caoutchouc
+- Caoutchouc
 - Synthétique
 
 [🛒 Achète-le!!]({{< param buyurl >}})

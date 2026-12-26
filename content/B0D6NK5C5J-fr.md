@@ -28,9 +28,9 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- jean, pantalon, long
-- Composition : 99 % coton 1 % élasthanne
 - Coupe : droite
+- Composition : 99 % coton 1 % élasthanne
+- jean, pantalon, long
 - Conseils dentretien : lavable en machine
 - Type de stretch : faible stretch
 

@@ -30,8 +30,8 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 - Doublure : 52 purcent cuir de vachette, 48 purcent peau de porc
 - 80 purcent TPU, 20 purcent TPU recyclé
-- Matériau supérieur : 100 purcent cuir de vachette
 - Couleur : bordeaux
+- Matériau supérieur : 100 purcent cuir de vachette
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B0FFBHJ35N{{</world>}}

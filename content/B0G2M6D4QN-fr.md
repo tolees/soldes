@@ -29,8 +29,8 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 ℹ️:
 
 - Rembourrage extra épais pour un confort optimal
-- DNA LOFT v3 mis à jour pour une plus grande légèreté
 - Empeigne en mesh technique revisitée avec soutien ciblé
+- DNA LOFT v3 mis à jour pour une plus grande légèreté
 - Idéal pour les entraînements longs et la récupération
 - Semelle renforcée pour une durabilité accrue
 

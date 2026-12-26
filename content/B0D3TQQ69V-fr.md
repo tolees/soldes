@@ -28,10 +28,10 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Maille fine
-- Manches longues, poignets côtelés
-- Avec logo
 - Col rond, encolure avec bordure côtelée
+- Manches longues, poignets côtelés
+- Maille fine
+- Avec logo
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B0D3TQQ69V{{</world>}}

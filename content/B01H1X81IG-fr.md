@@ -29,10 +29,10 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 ℹ️:
 
 - Panama Jack Bottines pour homme, marron / marron
-- Fabriqué en Espagne
 - Matériau principal : imperméable Nappa Greased, matériau de doublure : Natural Fur/Real Fur Sole Matériau : TPU intérieur RemovableInsert : No
 - Résistant à leau
 - Hauteur du talon : 2,00 cm
+- Fabriqué en Espagne
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B01H1X81IG{{</world>}}

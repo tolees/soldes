@@ -28,8 +28,8 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- 🤖 Joli thème original de Stormtrooper
 - ♻️ Bouteille deau isotherme écologique
+- 🤖 Joli thème original de Stormtrooper
 - 💪 Matériau durable et sans BPA
 
 [🛒 Achète-le!!]({{< param buyurl >}})

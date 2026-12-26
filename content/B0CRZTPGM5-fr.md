@@ -29,8 +29,8 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 ℹ️:
 
 - Offre du confort
-- Poches intérieures
 - Braguette zippée
+- Poches intérieures
 - Poches dos passepoilées, bouton-pression dissimulé et un côté avec bouton visible
 - Une allure originale
 

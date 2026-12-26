@@ -30,8 +30,8 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 - Patte à trois boutons
 - Ajustée
-- Col polo
 - Drapeau tommy hilfiger brodé sur la poitrine
+- Col polo
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})
 {{<world>}}B0DZVKYWPN{{</world>}}

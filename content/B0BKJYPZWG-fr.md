@@ -28,11 +28,11 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
+- Nike Logo
 - Manches anatomiques et extensibles pour une meilleure protection
+- Amorti EVA
 - Confort exceptionnel
 - Nike Mercurial Lite Soccer Shin Guards
-- Nike Logo
-- Amorti EVA
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})
 {{<world>}}B0BKJYPZWG{{</world>}}

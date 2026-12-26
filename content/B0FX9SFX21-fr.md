@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Fire TV Stick 4K Max + Manette Luna | Offre groupée pour le jeu en streaming'
-date: 2026-12-20 11:04:54
+date: 2026-12-25 11:44:28
 image: 'https://m.media-amazon.com/images/I/31qXWPqiLNL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas

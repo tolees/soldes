@@ -28,10 +28,10 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
+- Boxer présentant les caractéristiques suivantes:
 - Basics, Cadeaux, CasualWear
 - Boxers || Longueur: || hauteur de la ceinture: support
 - Découvrez toutes les meilleures marques chez EMP!
-- Boxer présentant les caractéristiques suivantes:
 - Coupe: Coupe classique
 
 [🛒 Achète-le!!]({{< param buyurl >}})

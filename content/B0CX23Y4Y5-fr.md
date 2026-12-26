@@ -28,11 +28,11 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Smart TV WebOS - Wi-Fi - Bluetooth
-- Game Optimizer
-- Moniteur TV - LED - IPS - Full HD - 27 pouces
-- Son 2 x 5 Watts
 - Grand angle de vision
+- Moniteur TV - LED - IPS - Full HD - 27 pouces
+- Game Optimizer
+- Smart TV WebOS - Wi-Fi - Bluetooth
+- Son 2 x 5 Watts
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B0CX23Y4Y5{{</world>}}

@@ -28,11 +28,11 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Émail
-- Anneau empilable
-- Blanc
 - Zircon cubique
+- Émail
 - Argent sterling
+- Blanc
+- Anneau empilable
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B0BZ4YWNQ7{{</world>}}

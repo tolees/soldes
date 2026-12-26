@@ -28,9 +28,9 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
+- Idéal pour ouvrir les noix, amandes et autres
 - Les dents rainurées du casse-noix assurent une prise ferme sur les crustacés
 - Forme adaptée aux pinces de crabe et de homard
-- Idéal pour ouvrir les noix, amandes et autres
 - Design ergonomique pour moins fatiguer la main
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})

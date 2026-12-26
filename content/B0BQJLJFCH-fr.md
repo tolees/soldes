@@ -28,10 +28,10 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Toile 100 % polyester recyclé.
-- Taille élastique à cordon de serrage.
-- AEROREADY.
 - Coupe standard et taille mi-haute.
+- Toile 100 % polyester recyclé.
+- AEROREADY.
+- Taille élastique à cordon de serrage.
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})
 {{<world>}}B0BQJLJFCH{{</world>}}

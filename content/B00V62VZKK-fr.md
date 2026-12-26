@@ -28,10 +28,10 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Audio Tuning
-- Matériau inerte pour éviter les résonances
 - Dent pour létiquette mise en œuvre.
+- Matériau inerte pour éviter les résonances
 - Convient pour les platines Debut et 1Xpression.
+- Audio Tuning
 - Évaluation optique.
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})

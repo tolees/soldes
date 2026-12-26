@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'LEGO Editions Lionel Messi – La célébration 43018 | Jouet pour ado dès 14 Ans décoration de Chambre pour Fans de Sport Tableau Mural 3D Projet DIY idée Cadeau 1427 pièces'
-date: 2026-12-24 10:32:09
+date: 2026-12-25 14:15:40
 image: 'https://m.media-amazon.com/images/I/41+Bzlu-95L._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇫🇷'
 brand: ''
 buyurl: 'https://www.amazon.fr/dp/B0FTFTDTGR/?tag=tolees0d-21'
 descuento: '52.23'
-average: '107.11971014492823'
+average: '106.81785714285783'
 ---
 
 Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:

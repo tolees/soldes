@@ -28,10 +28,10 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Chaussant standard.
-- Doublure en mesh.
 - Fermeture à lacets.
 - Semelle cupsole en caoutchouc.
+- Chaussant standard.
+- Doublure en mesh.
 - Tige en matière synthétique avec empiècements en suède.
 
 [🛒 Achète-le!!]({{< param buyurl >}})

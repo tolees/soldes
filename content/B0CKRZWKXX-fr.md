@@ -28,15 +28,15 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Poids : 304 g (pointure 42 2/3).
-- Tige en mesh.
 - Doublure textile.
-- Chaussant standard.
 - Drop semelle intermédiaire : 10 mm (talon 33 mm / avant-pied 23 mm).
-- Semelle extérieure Adiwear.
 - Semelle intermédiaire Cloudfoam.
 - Semelle de propreté OrthoLite.
+- Semelle extérieure Adiwear.
+- Poids : 304 g (pointure 42 2/3).
 - Fermeture à lacets.
+- Chaussant standard.
+- Tige en mesh.
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})
 {{<world>}}B0CKRZWKXX{{</world>}}

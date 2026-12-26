@@ -28,8 +28,8 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- POLYMÈRES SPRING FORCE : Enveloppent les fibres capillaires pour apporter stabilité et volume au séchage, sans alourdir les cheveux
 - BOOSTE LE VOLUME : Apporte volume et brillance aux cheveux fins, sans alourdir la chevelure
+- POLYMÈRES SPRING FORCE : Enveloppent les fibres capillaires pour apporter stabilité et volume au séchage, sans alourdir les cheveux
 - SOIN CAPILLAIRE : Un shampoing purifiant en profondeur qui apporte du volume, le soin parfait pour vos cheveux
 - SHAMPOING : Un shampooing volumateur qui apporte du corps et de la texture, idéal pour les cheveux fins
 

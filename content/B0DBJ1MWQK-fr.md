@@ -28,11 +28,11 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Bonne stabilité et adhérence sur surfaces variées
 - UrbanGlide 85 LITE : le bon compromis entre puissance et autonomie
 - Motorisation adaptée à un usage urbain et péri-urbain
-- Format maniable (15 kg), facile à transporter
 - Pneus 8.5" : confort et stabilité sur la chaussée
+- Format maniable (15 kg), facile à transporter
+- Bonne stabilité et adhérence sur surfaces variées
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B0DBJ1MWQK{{</world>}}

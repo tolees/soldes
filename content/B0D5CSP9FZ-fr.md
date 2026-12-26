@@ -28,11 +28,11 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- La gestion des câbles réduit lencombrement des câbles et garantit un lieu de travail bien rangé
-- Réglable en hauteur pour un meilleur confort ergonomique
-- Mode EasyRead pour une expérience de lecture semblable à celle du papier
-- Bouton bascule du menu EasySelect pour un accès rapide au menu à lécran
 - Mode LowBlue et visualisation sans scintillement et respectueuse des yeux
+- Bouton bascule du menu EasySelect pour un accès rapide au menu à lécran
+- Mode EasyRead pour une expérience de lecture semblable à celle du papier
+- Réglable en hauteur pour un meilleur confort ergonomique
+- La gestion des câbles réduit lencombrement des câbles et garantit un lieu de travail bien rangé
 - Les câbles USB-C ne sont pas inclus
 
 [🛒 Achète-le!!]({{< param buyurl >}})

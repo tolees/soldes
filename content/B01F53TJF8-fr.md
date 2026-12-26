@@ -28,8 +28,8 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Forme du talon : plat
 - Matériau extérieur : synthétique
+- Forme du talon : plat
 - Fermeture : caoutchouc
 - Matériau intérieur : textile
 

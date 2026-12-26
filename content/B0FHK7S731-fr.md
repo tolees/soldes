@@ -28,8 +28,8 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Il vous protège, vous et vos données.
 - Profitez de 7 ans de mises à jour et de nouvelles fonctionnalités.
+- Il vous protège, vous et vos données.
 - Nouveau téléobjectif avec zoom haute résolution jusquà x20.
 - Conçu pour Gemini, votre assistant IA.
 - Une conception haut de gamme ultra-résistante.

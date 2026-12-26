@@ -29,11 +29,11 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 ℹ️:
 
 - Chaussant standard.
-- Fermeture à lacets.
-- Semelle extérieure en caoutchouc.
-- Tige textile.
 - Doublure textile.
 - Contient au moins 20 % de matériaux recyclés.
+- Semelle extérieure en caoutchouc.
+- Tige textile.
+- Fermeture à lacets.
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B0CR9HBM39{{</world>}}

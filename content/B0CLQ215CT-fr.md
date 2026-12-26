@@ -28,13 +28,13 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
+- Taille réglable
+- Genoux articulés
+- Tissu imperméable
+- Onglets réglables à la taille
 - Système de croissance Outgrown
 - Guêtres intérieures pour les jambes
-- Onglets réglables à la taille
-- Tissu imperméable
-- Taille réglable
 - Isolation : 60 g/m²
-- Genoux articulés
 - Protège-poignet renforcé avec tête de marteau.
 
 [🛒 Achète-le!!]({{< param buyurl >}})

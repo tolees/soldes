@@ -28,16 +28,16 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Doublure textile.
 - Tige textile avec empiècements en matière synthétique.
-- Chaussant standard.
 - Semelle extérieure Traxion à crampons.
+- Poids : 373 g (pointure 42 2/3).
+- Doublure textile.
+- Contient au moins 20 % de matériaux recyclés.
+- Membrane GORE-TEX.
 - Semelle intermédiaire en EVA.
 - Drop semelle intermédiaire : 7 mm (talon : 23 mm / avant-pied : 16 mm).
+- Chaussant standard.
 - Fermeture à lacets.
-- Membrane GORE-TEX.
-- Poids : 373 g (pointure 42 2/3).
-- Contient au moins 20 % de matériaux recyclés.
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})
 {{<world>}}B0CYVD6ZZK{{</world>}}

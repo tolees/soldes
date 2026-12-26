@@ -28,8 +28,8 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Sérums et fluides yeux
 - Marque loreal
+- Sérums et fluides yeux
 - Produits de beauté
 
 [🛒 Achète-le!!]({{< param buyurl >}})

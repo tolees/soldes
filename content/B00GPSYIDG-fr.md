@@ -28,9 +28,9 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Tête compatible valves Presta/Schrader
 - Base tripode composite
 - Accessoires Adaptateur valves Dunlop aiguille pour gonfler les ballons crochet de maintien du flexible
+- Tête compatible valves Presta/Schrader
 - Corps acier peint
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})

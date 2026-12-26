@@ -28,9 +28,9 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
+- Capacité 45L
+- Capacité 45L
 - Dimensions (LATBP30) : H:45cmx L:32cmx P:24cm
-- Capacité 45L
-- Capacité 45L
 - idéale pour la pratique des sports aquatiques
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})

@@ -28,10 +28,10 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
+- Idéal pour les loisirs et lextérieur
+- Fabrication de qualité supérieure pour une longue durée de vie
 - Style bootcut intemporel
 - Coupe optimale pour un look bottine
-- Fabrication de qualité supérieure pour une longue durée de vie
-- Idéal pour les loisirs et lextérieur
 - Matière douce et agréable
 
 [🛒 Achète-le!!]({{< param buyurl >}})

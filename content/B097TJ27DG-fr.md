@@ -29,8 +29,8 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 ℹ️:
 
 - Enfiler
-- Inserts perforés sur la pointe
 - Nike Court Vision Alta Womens Shoes
+- Inserts perforés sur la pointe
 - Semelle intercalaire surélevée en mousse
 - Plat
 - Languette ultra rembourrée

@@ -29,8 +29,8 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 ℹ️:
 
 - Feutre à bille Pentel R56
-- Ecriture douce, grand confort décriture
 - Pointe en plastique de 0,6mm
+- Ecriture douce, grand confort décriture
 - Encre verte
 
 [🛒 Achète-le!!]({{< param buyurl >}})

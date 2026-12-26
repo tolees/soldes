@@ -28,11 +28,11 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Matériau de semelle : Caoutchouc
 - Doublure : Synthétique
-- Semelle intérieure : Synthétique
 - Type de talons : Plat
+- Semelle intérieure : Synthétique
 - Dessus : Cuir
+- Matériau de semelle : Caoutchouc
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})
 {{<world>}}B0792HCXMR{{</world>}}

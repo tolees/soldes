@@ -28,10 +28,10 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
+- Echelle de densité de 1,5 à 9 diaphs
 - Idéal pour des vidéos au loook cinéma
 - Permet dutiliser un bouchon optique dune taille supérieure au filtre
 - Vis spéciale pour des réglages de densité fluides et précis
-- Echelle de densité de 1,5 à 9 diaphs
 - Bague exclusive compatible grand-angle
 
 [🛒 Achète-le!!]({{< param buyurl >}})

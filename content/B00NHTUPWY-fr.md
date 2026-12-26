@@ -28,10 +28,10 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
+- Adhésif repositionable 204 x 83 cm
+- Pose facile/Autocollant
 - Stickers muraux/Stickers décoration
 - Vinyl
-- Pose facile/Autocollant
-- Adhésif repositionable 204 x 83 cm
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})
 {{<world>}}B00NHTUPWY{{</world>}}

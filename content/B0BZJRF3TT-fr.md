@@ -28,9 +28,9 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
+- 2 ans de Garantie Internationale
 - Taille taille unique
 - Vert
-- 2 ans de Garantie Internationale
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B0BZJRF3TT{{</world>}}

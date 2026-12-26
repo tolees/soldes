@@ -30,8 +30,8 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 - Couleur : blanc
 - Marque : Puma
-- Femme > Chaussures > Sneakers
 - Référence : 370325-02-41
+- Femme > Chaussures > Sneakers
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B07JH1LDYJ{{</world>}}

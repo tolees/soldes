@@ -28,11 +28,11 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Poches à empiècements renforcées par des rivets, poche à monnaie à lintérieur de la ceinture
 - Poches dos
+- Poches à empiècements renforcées par des rivets, poche à monnaie à lintérieur de la ceinture
 - Offre du confort
-- Étiquette G-STAR au dos, en tissu de papier imitant le cuir
 - Braguette à boutons
+- Étiquette G-STAR au dos, en tissu de papier imitant le cuir
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B0CKBYCNZ5{{</world>}}

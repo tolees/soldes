@@ -28,11 +28,11 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
+- Disponible dans 6 teintes modulables pour toutes les carnations.
+- Formulée avec un mélange de vitamines E et B5 pour offrir jusquà 24 heures dhydratation
 - Texture fraîche et ultra sensorielle
 - Glow* effet peau nue (*éclat)
 - Formule composée à 98 % dingrédients naturels
-- Disponible dans 6 teintes modulables pour toutes les carnations.
-- Formulée avec un mélange de vitamines E et B5 pour offrir jusquà 24 heures dhydratation
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B0DQQ5PHT5{{</world>}}

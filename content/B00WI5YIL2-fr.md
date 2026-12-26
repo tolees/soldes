@@ -28,9 +28,9 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
+- Figurine réalisée à la main.
 - Conçue par un artiste. Article mondialement reconnu pour sa qualité.
 - Enesco gift-manufacturing est un chef de file dans le domaine de la décoration intérieure depuis plus de 50 ans.
-- Figurine réalisée à la main.
 - Figurine parfaite pour une collection ou à offrir en cadeau.
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})

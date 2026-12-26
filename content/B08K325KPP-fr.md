@@ -28,12 +28,12 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Éclairage instantané, dès lallumage
-- Éclairage instantané, dès lallumage
-- Lumière blanche et froide
-- Lumière blanche et froide
 - Ampoule LED longue durée de vie
+- Lumière blanche et froide
 - Meilleur pour votre portefeuille et pour la planète
+- Lumière blanche et froide
+- Éclairage instantané, dès lallumage
+- Éclairage instantané, dès lallumage
 - Indice de rendu des couleurs élevé (IRC>80), pour des couleurs éclatantes
 - Indice de rendu des couleurs élevé (IRC>80), pour des couleurs éclatantes
 - Ampoule LED longue durée de vie

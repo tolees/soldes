@@ -28,13 +28,13 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Uni
+- À enfiler
 - 75% Coton, 23% Polyester, 2% Élasthanne
-- Chaussettes
+- Coton
+- Uni
 - Coton
 - Lavage en machine
-- À enfiler
-- Coton
+- Chaussettes
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B07VFW7PL7{{</world>}}

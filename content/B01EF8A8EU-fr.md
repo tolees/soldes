@@ -28,12 +28,12 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Nombreux accessoires : lamelles, pince, mélangeur, boite de Petri, micro-trancheuse
-- Nécessite 2 piles LR06 (non incluses)
 - 3 tailles de grossissement : 100X / 250X / 1000X
-- Chaque activité est expliquée en détails,
+- Nombreux accessoires : lamelles, pince, mélangeur, boite de Petri, micro-trancheuse
 - 50 activités scientifiques et amusantes,
 - Oculaires en verre
+- Chaque activité est expliquée en détails,
+- Nécessite 2 piles LR06 (non incluses)
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})
 {{<world>}}B01EF8A8EU{{</world>}}

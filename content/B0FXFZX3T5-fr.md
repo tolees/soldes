@@ -29,8 +29,8 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 ℹ️:
 
 - Coupe standard
-- CLIMACOOL
 - 100 % polyester (recyclé)
+- CLIMACOOL
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B0FXFZX3T5{{</world>}}

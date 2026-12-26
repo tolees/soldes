@@ -30,14 +30,14 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 - Papier adapté au dessin et aux activités créatives, facile à manipuler et à plier
 - Bloc collé en tête
-- La siguiente información se aplica a cada unidad del paquete
-- Grammage : 200g/m2
-- Rigide et résistant
-- Certifié FSC
 - Taille : A3 29,7 x 42 cm
+- Certifié FSC
 - Sans acide
 - Fabriqué en France
+- La siguiente información se aplica a cada unidad del paquete
 - Les informations ci-dessous sappliquent à chaque unité du pack
+- Grammage : 200g/m2
+- Rigide et résistant
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B0CH2G3YFY{{</world>}}

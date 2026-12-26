@@ -28,11 +28,11 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Coupe slim
-- Construction à 5 poches classique
-- Détails de branding subtils
-- Coutures renforcées pour plus de durabilité
 - Fermeture par bouton et zip
+- Coutures renforcées pour plus de durabilité
+- Coupe slim
+- Détails de branding subtils
+- Construction à 5 poches classique
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})
 {{<world>}}B0B6CTBLQY{{</world>}}

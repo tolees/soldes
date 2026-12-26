@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Risk Jeu de Société Stratégique et Immersif Jeu de Plateau de Conquête avec Missions et Armées Version Française pour Enfants dès 10 Ans Filles Garçons et Adultes'
-date: 2026-12-19 22:05:34
+date: 2026-12-25 07:23:41
 image: 'https://m.media-amazon.com/images/I/51anAIPzWHL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -12,14 +12,14 @@ tags: [ '🇫🇷', ]
 actualPrice: 33.99 EUR
 currency: EUR
 price: 33.99
-comparePrice: 44.99 EUR
+comparePrice: 49.99 EUR
 prodname: 'Risk Jeu de Société Stratégique et Immersif Jeu de Plateau de Conquête avec Missions et Armées Version Française pour Enfants dès 10 Ans Filles Garçons et Adultes'
 country: 'fr'
 flag: '🇫🇷'
 brand: ''
 buyurl: 'https://www.amazon.fr/dp/B01ALHAIWG/?tag=tolees0d-21'
-descuento: '24.45'
-average: '31.990000000000002'
+descuento: '32.01'
+average: '32.656666666666666'
 ---
 
 C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:

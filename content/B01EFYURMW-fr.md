@@ -28,11 +28,11 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Système bipolaire auto-alimentée jetable stérile pour la cauterizzazione de petits pots
 - Température sur la pointe de 800 °c
-- Pile alcaline interne à longue durée de vie (environ 60 minutes)
 - Longueur : 18 cm
+- Système bipolaire auto-alimentée jetable stérile pour la cauterizzazione de petits pots
 - Poids : 65 g
+- Pile alcaline interne à longue durée de vie (environ 60 minutes)
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B01EFYURMW{{</world>}}

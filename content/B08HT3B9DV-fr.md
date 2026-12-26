@@ -28,10 +28,10 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Indice de rendu des couleurs élevé (IRC>80), pour des couleurs éclatantes
 - Meilleur pour votre portefeuille et pour la planète
 - Éclairage instantané, dès lallumage
 - Ampoule LED longue durée de vie
+- Indice de rendu des couleurs élevé (IRC>80), pour des couleurs éclatantes
 - Retrouvez la lumière blanche et chaude des ampoules à incandescence
 
 [🛒 Achète-le!!]({{< param buyurl >}})

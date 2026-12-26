@@ -28,16 +28,16 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Contient au moins 20 % de matériaux recyclés.
 - Semelle extérieure en caoutchouc Continental.
+- Système de laçage rapide.
+- Semelle intermédiaire en EVA.
+- Contient au moins 20 % de matériaux recyclés.
+- Poids : 238 g.
+- Chaussant standard.
 - Drop semelle intermédiaire : 8 mm (talon : 21 mm / avant-pied : 13 mm).
 - Outil de mesure de la pointure Adifit sur la semelle de propreté.
-- Chaussant standard.
-- Membrane GORE-TEX.
-- Semelle intermédiaire en EVA.
-- Système de laçage rapide.
 - Tige textile et synthétique avec empiècements résistant à labrasion.
-- Poids : 238 g.
+- Membrane GORE-TEX.
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})
 {{<world>}}B0CYXFPYCS{{</world>}}

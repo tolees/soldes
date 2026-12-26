@@ -28,13 +28,13 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Produit inflammable
-- Les informations ci-dessous sappliquent à chaque unité du pack
-- Dimensions: 5 x 22,5 x 8,9 cm
-- Contenu du packaging: Flacon 250 ml
-- Die folgenden Informationen gelten für jede Einheit pro Packung
-- Haute Tradition
 - Eau de Cologne, Naturelle Classique
+- Dimensions: 5 x 22,5 x 8,9 cm
+- Die folgenden Informationen gelten für jede Einheit pro Packung
+- Contenu du packaging: Flacon 250 ml
+- Haute Tradition
+- Les informations ci-dessous sappliquent à chaque unité du pack
+- Produit inflammable
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})
 {{<world>}}B0DRVZF6JS{{</world>}}

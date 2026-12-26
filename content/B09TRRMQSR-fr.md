@@ -28,13 +28,13 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Résultat longue tenue
 - Waterproof Formule enrichie en collagène et pigments noirs extrêmes
+- Cils démultipliés sans paquet
+- Résultat longue tenue
 - Propose la meilleure variété de produits
-- Mascara volume extrême sur-mesure
 - Haute qualité
 - Brosse fibres en zigzag qui capte tous les cils
-- Cils démultipliés sans paquet
+- Mascara volume extrême sur-mesure
 - Grande valeur.
 
 [🛒 Achète-le!!]({{< param buyurl >}})

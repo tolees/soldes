@@ -28,8 +28,8 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Amorti avancé
 - Tige synthétique
+- Amorti avancé
 - Chaussure de course
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})

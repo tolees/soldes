@@ -28,11 +28,11 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Matériau unique : Éthylène-acétate de vinyle
-- Matériau extérieur : Textile
-- Type de talon : Sans talon
 - Type de fermeture : Pas de fermeture
 - Matériau intérieur : Synthétique
+- Matériau unique : Éthylène-acétate de vinyle
+- Type de talon : Sans talon
+- Matériau extérieur : Textile
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B0CB1S79RC{{</world>}}

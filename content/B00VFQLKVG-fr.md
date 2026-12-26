@@ -28,10 +28,10 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Made in Europe
 - Fabriquée en matériau Curv : extrêmement résistant et incroyablement léger
-- Garantie 10 ans internationale
 - Design unique assurant labsorption des chocs dans les angles
+- Garantie 10 ans internationale
+- Made in Europe
 - Composants ultra légers et dun grand confort
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})

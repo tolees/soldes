@@ -29,10 +29,10 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 ℹ️:
 
 - Autocollant et gommette geometrique
-- Papier
-- Blanc
 - Sticker et autocollant
 - Gommettes rouleau Rond Ø 15 mm Blanc x 2 832 - Apl
+- Blanc
+- Papier
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B007ORILDA{{</world>}}

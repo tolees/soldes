@@ -28,11 +28,11 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Partie extérieure : 100 % polyester (recyclé). Partie intérieure : 100 % polyester (recyclé).
 - Poches zippées pour les mains.
-- Base à cordon de serrage élastique ajustable.
 - Zip sur toute la longueur, col montant et capuche.
+- Base à cordon de serrage élastique ajustable.
 - CLIMAPROOF.
+- Partie extérieure : 100 % polyester (recyclé). Partie intérieure : 100 % polyester (recyclé).
 - Coupe standard.
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})

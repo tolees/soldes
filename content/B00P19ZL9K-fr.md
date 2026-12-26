@@ -29,9 +29,9 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 ℹ️:
 
 - Comfort wide
-- Genuine Leather
-- stretchy Scuba Material facilitates the entry
 - Stitchdown-Style: Durable, flexible properties and perfect fit
+- stretchy Scuba Material facilitates the entry
+- Genuine Leather
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B00P19ZL9K{{</world>}}

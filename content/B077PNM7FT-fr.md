@@ -28,12 +28,12 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Straight fit
-- Zip fly
-- Wrinkle-free stretch cotton blend fabric
-- Signature Khaki Straight
 - Refined chino pants with no wrinkle technology
+- Straight fit
 - Flexible Comfort Waistband
+- Zip fly
+- Signature Khaki Straight
+- Wrinkle-free stretch cotton blend fabric
 - Welt pockets
 
 [🛒 Achète-le!!]({{< param buyurl >}})

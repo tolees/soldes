@@ -28,8 +28,8 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- ce qui constitue un pas vers un avenir meilleur
 - la tige de cette chaussure est fabriquée avec au moins 20 % de matériaux recyclés
+- ce qui constitue un pas vers un avenir meilleur
 - La tige en cuir de qualité supérieure
 
 [🛒 Achète-le!!]({{< param buyurl >}})

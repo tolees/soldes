@@ -28,11 +28,11 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Élastique.
-- Confortables.
 - Doux.
-- En coton.
+- Élastique.
 - Pullover.
+- En coton.
+- Confortables.
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})
 {{<world>}}B07C2CF6TT{{</world>}}

@@ -29,10 +29,10 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 ℹ️:
 
 - Lame interchangeable Kraftform Kompakt VDE pour vis PlusMinus à fente/Phillips
-- Lempreinte Black Point optimise la précision et la protection anticorrosion
+- Emmanchement hexagonal 9 mm, avec chanfrein dentrée
 - Lame à diamètre réduit et isolation protectrice intégrée
 - Isolée, testée unitairement conformément à la norme IEC 60900
-- Emmanchement hexagonal 9 mm, avec chanfrein dentrée
+- Lempreinte Black Point optimise la précision et la protection anticorrosion
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B0D1G1WZWB{{</world>}}

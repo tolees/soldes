@@ -28,11 +28,11 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Étiquette G-STAR au dos, en papier ressemblant à du cuir
 - Offre du confort
 - Braguette zippée
 - 5 poches
 - Une allure originale
+- Étiquette G-STAR au dos, en papier ressemblant à du cuir
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})
 {{<world>}}B0CRZD72FB{{</world>}}

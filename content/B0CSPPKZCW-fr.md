@@ -28,8 +28,8 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Chaussures sportives/baskets de course
 - Dessus en cuir avec combinaison de matériaux et de couleurs
+- Chaussures sportives/baskets de course
 - Talon de couleur contrastée avec logo 1973
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})

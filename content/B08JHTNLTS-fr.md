@@ -28,8 +28,8 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Sexe cible : unisexe
 - 33016125400
+- Sexe cible : unisexe
 - Filtres Revlon Nutri Color 400/Tangerine 240 ml
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})

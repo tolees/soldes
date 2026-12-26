@@ -28,9 +28,9 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Inserts perforés sur la pointe
 - Semelle intermédiaire en mousse
 - Col rembourré coupe basse
+- Inserts perforés sur la pointe
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})
 {{<world>}}B09SWNGW4P{{</world>}}

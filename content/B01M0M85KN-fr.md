@@ -28,9 +28,9 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Texture : Fluide.
 - Genre : Femme.
 - Contenance : 30 ml.
+- Texture : Fluide.
 - Maquillage : Fond de Teint.
 
 [🛒 Achète-le!!]({{< param buyurl >}})

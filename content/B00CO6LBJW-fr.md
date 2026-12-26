@@ -28,8 +28,8 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Fourni avec 2 mines 0,7mm HB
 - Lot de 12 porte-mines rechargeables FIESTA
+- Fourni avec 2 mines 0,7mm HB
 - Corps rouge avec embase caoutchouc antidérapante pour plus de confort
 - Utilise et se recharge en mines 0,7mm
 - Muni dune gomme et agrafe

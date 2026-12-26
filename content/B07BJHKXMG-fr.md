@@ -28,10 +28,10 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Offre du confort
-- Poches devant d’inspiration cargo
-- Base ajustable
 - Poches à rabat boutonné au dos
+- Offre du confort
+- Base ajustable
+- Poches devant d’inspiration cargo
 - Braguette zippée
 
 [🛒 Achète-le!!]({{< param buyurl >}})

@@ -31,8 +31,8 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 - Moniteur de bureau
 - Webcam
 - LED Full HD
-- 60,5 cm
 - Technologie IPS
+- 60,5 cm
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B0DVZRN25B{{</world>}}

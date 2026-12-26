@@ -28,12 +28,12 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Batterie rechargeable avec une autonomie de jusquà 15 heures par charge.
-- Accéléromètre et gyroscope pour un meilleur contrôle des mouvements.
-- Manette bluetooth avec une portée de plus de 9 mètres.
-- Ne comprends pas de détecteur NFC, ni de vibration HD Rumble.
 - Sous licence officielle Nintendo
+- Batterie rechargeable avec une autonomie de jusquà 15 heures par charge.
+- Ne comprends pas de détecteur NFC, ni de vibration HD Rumble.
+- Accéléromètre et gyroscope pour un meilleur contrôle des mouvements.
 - Works with Nintendo Switch 2. C button not available
+- Manette bluetooth avec une portée de plus de 9 mètres.
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B08R8WK7FR{{</world>}}

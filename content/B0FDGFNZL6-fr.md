@@ -28,12 +28,12 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
+- Drapeau Tommy Hilfiger brodé sur la poitrine
+- Poignets arrondis à un bouton
 - Popeline de pur coton
 - Standard
 - Col boutonné
 - Branding Tommy Hilfiger
-- Drapeau Tommy Hilfiger brodé sur la poitrine
-- Poignets arrondis à un bouton
 - Bande emblématique à lintérieur du col
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})

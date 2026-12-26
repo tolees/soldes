@@ -28,9 +28,9 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Doublure réfléchissante Omni-Heat.
 - Tissu Cordura. Construction Omni-Tech imperméable et respirante. Isolation de 200 g
 - Semelle intermédiaire légère Techlite pour un confort durable, un amorti supérieur et un retour dénergie élevé
+- Doublure réfléchissante Omni-Heat.
 - Caoutchouc de traction Omni-Grip non marquant
 
 [🛒 Achète-le!!]({{< param buyurl >}})

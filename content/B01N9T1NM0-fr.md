@@ -29,9 +29,9 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 ℹ️:
 
 - DRIVER Cutter avec curseur et aileron
+- Pour ouvrir des cartons, rainurer du carton épais et retirer les couvercles de boîtes.
 - Guide de lame trempé
 - avec verrouillage automatique de la lame (coulisse)
-- Pour ouvrir des cartons, rainurer du carton épais et retirer les couvercles de boîtes.
 - Poignée en élastomère avec une fonction unique de tournevis.
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})

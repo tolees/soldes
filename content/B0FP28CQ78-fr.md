@@ -29,8 +29,8 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 ℹ️:
 
 - Respirant
-- Slip-Ins
 - Ajustement de la voûte
+- Slip-Ins
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})
 {{<world>}}B0FP28CQ78{{</world>}}

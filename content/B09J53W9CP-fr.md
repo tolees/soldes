@@ -29,9 +29,9 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 ℹ️:
 
 - Huile de Coco, vitamines C et E
-- Crème teintée, composition simplifiée
 - Teint unifié et lumineux
 - Embellisseur
+- Crème teintée, composition simplifiée
 - Texture fluide, embout précision
 - Hydratation 24H en profondeur
 - Amélioration de la qualité de la peau

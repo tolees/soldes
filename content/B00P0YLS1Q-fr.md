@@ -28,19 +28,19 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Pour tout défaut produit, tube prolongateur rouge manquant notamment, merci de contacter les équipes WD-40 directement, via le formulaire de contact de notre site internet
-- IDEAL EN CONDITIONS SECHE
 - sèche rapidement
-- PROPRIÉTÉS ANTI-ÉCLABOUSSURES : adhère et lubrifie sans projection. Evite ainsi de salir votre moto et votre équipement.
-- SYSTEME DE VAPORISATION LARGE
-- adhère et lubrifie sans projections
-- LUBRIFICATION ET PROTECTION LONGUE DURÉE
-- PAS DE DATE LIMITE DUTILISATION la date imprimée sous l’aérosol est sa date de production
+- Pour tout défaut produit, tube prolongateur rouge manquant notamment, merci de contacter les équipes WD-40 directement, via le formulaire de contact de notre site internet
 - LUBRIFIANT IDÉAL POUR LES CONDITIONS SÈCHES : il empêche les poussières et le sable dadhérer
 - ODEUR AGREABLE DE CHEWING GUM
+- IDEAL EN CONDITIONS SECHE
 - SÈCHE RAPIDEMENT
-- COMPATIBLE AVEC LES JOINTS TORIQUES EN O, X et Z
 - idéal en conditions sèches
+- SYSTEME DE VAPORISATION LARGE
+- PAS DE DATE LIMITE DUTILISATION la date imprimée sous l’aérosol est sa date de production
+- COMPATIBLE AVEC LES JOINTS TORIQUES EN O, X et Z
+- adhère et lubrifie sans projections
+- LUBRIFICATION ET PROTECTION LONGUE DURÉE
+- PROPRIÉTÉS ANTI-ÉCLABOUSSURES : adhère et lubrifie sans projection. Evite ainsi de salir votre moto et votre équipement.
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B00P0YLS1Q{{</world>}}

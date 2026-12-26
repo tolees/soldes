@@ -28,8 +28,8 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Scie en forme darc pour un sciage spécial grande capacité (troncs darbres etc.)
 - Avec 1 lame pour le bois vert et 1 lame de scie à métaux
+- Scie en forme darc pour un sciage spécial grande capacité (troncs darbres etc.)
 - Système simple de remplacement de lame
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})

@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'CASIO COLLECTION Montre Résistance à l eau Fonctions multiples Résistance aux chocs Éclairage LED Casio Montres Bracelet MTP-1314PD-1AVEF'
-date: 2026-12-20 10:28:28
+date: 2026-12-25 10:44:16
 image: 'https://m.media-amazon.com/images/I/517LJH3bXWL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -9,17 +9,17 @@ author: 'tole.es'
 slug: 'B00JOBHG44-fr CASIO COLLECTION Montre Résistance à l eau Fonctions...'
 sku: 'B00JOBHG44-fr'
 tags: [ '🇫🇷', ]
-actualPrice: 29.99 EUR
+actualPrice: 29.59 EUR
 currency: EUR
-price: 29.99
-comparePrice: 35.88 EUR
+price: 29.59
+comparePrice: 49.9 EUR
 prodname: 'CASIO COLLECTION Montre Résistance à l eau Fonctions multiples Résistance aux chocs Éclairage LED Casio Montres Bracelet MTP-1314PD-1AVEF'
 country: 'fr'
 flag: '🇫🇷'
 brand: ''
 buyurl: 'https://www.amazon.fr/dp/B00JOBHG44/?tag=tolees0d-21'
-descuento: '16.42'
-average: '29.99'
+descuento: '40.70'
+average: '29.79'
 ---
 
 Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:

@@ -28,11 +28,11 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Slim
-- Hand Wash Only
-- Manche longue
 - 100% Polyester
+- Hand Wash Only
+- Slim
 - Fermeture: Fermeture éclair
+- Manche longue
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})
 {{<world>}}B07W4SWZ46{{</world>}}

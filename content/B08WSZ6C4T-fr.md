@@ -29,9 +29,9 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 ℹ️:
 
 - Sans arômes artificiels ajoutés Pas de conservateurs artificiels ajoutés
-- Vitamine D & E
-- 100% complet et équilibré
 - Pas de colorants, même goût délicieux
+- 100% complet et équilibré
+- Vitamine D & E
 - Source dacides gras oméga 6
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})

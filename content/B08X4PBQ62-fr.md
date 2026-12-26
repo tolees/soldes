@@ -28,11 +28,11 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
+- Cadran Sunray noir
+- Résistance à leau 5 ATM Peut être portée sous la douche ou lors de la nage, mais pas lors de plongée sous-marine
 - Mouvement multifonction à quartz
 - Bracelet en cuir noir façon croco
 - Épaisseur du boîtier 10,25mm, Diamètre du boîtier 43.5 mm
-- Cadran Sunray noir
-- Résistance à leau 5 ATM Peut être portée sous la douche ou lors de la nage, mais pas lors de plongée sous-marine
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})
 {{<world>}}B08X4PBQ62{{</world>}}

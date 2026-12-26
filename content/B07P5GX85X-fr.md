@@ -29,8 +29,8 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 ℹ️:
 
 - Facile à utiliser
-- Vendu dans chaque
 - Pour moto série SF Système de communication Bluetooth
+- Vendu dans chaque
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B07P5GX85X{{</world>}}

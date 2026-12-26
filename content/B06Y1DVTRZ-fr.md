@@ -28,12 +28,12 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- [duree de vie] longue durée de vie
-- [installation] installation toutes positions
-- Courant de court-circuit: 630 A
-- [auto-decharge] faible auto-décharge
-- [maintenance] aucune maintenance
 - [technologie] technologie agm pour recombinaison éfficace des gaz (vrla)
+- [maintenance] aucune maintenance
+- Courant de court-circuit: 630 A
+- [installation] installation toutes positions
+- [auto-decharge] faible auto-décharge
+- [duree de vie] longue durée de vie
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B06Y1DVTRZ{{</world>}}

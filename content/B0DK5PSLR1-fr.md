@@ -30,9 +30,9 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 - Une copie de la bande originale du jeu par Berlinist, sur CD et en téléchargement numérique.
 - Neva est un jeu daction-aventure riche en émotions, créé par léquipe visionnaire de GRIS.
-- Neva : Devolver Deluxe inclura les objets exclusifs suivants, en plus du jeu physique :
-- Une boîte de collection qui contient tous les éléments
 - Un magnifique artbook broché de 88 pages présentant des concepts et des illustrations du jeu.
+- Une boîte de collection qui contient tous les éléments
+- Neva : Devolver Deluxe inclura les objets exclusifs suivants, en plus du jeu physique :
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B0DK5PSLR1{{</world>}}

@@ -28,10 +28,10 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
+- Haute résistance
 - Conformité :
 - Imperméable
 - Ne brûle pas
-- Haute résistance
 - Léger et confortable
 
 [🛒 Achète-le!!]({{< param buyurl >}})

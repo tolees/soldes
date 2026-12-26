@@ -28,11 +28,11 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
+- Coupe compensée
+- Skech-Air
 - Doré
 - Collab
 - Mousse à mémoire de forme refroidie par air
-- Coupe compensée
-- Skech-Air
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B0DW9FQKSR{{</world>}}
