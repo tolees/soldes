@@ -28,8 +28,8 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Niveau de résistance à leau : non étanche
 - Largeur de la chaussure : moyenne
+- Niveau de résistance à leau : non étanche
 - Forme du talon : pas de talon
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})

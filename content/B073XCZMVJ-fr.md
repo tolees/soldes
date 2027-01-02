@@ -28,11 +28,11 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
+- Resistance a leau 5 ATM
+- Lacoste 12.12 inspiré Polo
 - Trotteuse colorée
 - Chiffres faciles à lire
-- Lacoste 12.12 inspiré Polo
 - Bracelet en silicone Petit Piqué
-- Resistance a leau 5 ATM
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B073XCZMVJ{{</world>}}

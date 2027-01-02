@@ -28,10 +28,10 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Résistant aux chocs et éraflures
 - Résistant aux conditions extérieures
-- Séchage rapide
+- Résistant aux chocs et éraflures
 - Type dajustement: Coupe universelle
+- Séchage rapide
 - Excellent pouvoir couvrant
 - Brillance longue durée
 

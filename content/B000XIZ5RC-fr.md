@@ -28,11 +28,11 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Dimensions: 68x160x290mm
 - Conviennent pour le béton, la maçonnerie et la brique silico-calcaire
-- Diamètre : 68 millimètres
 - Composants inclus : un foret à béton SDS-max
 - Progression de travail agressive et fonctionnement silencieux grâce à l’agencement asymétrique des dents
+- Diamètre : 68 millimètres
+- Dimensions: 68x160x290mm
 - Fabriqué en Allemagne
 
 [🛒 Achète-le!!]({{< param buyurl >}})

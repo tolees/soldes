@@ -28,9 +28,9 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- 8 simulation dampli classique
 - Chorus, Phaser, Delay, Hall
 - Pédale rechargeable multi-effets
+- 8 simulation dampli classique
 - Loading IR via logiciel
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})

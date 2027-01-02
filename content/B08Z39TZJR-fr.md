@@ -29,8 +29,8 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 ℹ️:
 
 - Confortable
-- Ceinture élastique
 - Belle matière
+- Ceinture élastique
 - Lot de 3
 
 [🛒 Achète-le!!]({{< param buyurl >}})

@@ -28,11 +28,11 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Type de talons: Appartement
 - Matériau de semelle: Caoutchouc, caoutchouc recyclé
+- Type de talons: Appartement
 - Hauteur de la tige : Ankle
-- Largeur de la chaussure: Moyen
 - Dessus : Cuir
+- Largeur de la chaussure: Moyen
 - Fermeture : À enfiler
 
 [🛒 Achète-le!!]({{< param buyurl >}})

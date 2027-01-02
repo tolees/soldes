@@ -28,9 +28,9 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Matériau de semelle: Caoutchouc
 - Doublure: Textile
 - Semelle intérieure: Synthetic
+- Matériau de semelle: Caoutchouc
 - Dessus: Smooth Leather
 
 [🛒 Achète-le!!]({{< param buyurl >}})

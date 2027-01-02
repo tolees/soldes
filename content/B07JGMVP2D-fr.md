@@ -30,9 +30,9 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 - Contenu de la livraison : PSR Select, 12 embouts de tournevis standard, coffret de transport
 - Chargeur micro USB
+- Puissant pour le bricolage - Plus de 90 vis avec 1 batterie
 - Voyant LED – sens de rotation et indicateur détat de la batterie
 - Choisissez facilement le foret – EasySelect 12 forets intégrés différents
-- Puissant pour le bricolage - Plus de 90 vis avec 1 batterie
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})
 {{<world>}}B07JGMVP2D{{</world>}}

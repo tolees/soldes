@@ -28,9 +28,9 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Semelle intérieure : Synthetic
-- Doublure : Textile
 - Dessus : Smooth Leather
+- Doublure : Textile
+- Semelle intérieure : Synthetic
 - Matériau de semelle : Synthetic
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})

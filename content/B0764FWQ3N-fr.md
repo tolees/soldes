@@ -29,12 +29,12 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 ℹ️:
 
 - Avec bouton interrupteur On/off
-- Figurine avec lampe LED
-- Matière souple
 - Sans fil, fonctionne avec 3 piles AAA non incluses
 - Eclairage progressif ou rapide
-- Produit officiel et de qualité
+- Figurine avec lampe LED
 - Lampe LED Ronflex 3D de 25cm
+- Produit officiel et de qualité
+- Matière souple
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B0764FWQ3N{{</world>}}

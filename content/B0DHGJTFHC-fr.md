@@ -28,9 +28,9 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
+- Chaussant standard.
 - Tige en cuir enduit.
 - Doublure textile.
-- Chaussant standard.
 - Fermeture à lacets.
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})

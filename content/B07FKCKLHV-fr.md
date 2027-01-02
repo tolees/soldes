@@ -28,11 +28,11 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Ras du cou
-- Department: Homme
-- Ajustement régulier
 - Logo Nike sur le devant
+- Ras du cou
 - Tissu doux
+- Ajustement régulier
+- Department: Homme
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B07FKCKLHV{{</world>}}

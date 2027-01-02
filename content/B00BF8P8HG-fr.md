@@ -29,9 +29,9 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 ℹ️:
 
 - Le poids du colis de larticle: 400 g
+- Pour toilette
 - Avec support
 - idet
-- Pour toilette
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})
 {{<world>}}B00BF8P8HG{{</world>}}

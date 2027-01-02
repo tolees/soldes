@@ -30,8 +30,8 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 - Fermeture éclair
 - Nous vous recommandons de commander une taille au-dessus de votre taille habituelle
-- Polyamides recyclé
 - Lavage en machine
+- Polyamides recyclé
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})
 {{<world>}}B09VTJ8ZYT{{</world>}}

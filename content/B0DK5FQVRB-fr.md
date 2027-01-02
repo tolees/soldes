@@ -30,9 +30,9 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 - Avant plissé
 - Poches dos carrées, fermeture à bouton
-- Braguette zippée
 - Lourlet de la jambe se replie, il nest pas fixe
 - Poches structurées à empiècements avec poche à monnaie intégrée
+- Braguette zippée
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B0DK5FQVRB{{</world>}}

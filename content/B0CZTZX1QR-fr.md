@@ -28,14 +28,14 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Emmanchures tombantes.
-- 70 % coton, 30 % polyester (recyclé).
+- Bords-côtes aux poignets et à la base.
 - Poche kangourou.
 - Pan arrière légèrement plus court.
-- Bords-côtes aux poignets et à la base.
-- Capuche réglable par cordon de serrage.
-- Contient au moins 70 % de matériaux recyclés et renouvelables.
+- Emmanchures tombantes.
 - Coupe standard.
+- 70 % coton, 30 % polyester (recyclé).
+- Contient au moins 70 % de matériaux recyclés et renouvelables.
+- Capuche réglable par cordon de serrage.
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B0CZTZX1QR{{</world>}}

@@ -28,16 +28,16 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Conçu et développé en Europe - Fabriqué en Chine.
-- Alimentation : 3 piles LR14 / C de 1,5V (non incluses)
-- 4 flippers (leviers) et 5 bumpers (obstacles)
-- Un flipper de table électronique avec un superbe design Spider-Man! Jouez seul ou défiez vos amis!
-- Musique, effets sonores et lumineux comme dans un vrai jeu de flipper
-- 2 supports pour avoir langle parfait pour jouer.
-- 1 balle à lintérieur
 - Bouton de réinitialisation et possibilité de couper la musique
-- Garantie : 2 ans.
+- Conçu et développé en Europe - Fabriqué en Chine.
+- Musique, effets sonores et lumineux comme dans un vrai jeu de flipper
+- 4 flippers (leviers) et 5 bumpers (obstacles)
+- Alimentation : 3 piles LR14 / C de 1,5V (non incluses)
+- 2 supports pour avoir langle parfait pour jouer.
 - Score numérique: affichage du score le plus élevé sur lécran LCD
+- Un flipper de table électronique avec un superbe design Spider-Man! Jouez seul ou défiez vos amis!
+- Garantie : 2 ans.
+- 1 balle à lintérieur
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B087V7YJ1J{{</world>}}

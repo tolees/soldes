@@ -28,9 +28,9 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Doublure : tissu
-- Tige : daim et nubuck
 - Matériau de la semelle : cuir synthétique
+- Tige : daim et nubuck
+- Doublure : tissu
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B0031MAHUC{{</world>}}

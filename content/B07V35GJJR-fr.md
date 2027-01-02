@@ -28,10 +28,10 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- La graisse à traire Parasol enrichie au monoï de Tahiti avec accélérateur de bronzage permet dobtenir un bronzage doré, intense et durable. Ce produit ne protège pas du soleil
 - Conforme à la loi de Hawaï pour la protection des fonds Marins (Sans etylhexyl metoxycinnamate et sans benzophenone-3)
-- Monoï de Tahiti Appellation dorigine. Ultra bronzante. Hydrate et satine la peau. Texture fluide. Sans parabène, sans alcool, résiste à leau
+- La graisse à traire Parasol enrichie au monoï de Tahiti avec accélérateur de bronzage permet dobtenir un bronzage doré, intense et durable. Ce produit ne protège pas du soleil
 - Produit 100% élaboré, fabriqué et conditionné en France et développé sous contrôle pharmaceutique
+- Monoï de Tahiti Appellation dorigine. Ultra bronzante. Hydrate et satine la peau. Texture fluide. Sans parabène, sans alcool, résiste à leau
 - Flacon spray 175ml. Non testé sur les animaux. Durée dutilisation après ouverture: 12 mois
 
 [🛒 Achète-le!!]({{< param buyurl >}})

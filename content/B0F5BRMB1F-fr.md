@@ -28,8 +28,8 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- À la cheville
 - Col bas
+- À la cheville
 - Non résistant à leau
 
 [🛒 Achète-le!!]({{< param buyurl >}})

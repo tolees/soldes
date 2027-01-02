@@ -28,10 +28,10 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- matériau très robuste
 - look militaire élégant
-- haute qualité
 - dans un style vintage
+- matériau très robuste
+- haute qualité
 - Ceinture et bas de jambe avec cordon de serrage extra large
 
 [🛒 Achète-le!!]({{< param buyurl >}})

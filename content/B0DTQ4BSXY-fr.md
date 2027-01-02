@@ -28,8 +28,8 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Détails recherchés
 - Ergonomique
+- Détails recherchés
 - Confort maximal
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})

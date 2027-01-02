@@ -29,8 +29,8 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 ℹ️:
 
 - Sa pointe grasse permet une adhérence parfaite
-- Une gamme de couleurs intenses qui rehaussent et soulignent votre regard
 - Grâce à sa texture douce, souple et ultra-onctueuse, il glisse facilement et garantit une application précise
+- Une gamme de couleurs intenses qui rehaussent et soulignent votre regard
 - Formule waterproof longue tenue, ne seffrite pas et ne coule pas. Résiste à la chaleur et à la transpiration
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})

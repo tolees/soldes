@@ -29,10 +29,10 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 ℹ️:
 
 - Conseils dentretien : lavable en machine
+- Composition : 99 % coton 1 % élasthanne
 - Type de stretch : faible stretch
 - jean, pantalon, long
 - Coupe : droite
-- Composition : 99 % coton 1 % élasthanne
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B0D6NK5C5J{{</world>}}

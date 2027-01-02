@@ -29,10 +29,10 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 ℹ️:
 
 - Matière interne : Cuir
+- Matière externe : Cuir
 - Semelle interne : Cuir
 - Semelle externe : Caoutchouc
 - Type de fermeture : Scratch
-- Matière externe : Cuir
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})
 {{<world>}}B07NGX2PWL{{</world>}}

@@ -28,11 +28,11 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Bracelet cousu et rembourré
 - Tige en suède
-- Œillets redesignés
-- Logo PUMA N° 1 sur la languette
 - Fermeture à lacets pour un ajustement ideal
+- Logo PUMA N° 1 sur la languette
+- Œillets redesignés
+- Bracelet cousu et rembourré
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B09YXQ7GPP{{</world>}}

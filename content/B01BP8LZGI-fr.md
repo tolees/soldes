@@ -28,10 +28,10 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Angle basculement: 30º. Orientable: 351º.
-- Il inclut douille GU10 (direct à 220v). Sans transformateur
 - Perceuse: Ø80 mm (trou encastre plafond)
+- Il inclut douille GU10 (direct à 220v). Sans transformateur
 - Ampoule non incluse
+- Angle basculement: 30º. Orientable: 351º.
 - Matériel: aluminium. IP 20
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})

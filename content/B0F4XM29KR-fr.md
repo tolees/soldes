@@ -29,8 +29,8 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 ℹ️:
 
 - Matière rigide
-- Col chemise
 - Braguette à boutons
+- Col chemise
 - Motif à carreaux
 - Longueur regular
 

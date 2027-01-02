@@ -28,10 +28,10 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Style de plateforme
 - Vans Marque Sidestripe
-- Construction vulcanisée
 - Dessus à double couture pour plus de durabilité
+- Style de plateforme
+- Construction vulcanisée
 - Semelle extérieure gaufrée originale
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})

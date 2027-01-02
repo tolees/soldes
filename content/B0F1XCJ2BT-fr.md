@@ -30,9 +30,9 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 - Lacets
 - Doublure: Textile
-- Upper: Other Materials
-- Chaussant standard
 - Semelle: Autres Fibres
+- Chaussant standard
+- Upper: Other Materials
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})
 {{<world>}}B0F1XCJ2BT{{</world>}}

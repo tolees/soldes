@@ -29,8 +29,8 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 ℹ️:
 
 - Tige en cuir et cuir synthétique
-- Semelle en mousse avec amorti Max Air
 - Bande de roulement en caoutchouc
+- Semelle en mousse avec amorti Max Air
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B01CHAHJXQ{{</world>}}

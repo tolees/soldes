@@ -28,8 +28,8 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Poignée supérieure
 - Fermeture à glissière sur le dessus
+- Poignée supérieure
 - Bandoulière en tissu amovible et réglable
 
 [🛒 Achète-le!!]({{< param buyurl >}})

@@ -28,9 +28,9 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Fermeture: Enfiler
-- 100% polyester
 - Manche courte
+- 100% polyester
+- Fermeture: Enfiler
 - Type de col: Col une pièce
 
 [🛒 Achète-le!!]({{< param buyurl >}})

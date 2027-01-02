@@ -29,13 +29,13 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 ℹ️:
 
 - TAILLE: 2 lots : 2 x 1 kg, total 2 kg
-- IMPORTANT : La couleur de lemballage du produit peut varier
+- INTENSITÉ: 3/5
+- QUALITÉ: Emballé dans une atmosphère protectrice pour une fraîcheur optimale
+- 100% ARABICA
 - SOURCE: Torréfié et emballé en Belgique
 - FACILITÉ DUTILISATION: Convient à toutes les préparations selon la finesse de la mouture. Espresso = fine. Filtre = moyenne. Moka italienne = moyenne. Cafetière = grosse
 - CERTIFIÉ RAINFOREST ALLIANCE : Le café que nous utilisons pour ce produit est certifié Rainforest Alliance, ce qui signifie que non seulement il a bon goût, mais quil est également bon pour la planète. Lors de chaque achat, vous aidez des centaines dagriculteurs et leurs familles à travers le monde et vous contribuez à la protection de la planète : buvez mieux, agissez mieux
-- QUALITÉ: Emballé dans une atmosphère protectrice pour une fraîcheur optimale
-- 100% ARABICA
-- INTENSITÉ: 3/5
+- IMPORTANT : La couleur de lemballage du produit peut varier
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B07CGXZMT3{{</world>}}

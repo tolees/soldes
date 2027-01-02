@@ -28,11 +28,11 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Végétalien
 - Mousse à mémoire de forme refroidie par air
+- Végétalien
+- Glide-Step
 - Lavable en machine
 - Slip-Ins
-- Glide-Step
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})
 {{<world>}}B0DW9G4Z2B{{</world>}}

@@ -28,14 +28,14 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Lavage en machine
-- Classique
-- polyester
-- 100% Polyester
 - Uni
-- À capuche
+- Lavage en machine
 - Grande longueur
+- 100% Polyester
+- À capuche
+- Classique
 - Fermeture éclair
+- polyester
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B09VTHMG7F{{</world>}}

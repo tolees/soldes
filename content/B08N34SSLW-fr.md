@@ -28,10 +28,10 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Boutons-pression sur les côtés
-- __dimensions :__ 59 [h] x 56 [l] cm
 - __matière :__ matière éponge imprimée en coton
 - Logo ROXY
+- __dimensions :__ 59 [h] x 56 [l] cm
+- Boutons-pression sur les côtés
 - __Compartiments :__ poche kangourou sur le devant
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})

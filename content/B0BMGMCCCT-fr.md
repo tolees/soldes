@@ -28,10 +28,10 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Ne pas repasser
-- Manteau pour femme de la marque danoise VERO MODA
 - Les couleurs foncées doivent être lavées séparément
 - Manches : manches longues
+- Ne pas repasser
+- Manteau pour femme de la marque danoise VERO MODA
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})
 {{<world>}}B0BMGMCCCT{{</world>}}

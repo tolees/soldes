@@ -29,9 +29,9 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 ℹ️:
 
 - Se replient en un tour de main et se rangent dans la pochette fournie dans le kit
-- 2 Rideaux pare soleil occultants avec ventouses
-- Ventouses sécurisées sans aucun risque dingestion par vos enfants
 - Ecrans carrés, vitres arrières standards : 36 cm x 44 cm. 100% Polyester traité anti-UV
+- Ventouses sécurisées sans aucun risque dingestion par vos enfants
+- 2 Rideaux pare soleil occultants avec ventouses
 - Protection efficace les passagers et de votre habitacle contre le soleil et la chaleur avec ses 2 faces : noire et aluminium
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})

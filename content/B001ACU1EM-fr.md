@@ -29,9 +29,9 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 ℹ️:
 
 - Matériau unique : 100% EVA
-- Type de fermeture : Lacet
 - Type de talon : Plat
 - Matériau extérieur :Cuir
+- Type de fermeture : Lacet
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B001ACU1EM{{</world>}}

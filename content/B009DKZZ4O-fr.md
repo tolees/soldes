@@ -28,11 +28,11 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- LU-101 A3+ 20 sheets
-- Luster Paper
-- Papier Lustré
 - Compatibles avec les imprimantes jet dencre Canon et non-Canon
 - Taille des feuilles : A3+
+- LU-101 A3+ 20 sheets
+- Papier Lustré
+- Luster Paper
 - Nombre de feuilles : 20
 - Luster Paper
 

@@ -30,8 +30,8 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 - Poche Napoléon avec fermeture éclair YKK et trou pour écouteurs
 - Capuchon compressible dans le col
-- Capuchon ajustable avec cordon de serrage élastique
 - Double rabat avant en tissu principal
+- Capuchon ajustable avec cordon de serrage élastique
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B07V5JSRL1{{</world>}}

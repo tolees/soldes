@@ -28,10 +28,10 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Léger
 - Flexible
-- RECYCLED
 - CUSHIONING
+- Léger
+- RECYCLED
 - Facile à ajuster
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})

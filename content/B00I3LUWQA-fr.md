@@ -28,17 +28,17 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Gamme de fréquences 10-24 000 Hz
 - Diaphragmes en néodyme de 30 mm
-- Gamme de fréquences 10-24 000 Hz
-- Connectique : Mini fiche stéréo en L plaquée or
 - Capacité: 1 000 mW
-- Casque de type bandeau léger, conception pliable, diaphragmes de 30 mm, sensibilité 98 dB/mW
+- Connectique : Mini fiche stéréo en L plaquée or
+- Design pliable compact
 - Design pliable compact
 - Diaphragmes en néodyme de 30 mm
+- Casque de type bandeau léger, conception pliable, diaphragmes de 30 mm, sensibilité 98 dB/mW
+- Gamme de fréquences 10-24 000 Hz
 - Impédance: 24 ohm (1 KHz)
 - Casque de type bandeau léger, conception pliable, diaphragmes de 30 mm, sensibilité 98 dB/mW
-- Design pliable compact
+- Gamme de fréquences 10-24 000 Hz
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B00I3LUWQA{{</world>}}

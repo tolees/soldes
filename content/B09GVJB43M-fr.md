@@ -30,9 +30,9 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 - Beau cadeau pour votre femme, homme, grand-mère et grand-père, la meilleure amie, le meilleur ami pour différentes occasions telles que un anniversaire, un mariage, un anniversaire, Noël, la fête des mères ou la fête des pères.
 - Mains bronze sur base grise
+- Sculpture "Deux mains"
 - Bronze
 - Poly
-- Sculpture "Deux mains"
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B09GVJB43M{{</world>}}

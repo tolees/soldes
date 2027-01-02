@@ -28,11 +28,11 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
+- Convient à la plupart des véhicules
+- 404
+- Livraison le lendemain
 - Vilebrequin à cliquet 4 mors
 - Fabriqué selon les normes de lue
-- Livraison le lendemain
-- 404
-- Convient à la plupart des véhicules
 - Fabrication européenne
 
 [🛒 Achète-le!!]({{< param buyurl >}})

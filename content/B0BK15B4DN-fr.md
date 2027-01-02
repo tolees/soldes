@@ -29,9 +29,9 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 ℹ️:
 
 - Un teint frais, unifié et éclatant
-- Formule composée à 85% dingrédients dorigine naturelle
-- Fond de teint Clean et Vegan
 - Hydratation 24 Longue tenue jusquà 16h
+- Fond de teint Clean et Vegan
+- Formule composée à 85% dingrédients dorigine naturelle
 - Complexe de vitamines C,E et B5
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})

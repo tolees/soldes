@@ -28,9 +28,9 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
+- Song For The Dead
 - You Think I Aint Worth A Dollar, But I Feel Like A Millionaire
 - No One Knows
-- Song For The Dead
 - First It Giveth
 - The Sky Is Fallin
 

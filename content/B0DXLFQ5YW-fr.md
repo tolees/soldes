@@ -28,10 +28,10 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Disponible en Richter et Country Tuning
+- Un son unique et doux
 - 1er harmonica diatonique avec plaques de roseaux encastrées dans le peigne
 - Idéal pour le folk et la campagne pour rock et pop
-- Un son unique et doux
+- Disponible en Richter et Country Tuning
 - La polyvalence le rend parfait pour les professionnels et les débutants
 
 [🛒 Achète-le!!]({{< param buyurl >}})

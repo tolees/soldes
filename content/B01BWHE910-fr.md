@@ -29,8 +29,8 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 ℹ️:
 
 - Voir ci-dessous pour specs & informations complémentaires
-- Accessoire image & son
 - CANON
+- Accessoire image & son
 - Produit de la marque CANON garantie 2 ans (sauf achat marketplace)
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})

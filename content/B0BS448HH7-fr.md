@@ -28,10 +28,10 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Col et talon de couleur contrastée
 - Baskets de tennis basiques vulcanisées à coupe basse
-- Logo classique sur le côté
+- Col et talon de couleur contrastée
 - Œillet et renard personnalisés
+- Logo classique sur le côté
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B0BS448HH7{{</world>}}

@@ -28,10 +28,10 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Dispositif pour système dhydratation (deuter Streamer 3.0 - non inclus !)
-- Ailerons ergonomiques minces avec poches zippées, conçus pour des charges moyennes
 - Transfert de charge parfait et assise sûre et équilibrée de manière optimale grâce au système de dos de contact Aircontact
+- Ailerons ergonomiques minces avec poches zippées, conçus pour des charges moyennes
 - Adaptation de la longueur du dos grâce à la hauteur réglable des bretelles avec le système VariQuick
+- Dispositif pour système dhydratation (deuter Streamer 3.0 - non inclus !)
 - Compartiment inférieur séparé avec fond intermédiaire amovible
 
 [🛒 Achète-le!!]({{< param buyurl >}})

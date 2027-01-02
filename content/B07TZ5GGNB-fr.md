@@ -28,10 +28,10 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Pixelo - Coffret Metallique - Dessins et Coloriages - Dès 6 ans - Lansay
 - Le Pixelo électronique permet de colorier en pointillés
-- Dès 6 ans
 - Contient : 1 Pixelo électronique, 8 illustrations, 6 feutres métalliques Fonctionne avec 1 pile LR03AAA, non incluse
+- Pixelo - Coffret Metallique - Dessins et Coloriages - Dès 6 ans - Lansay
+- Dès 6 ans
 - Coffret de dessins aux effets pointillés et aux couleurs métalliques
 - Réalisation de dessins de chteau, dun hippocampe, dun dauphin et dune sirène, de caméléons
 

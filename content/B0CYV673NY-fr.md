@@ -28,16 +28,16 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Drop semelle intermédiaire : 10 mm (talon : 30 mm / avant-pied : 20 mm).
-- Doublure textile.
-- Tige en mesh avec empiècements synthétiques.
-- Semelle extérieure Traxion
 - Amorti LIGHTMOTION.
-- Fermeture à lacets.
+- Drop semelle intermédiaire : 10 mm (talon : 30 mm / avant-pied : 20 mm).
+- Semelle extérieure Traxion
 - Contient au moins 20 % de matériaux recyclés.
-- Semelle de propreté OrthoLite.
+- Fermeture à lacets.
 - Chaussant standard.
 - Poids : 347 g (pointure 42 2/3).
+- Semelle de propreté OrthoLite.
+- Tige en mesh avec empiècements synthétiques.
+- Doublure textile.
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B0CYV673NY{{</world>}}

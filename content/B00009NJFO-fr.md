@@ -29,8 +29,8 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 ℹ️:
 
 - INTERNATIONAL
-- POLICE
 - R&P INTERNATIONAL
+- POLICE
 - MUSIC
 
 [🛒 Achète-le!!]({{< param buyurl >}})

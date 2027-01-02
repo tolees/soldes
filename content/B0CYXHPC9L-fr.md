@@ -28,14 +28,14 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Coupe standard.
-- Enduction déperlante.
-- Poches sur les côtés.
-- Poignets élastiques.
-- Matelassage : matelassage synthétique.
-- Base réglable à laide dun cordon de serrage
 - Extérieur : 100 % polyester (recyclé).
+- Coupe standard.
+- Base réglable à laide dun cordon de serrage
+- Matelassage : matelassage synthétique.
+- Enduction déperlante.
 - Zip sur toute la longueur. Col montant.
+- Poignets élastiques.
+- Poches sur les côtés.
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B0CYXHPC9L{{</world>}}

@@ -28,8 +28,8 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Tige textile.
 - Chaussant standard.
+- Tige textile.
 - Fermeture à lacet.
 - Doublure textile.
 

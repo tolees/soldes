@@ -29,11 +29,11 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 ℹ️:
 
 - Fermeture : lacets
-- Semelle : caoutchouc
-- Hauteur du talon : 2 cm
 - Matériau intérieur : synthétique
-- Forme du talon : plat
 - Matériau extérieur : cuir
+- Semelle : caoutchouc
+- Forme du talon : plat
+- Hauteur du talon : 2 cm
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})
 {{<world>}}B07P1J2XLZ{{</world>}}

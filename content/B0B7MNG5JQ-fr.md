@@ -29,10 +29,10 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 ℹ️:
 
 - Épaisseur du boîtier 8,85mm / Diamètre du boîtier 32 mm
-- Bracelet blanc en silicone avec motif petit piqué
-- Cadran blanc semi-brillant avec logo emblématique LACOSTE à 3 heures.
 - Mouvement à quartz à 3 aiguilles
 - Résistance à leau 5 ATM Peut être portée sous la douche ou lors de la nage, mais pas lors de plongée sous-marine
+- Bracelet blanc en silicone avec motif petit piqué
+- Cadran blanc semi-brillant avec logo emblématique LACOSTE à 3 heures.
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B0B7MNG5JQ{{</world>}}

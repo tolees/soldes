@@ -30,9 +30,9 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 - Possibilité de montage mural
 - Peut contenir jusquà 90 disques compacts
-- Matches the look of Mix Station and Mix Extension
-- Système de combinaison : Empilage facile avec dautres boîtes de CD
 - Avec séparateur (45 CD par compartiment)
+- Système de combinaison : Empilage facile avec dautres boîtes de CD
+- Matches the look of Mix Station and Mix Extension
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})
 {{<world>}}B001CZNS8S{{</world>}}

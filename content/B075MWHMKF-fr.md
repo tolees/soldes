@@ -28,11 +28,11 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Crâne présentant les caractéristiques suivantes:
-- Découvrez toutes les meilleures marques chez EMP!
 - Crâne décoratif || Marchandises fun et de fans || Motif: Uni
-- Mesures: Taille standard
 - Crânes, Gothic, Horreur, Steampunk
+- Découvrez toutes les meilleures marques chez EMP!
+- Mesures: Taille standard
+- Crâne présentant les caractéristiques suivantes:
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B075MWHMKF{{</world>}}

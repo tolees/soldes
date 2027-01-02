@@ -29,11 +29,11 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 ℹ️:
 
 - Poignets réglables
-- Capuche fixe réglable
-- Capuche réglable avec cordon de serrage
 - Se range dans la poche.
+- Capuche réglable avec cordon de serrage
 - Ourlet réglable avec cordon de serrage
 - Poches zippées sur la poitrine et les mains
+- Capuche fixe réglable
 - Omni-Tech imperméable et respirant avec coutures scellées
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})

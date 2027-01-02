@@ -28,9 +28,9 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
+- RED HOT CHILI PEPPERS THE
 - INTERNATIONAL
 - STADIUM ARCADIUM (2CD)
-- RED HOT CHILI PEPPERS THE
 - MUSIC
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})

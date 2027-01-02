@@ -28,11 +28,11 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Matériau de semelle: caoutchouc
+- Largeur de la chaussure: moyen
 - Type de talons: plat
+- Matériau de semelle: caoutchouc
 - Dessus: cuir
 - Doublure: synthétique
-- Largeur de la chaussure: moyen
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})
 {{<world>}}B08QW53H2Z{{</world>}}

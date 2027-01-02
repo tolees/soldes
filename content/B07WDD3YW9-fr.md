@@ -29,8 +29,8 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 ℹ️:
 
 - Noir
-- 2 ans de Garantie Internationale
 - Taille taille unique
+- 2 ans de Garantie Internationale
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B07WDD3YW9{{</world>}}

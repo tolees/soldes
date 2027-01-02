@@ -30,11 +30,11 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 - Description du produit: Denon DP-300F
 - Poids: 5,5 kg
-- Dimensions du produits (LxHxP): 434 x 381 x 122 mm
+- Consommation électrique: 2 W
+- Fréquence dentrée AC: 60 Hz
 - Couleur: Noir, Argent
 - Tension dentrée AC: 80-260 V
-- Fréquence dentrée AC: 60 Hz
-- Consommation électrique: 2 W
+- Dimensions du produits (LxHxP): 434 x 381 x 122 mm
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})
 {{<world>}}B000KVWBKQ{{</world>}}

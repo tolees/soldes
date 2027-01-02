@@ -28,10 +28,10 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Semelle de propreté en textile
-- Tige synthétique
 - Chaussant standard
 - Semelle extérieure en caoutchouc
+- Tige synthétique
+- Semelle de propreté en textile
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})
 {{<world>}}B0F338G2LC{{</world>}}

@@ -28,10 +28,10 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Logo au talon, sur la languette et sur le côté
-- Col de cheville rembourré
-- Fermeture à lacets sur le devant avec œillet en TPU contrasté
 - Bout perforé
+- Col de cheville rembourré
+- Logo au talon, sur la languette et sur le côté
+- Fermeture à lacets sur le devant avec œillet en TPU contrasté
 - Semelle intermédiaire en mousse EVA
 
 [🛒 Achète-le!!]({{< param buyurl >}})

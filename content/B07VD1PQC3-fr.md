@@ -29,13 +29,13 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 ℹ️:
 
 - Fermeture : crochet et boucle
-- Matériau de la semelle : synthétique
-- Largeur de la chaussure : étroite
-- Doublure : synthétique
-- Hauteur du talon : 2,2 cm
 - Type de tissu : 100 % textile (PET recyclé)
 - Matériau extérieur : toile
 - Ne résiste pas à leau
+- Largeur de la chaussure : étroite
+- Matériau de la semelle : synthétique
+- Hauteur du talon : 2,2 cm
+- Doublure : synthétique
 - Type de talon : plat
 
 [🛒 Achète-le!!]({{< param buyurl >}})

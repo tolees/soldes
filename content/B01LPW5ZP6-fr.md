@@ -28,10 +28,10 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Matériau extérieur : synthétique
 - Largeur de la chaussure : moyenne
-- Doublure : doublure froide
+- Matériau extérieur : synthétique
 - Forme du talon : plat
+- Doublure : doublure froide
 - Matériau intérieur : textile
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})

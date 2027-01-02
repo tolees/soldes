@@ -28,9 +28,9 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Ecran LCD
-- Bi-voltage, design slim, cordon rotatif, pochette thermo-résistante incluse
 - Plaques XL 110mm souples et revêtement Advanced Céramique : une glisse 2x plus douce, dure 3x plus longtemps
+- Bi-voltage, design slim, cordon rotatif, pochette thermo-résistante incluse
+- Ecran LCD
 - Température modulable : 150-230C° ; mise à température ultra rapide (15 sec)
 - Verrouillage de la température, verrouillage des plaques, arrêt automatique après 60 min
 

@@ -28,11 +28,11 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Mouvement
-- - Verre: Verre Saphir
 - Boîtier
+- - Verre: Verre Saphir
 - - Matérial de la Boîtier: Titane
 - - Couleur de la Boîte: Argent
+- Mouvement
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B093HFKXDY{{</world>}}

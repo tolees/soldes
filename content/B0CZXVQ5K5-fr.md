@@ -28,11 +28,11 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Taille mi-haute.
 - 100 % polyester (recyclé).
-- Poches avant.
-- Taille élastique à cordon de serrage.
 - Coupe standard.
+- Taille élastique à cordon de serrage.
+- Taille mi-haute.
+- Poches avant.
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B0CZXVQ5K5{{</world>}}

@@ -28,12 +28,12 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
+- Tige en cuir et matière synthétique
+- Chaussant standard
+- Lacets
+- Design de talon enveloppant
 - Jolis détails au niveau de la couture
 - Semelle de propreté en textile
-- Design de talon enveloppant
-- Chaussant standard
-- Tige en cuir et matière synthétique
-- Lacets
 - Semelle de propreté en textile
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})

@@ -28,9 +28,9 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Matière intérieur : Synthétique
-- Type de Talon : Plat
 - Matériau extérieur : Cuir - Synthétique/PU
+- Type de Talon : Plat
+- Matière intérieur : Synthétique
 - Matériau unique : Caoutchouc
 - Type de fermeture : Lacet
 

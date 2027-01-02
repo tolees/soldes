@@ -28,9 +28,9 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Jean slim fit
 - Braguette à
 - Composition : 98 % coton, 2 % élasthanne
+- Jean slim fit
 - Taille basse
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})

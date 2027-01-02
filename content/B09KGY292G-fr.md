@@ -28,11 +28,11 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- 1 - 2 joueurs
-- Auteur : Frédéric Guérard
+- Durée du jeu : 45 minutes environ
 - A partir de 14 ans
 - Editeur : La boite de jeu
-- Durée du jeu : 45 minutes environ
+- 1 - 2 joueurs
+- Auteur : Frédéric Guérard
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})
 {{<world>}}B09KGY292G{{</world>}}

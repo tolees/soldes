@@ -28,14 +28,14 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
+- Fermeture à lacets
+- Semelle de propreté antimicrobienne Ortholite
+- Poids : 350 g (pointure 38 2/3)
+- Chaussant standard
 - Tige ripstop avec empiècements
 - Drop semelle intermédiaire : 10 mm (talon : 32 mm / avant-pied : 22 mm)
 - Semelle extérieure en caoutchouc Continental
-- Semelle de propreté antimicrobienne Ortholite
-- Poids : 350 g (pointure 38 2/3)
 - Semelle intermédiaire en EVA LIGHTMOTION
-- Chaussant standard
-- Fermeture à lacets
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B0DHVYGV3D{{</world>}}

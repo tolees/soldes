@@ -28,8 +28,8 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Tige basse
 - Détails de la marque PUMA
+- Tige basse
 - Semelle intérieure SoftFoam+
 - Flyer Lite 3
 

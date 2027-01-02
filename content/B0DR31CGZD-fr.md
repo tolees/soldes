@@ -29,8 +29,8 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 ℹ️:
 
 - Les lacets donnent un look classique et personnalisé
-- Semelle légère en EVA absorbant les chocs
 - Semelle intérieure confortable moulée offrant un amorti durable
+- Semelle légère en EVA absorbant les chocs
 - Détails passepoilés en cuir résistant
 
 [🛒 Achète-le!!]({{< param buyurl >}})

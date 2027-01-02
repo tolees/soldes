@@ -28,9 +28,9 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- protection cousue des orteils et du talon
 - TEXAPORE CORE - protection fiable contre les intempéries, imperméable et respirant
 - Tige robuste en cuir velours
+- protection cousue des orteils et du talon
 - Semelle intermédiaire amortissante en EVA
 - Crochets métalliques pour faciliter le laçage
 

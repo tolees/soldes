@@ -28,11 +28,11 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
+- Semelle : caoutchouc
 - Forme du talon : pas de talon
-- Matériau extérieur : cuir
 - Fermeture : lacets
 - Matériau intérieur : N/A
-- Semelle : caoutchouc
+- Matériau extérieur : cuir
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B0BM53XR93{{</world>}}

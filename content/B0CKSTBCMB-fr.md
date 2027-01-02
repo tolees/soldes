@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Helly Hansen Hommes Veste à capuche 2.0 Gris Brouillard L'
-date: 2026-12-26 09:47:53
+date: 2027-01-02 15:44:35
 image: 'https://m.media-amazon.com/images/I/41UaRiyjS0L._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -9,17 +9,17 @@ author: 'tole.es'
 slug: 'B0CKSTBCMB-fr Helly Hansen Hommes Veste à capuche 2.0 Gris Brouillard L'
 sku: 'B0CKSTBCMB-fr'
 tags: [ '🇫🇷', ]
-actualPrice: 87.11 EUR
+actualPrice: 84.71 EUR
 currency: EUR
-price: 87.11
+price: 84.71
 comparePrice: 165.0 EUR
 prodname: 'Helly Hansen Hommes Veste à capuche 2.0 Gris Brouillard L'
 country: 'fr'
 flag: '🇫🇷'
 brand: ''
 buyurl: 'https://www.amazon.fr/dp/B0CKSTBCMB/?tag=tolees0d-21'
-descuento: '47.21'
-average: '87.11'
+descuento: '48.66'
+average: '85.91'
 ---
 
 Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:

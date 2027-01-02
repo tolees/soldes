@@ -28,13 +28,13 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Dimensions : 27 x 27 x 18 cm
-- Minuteur et télécommande
+- 3 modes de fonctionnement
 - Oscillant
 - Boutons-poussoirs numériques
-- 3 modes de fonctionnement
 - Consommation : 50 W
 - 3 puissances
+- Dimensions : 27 x 27 x 18 cm
+- Minuteur et télécommande
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B08X9PCBLW{{</world>}}

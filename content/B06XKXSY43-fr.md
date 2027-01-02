@@ -29,9 +29,9 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 ℹ️:
 
 - Matériau de semelle : Caoutchouc
-- Semelle intérieure : Synthétique
 - Taille : Les chaussures Geox taillent grand, donc nous vous conseillons de choisir une demi-pointure de moins que votre pointure habituelle
 - Doublure : Maille
+- Semelle intérieure : Synthétique
 - Dessus : Cuir
 
 [🛒 Achète-le!!]({{< param buyurl >}})

@@ -28,9 +28,9 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Capacité 416 litres
 - Etanche
 - Traité anti UV
+- Capacité 416 litres
 - Verrouillable
 - Sans entretien
 

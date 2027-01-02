@@ -28,11 +28,11 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Ouverture frontale YKK coil 1/2 zip
-- Polartec
 - FERMETURE À GLISSIÈRE YKK
+- Ouverture frontale YKK coil 1/2 zip
 - Coutures plates pour un faible encombrement
 - Logo HH brodé sur la poitrine
+- Polartec
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B0BKLRGND1{{</world>}}

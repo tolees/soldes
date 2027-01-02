@@ -28,10 +28,10 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
+- La formule modulable épaissit les cils sans les durcir
+- La brosse recourbante maximise le volume dès le premier passage
 - Mascara volumisant et recourbant, jusqu’à 16 heures de tenue
 - Cet article n est plus en solde !
-- La brosse recourbante maximise le volume dès le premier passage
-- La formule modulable épaissit les cils sans les durcir
 - Pour des cils magnifiquement recourbés et épaissis, sans aucun paquet
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})

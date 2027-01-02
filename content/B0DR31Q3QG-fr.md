@@ -28,8 +28,8 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Logo Glastonbury Tor en relief
 - Design unique darchivage Clarks
+- Logo Glastonbury Tor en relief
 - Les lacets authentiques et le talon offrent un pied sûr et personnalisé et un enfilage facile
 - Semelle EVA C360 ultra douce et légère
 

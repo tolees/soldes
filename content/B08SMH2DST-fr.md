@@ -28,10 +28,10 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Sans silicone
-- Formule végan
 - Formulé avec 91% dingrédients dorigine naturelle
+- Sans silicone
 - Élimine lexcès de sébum sur les cheveux et le cuir chevelu
+- Formule végan
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})
 {{<world>}}B08SMH2DST{{</world>}}

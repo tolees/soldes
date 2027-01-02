@@ -28,11 +28,11 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Dans un étui en carton
 - Entièrement effaçable avec les doigts, une gomme à papier ou un pinceau à pastel
 - 24 couleurs différentes
-- Application douce et soyeuse avec une grande luminosité et une couleur éclatante
 - Idéal pour dessiner les moindres détails
+- Application douce et soyeuse avec une grande luminosité et une couleur éclatante
+- Dans un étui en carton
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})
 {{<world>}}B000OMMN4A{{</world>}}

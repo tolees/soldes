@@ -28,8 +28,8 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Poids léger
 - Flexibilité
+- Poids léger
 - Durability
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})

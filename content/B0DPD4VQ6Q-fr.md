@@ -28,8 +28,8 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Ce style a été produit de manière durable
 - Il assure un ajustement optimal
+- Ce style a été produit de manière durable
 - Coupe classique
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})

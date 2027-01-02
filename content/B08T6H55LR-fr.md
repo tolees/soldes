@@ -28,11 +28,11 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Mécanisme de rétroaction haptique.
-- La plage darrêt prédéfinie élimine tout risque de polarisation croisée.
-- Contrôle de la vitesse dobturation dans la plupart des conditions déclairage
 - Mise à zéro du vignettage jusquaux objectifs de 16 mm de longueur focale.
+- Contrôle de la vitesse dobturation dans la plupart des conditions déclairage
 - Y compris le nouveau Defender360.
+- La plage darrêt prédéfinie élimine tout risque de polarisation croisée.
+- Mécanisme de rétroaction haptique.
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B08T6H55LR{{</world>}}

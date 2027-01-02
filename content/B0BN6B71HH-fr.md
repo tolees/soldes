@@ -28,11 +28,11 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Semelle : caoutchouc
 - Matériau intérieur : synthétique
-- Forme du talon : plat
 - Matériau extérieur : synthétique
 - Fermeture : fermeture Velcro
+- Forme du talon : plat
+- Semelle : caoutchouc
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B0BN6B71HH{{</world>}}

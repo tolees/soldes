@@ -28,11 +28,11 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Semelle de propreté 100 % textile
-- Lacets
-- Tige 100 % synthétique
-- Semelle intermédiaire Cloudfoam
 - Chaussant large
+- Semelle intermédiaire Cloudfoam
+- Lacets
+- Semelle de propreté 100 % textile
+- Tige 100 % synthétique
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B0F29TK27V{{</world>}}

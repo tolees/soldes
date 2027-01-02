@@ -30,9 +30,9 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 - Languette à soufflet pour empêcher les débris dentrer
 - Lacets 100 % recyclés, toile et doublure en maille
+- Embout de protection et semelle en caoutchouc Vibram TC5+
 - Membrane imperméable Gore-Tex, respirabilité exceptionnelle et performance imperméable
 - Dessus en cuir de porc et maille
-- Embout de protection et semelle en caoutchouc Vibram TC5+
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B09XR6DXM5{{</world>}}

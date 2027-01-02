@@ -28,9 +28,9 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Couleur : argenté
-- Matériau : argent 925
 - Finition : poli-brillant
+- Matériau : argent 925
+- Couleur : argenté
 - Type de fermoir : mousqueton
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})

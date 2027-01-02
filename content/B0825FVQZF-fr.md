@@ -28,11 +28,11 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
+- 0
+- Size 5-7 years
+- Occasions: Carnival / Mardi Gras, bithdays, parties, theme party, shows, recitals, cosplay
 - Officially licensed product Warner Bros. / DC Comics
 - Content: dress with skirt, belt, cape, head band, boot covers
-- Size 5-7 years
-- 0
-- Occasions: Carnival / Mardi Gras, bithdays, parties, theme party, shows, recitals, cosplay
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B0825FVQZF{{</world>}}

@@ -28,10 +28,10 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Matière principale : nappa, matériau de la doublure : fausse peau de mouton Matériau de la semelle : caoutchouc naturel Semelle intérieure amovible Insert : oui
-- Résistantes à leau
 - Panama Jack Bottes classiques Cuero / Bark pour femme
 - Fabriquées en Espagne
+- Matière principale : nappa, matériau de la doublure : fausse peau de mouton Matériau de la semelle : caoutchouc naturel Semelle intérieure amovible Insert : oui
+- Résistantes à leau
 - Hauteur du talon : 3,00 cm
 
 [🛒 Achète-le!!]({{< param buyurl >}})

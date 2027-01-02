@@ -28,10 +28,10 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- 5 clé à rayon + 1 clé torx + 2 clé plates
 - 7 clé BTR
-- 1 dérive chaîne
 - 2 tournevis cruciforme
+- 5 clé à rayon + 1 clé torx + 2 clé plates
+- 1 dérive chaîne
 - 2 tournevis plat
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})

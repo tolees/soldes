@@ -29,10 +29,10 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 ℹ️:
 
 - Marque : Tommy Hilfiger
-- Article : MW0MW37235
-- Modèle : sweat-shir
-- Matériau : coton
 - Couleur : bleu
+- Article : MW0MW37235
+- Matériau : coton
+- Modèle : sweat-shir
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B0F1ZC839J{{</world>}}

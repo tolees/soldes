@@ -29,8 +29,8 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 ℹ️:
 
 - USH-I U3 (vitesse minimale garantie : 30 Mo/s en flux de données pris en charge), V30 (vitesse minimale garantie : 30 Mo/s pour lenregistrement vidéo)
-- Contenu de la livraison : carte mémoire microSDXC 256 Go UHS-I classe 10 de Intenso avec adaptateur SD
 - Imperméable, résistant aux températures, aux chocs et aux rayons X
+- Contenu de la livraison : carte mémoire microSDXC 256 Go UHS-I classe 10 de Intenso avec adaptateur SD
 - Vitesse extrême : avec des vitesses de lecture allant jusquà 100 Mo/s et des vitesses décriture allant jusquà 45 Mo/s, la carte mémoire est idéale pour les enregistrements daction rapides
 - Particulièrement recommandée pour les caméras daction de haute qualité, les caméras de tableau de bord, les drones, les Nintendo Switch, les téléphones portables, les smartphones et les tablettes PC
 

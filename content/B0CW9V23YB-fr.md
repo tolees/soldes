@@ -28,10 +28,10 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Avec des roues avant orientables pour conduire facilement
 - Poussette pour poupée convient aux poupons jusquà 46 cm
-- Facilement transformable en poussette canne pour poupée
 - Avec un sac à bandoulière et un panier intégré
+- Avec des roues avant orientables pour conduire facilement
+- Facilement transformable en poussette canne pour poupée
 - Landau pour poupée avec guidon réglable (58 - 71 cm) et poignée réversible
 
 [🛒 Achète-le!!]({{< param buyurl >}})

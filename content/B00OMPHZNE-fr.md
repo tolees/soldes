@@ -28,9 +28,9 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Couleur : marron
-- Doublure :
 - Tige : Cuir (Cuir de vachette)
+- Doublure :
+- Couleur : marron
 - Coutures à 360° pour une meilleure durabilité
 - Semelle extérieure / Caracteristiques : En caoutchouc pour une adhérence exceptionnelle
 

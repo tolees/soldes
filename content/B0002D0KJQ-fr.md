@@ -28,9 +28,9 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Force : 3
 - Anches pour Saxophone Alto
 - Pack de 10
+- Force : 3
 - Fabricant Français - Grande Qualité
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})

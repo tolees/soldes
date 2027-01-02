@@ -28,8 +28,8 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Magnified Diamand shape midsole
 - Protective rubber toecap
+- Magnified Diamand shape midsole
 - Soft washed canvas upper
 - WHITECAP GRAY
 

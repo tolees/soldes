@@ -28,10 +28,10 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Le pack comprend 100 onglets d’identification
 - Clip d’archivage en métal souple recouvert de plastique
 - Disponible en bleu ou en rouge
 - Tiges de 10 cm
+- Le pack comprend 100 onglets d’identification
 - Conçu pour sécuriser les paquets de documents d’une épaisseur maximale de 8cm
 
 [🛒 Achète-le!!]({{< param buyurl >}})

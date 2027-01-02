@@ -29,9 +29,9 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 ℹ️:
 
 - Pantalon confortable
-- Type de tissu : 73% Polyamide, 27% Coton
-- Grandes poches sur les jambes, une avec une poche extérieure supplémentaire
 - Department : Homme
+- Grandes poches sur les jambes, une avec une poche extérieure supplémentaire
+- Type de tissu : 73% Polyamide, 27% Coton
 - Fermetures éclair à hauteur de genou qui les transforment en short
 
 [🛒 Achète-le!!]({{< param buyurl >}})

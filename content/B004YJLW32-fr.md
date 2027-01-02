@@ -28,10 +28,10 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Ruban titreuse laminé
-- Couleur noir sur jaune
 - Couleur du produit:
 - Compatible devices: products:Brother
+- Couleur noir sur jaune
+- Ruban titreuse laminé
 - Type de bande : TZe
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})

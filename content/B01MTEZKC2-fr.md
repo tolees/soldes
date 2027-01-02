@@ -28,9 +28,9 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Cuir
-- Arche basse
 - Talon plateforme
+- Arche basse
+- Cuir
 - À enfiler
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})

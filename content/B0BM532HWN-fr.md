@@ -28,9 +28,9 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Matériau extérieur : 100 % cuir de vachette
-- Couleur : noir
 - Semelle : 80 % TPU - 20 % TPU recyclé
+- Couleur : noir
+- Matériau extérieur : 100 % cuir de vachette
 - Better Leather
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})

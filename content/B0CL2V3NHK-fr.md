@@ -28,11 +28,11 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Chaussant standard
 - Semelle intermédiaire à amorti
+- Chaussant standard
+- Doublure textile
 - Fermeture à lacets
 - Tige en cuir
-- Doublure textile
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B0CL2V3NHK{{</world>}}

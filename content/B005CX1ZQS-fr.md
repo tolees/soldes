@@ -28,9 +28,9 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Genre : Unisexe Adulte
-- Revitalise et démêle tout en redonnant du corps et du volume
 - Type de cheveux: Tous types de cheveux
+- Revitalise et démêle tout en redonnant du corps et du volume
+- Genre : Unisexe Adulte
 - Marque : Moroccanoil
 
 [🛒 Achète-le!!]({{< param buyurl >}})

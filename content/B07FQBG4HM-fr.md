@@ -30,8 +30,8 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 - Couleur : noir
 - Matériau extérieur : cuir (cuir de vache)
-- Coutures tout autour pour une longue durée de vie
 - XL EXTRALIGHT pour plus de légèreté et damortissement des chocs
+- Coutures tout autour pour une longue durée de vie
 - Semelle extérieure : semelle extérieure en EVA pour un poids léger
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})

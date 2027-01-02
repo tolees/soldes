@@ -28,9 +28,9 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
+- Skechers Logo
 - Maille athlétique
 - Semelle intermédiaire absorbant les chocs
-- Skechers Logo
 - Légères
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})

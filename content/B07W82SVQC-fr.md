@@ -28,14 +28,14 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Ajustement régulier
-- Department : Homme
-- Tissu Nike dry
-- Matériel : Polyester
 - Age range description : Adulte
 - Ras du cou côtelé
-- Type de tissu : 100% De Polyester Recyclé
 - Maillot
+- Ajustement régulier
+- Matériel : Polyester
+- Tissu Nike dry
+- Type de tissu : 100% De Polyester Recyclé
+- Department : Homme
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})
 {{<world>}}B07W82SVQC{{</world>}}

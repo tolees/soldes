@@ -28,8 +28,8 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Etuis de mines Hi-Polymer
 - Mines solides
+- Etuis de mines Hi-Polymer
 - Chaque Etui comporte 12 mines
 - Mines 0,7mm, de couleur rouge, gradation HB
 

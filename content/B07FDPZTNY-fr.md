@@ -28,8 +28,8 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Sélecteur 6 vitesses + Impulsion
 - Mouvement planétaire pour un mélange parfait
+- Sélecteur 6 vitesses + Impulsion
 - Batteur Crochet Pétrisseur Fouet
 
 [🛒 Achète-le!!]({{< param buyurl >}})

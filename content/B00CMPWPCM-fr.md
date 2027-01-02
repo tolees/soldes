@@ -29,8 +29,8 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 ℹ️:
 
 - 1 lame de scie circulaire. Remplace une lame usée pour retrouver des performances de coupe optimales.
-- Lame au carbure de tungstène pour une longévité accrue. Conception optimisée pour une coupe rapide.
 - 24 dents Carbure. Assure une coupe rapide et agressive, idéale pour le dégrossissage.
+- Lame au carbure de tungstène pour une longévité accrue. Conception optimisée pour une coupe rapide.
 - Alésage 16 mm. Standard compatible avec de nombreuses scies circulaires du marché (ex: R18CS7).
 - Débit de bois massif, planches de coffrage et panneaux avec une scie circulaire de 190 mm.
 

@@ -30,8 +30,8 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 - Dessus en cuir souple
 - Semelle intérieure moulée confortable
-- Logo darchivage et boîte à fenêtre
 - Coupe basse
+- Logo darchivage et boîte à fenêtre
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})
 {{<world>}}B01N2LY32F{{</world>}}

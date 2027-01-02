@@ -28,11 +28,11 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Disponible en différentes couleurs
-- Confort optimal grâce au tissu 100% jersey de coton
-- Haut à manches courtes pour homme, Idéal toute lannée
 - Logo Columbia tendance
+- Haut à manches courtes pour homme, Idéal toute lannée
 - Contenu : 1x Columbia CSC Basic Logo tee-shirt manches courtes homme, Couleur : Bleu (Navy Blue), Taille: M, 1680053
+- Confort optimal grâce au tissu 100% jersey de coton
+- Disponible en différentes couleurs
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B087RSYLMZ{{</world>}}

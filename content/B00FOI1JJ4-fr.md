@@ -28,10 +28,10 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
+- Acrylique
+- 100% Coton
 - À enfiler
 - Lavage en machine
-- 100% Coton
-- Acrylique
 - Étendue
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})

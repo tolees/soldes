@@ -28,12 +28,12 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Poignets et ourlet côtelés
-- Tissu éponge en pur coton
+- Épaules tombantes
+- Encolure à capuche avec cordon de serrage
 - Poche kangourou
 - Standard
-- Encolure à capuche avec cordon de serrage
-- Épaules tombantes
+- Tissu éponge en pur coton
+- Poignets et ourlet côtelés
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})
 {{<world>}}B0DNTJ56RW{{</world>}}

@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'LEGO Creator 3-en-1 Le château médiéval des Chevaliers 31168 | Jeu de Construction pour Enfant 9 Ans se transforme en Tournoi à Cheval ou en Village 6 minifigurines Cadeau 1371 pièces'
-date: 2026-12-30 10:34:14
+date: 2027-01-02 13:48:52
 image: 'https://m.media-amazon.com/images/I/51si8oHS5cL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇫🇷'
 brand: ''
 buyurl: 'https://www.amazon.fr/dp/B0DWDT5BQ9/?tag=tolees0d-21'
 descuento: '25.00'
-average: '88.308333333333337'
+average: '88.548571428571435'
 ---
 
 C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:

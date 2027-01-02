@@ -28,11 +28,11 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Base à cordon de serrage élastique ajustable.
 - Partie extérieure : 100 % polyester (recyclé). Partie intérieure : 100 % polyester (recyclé).
 - Zip sur toute la longueur, col montant et capuche.
-- CLIMAPROOF.
+- Base à cordon de serrage élastique ajustable.
 - Coupe standard.
+- CLIMAPROOF.
 - Poches zippées pour les mains.
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})

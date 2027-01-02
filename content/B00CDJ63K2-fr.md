@@ -28,13 +28,13 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Capacité en huile  : 1,2/1,5 litres
-- friteuse
-- Puissance  : 1800 Watts
-- 1kg et 1,2L dhuile
-- panier tournant et cuve amovible
 - Capacité alimentation maximum  : 1.2 kg
 - Système de nettoyage facile, cuve amovible, range cordon, thermostat réglable, couvercle amovible, filtre ---
+- 1kg et 1,2L dhuile
+- panier tournant et cuve amovible
+- Capacité en huile  : 1,2/1,5 litres
+- Puissance  : 1800 Watts
+- friteuse
 - Matériel : Plastique
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})

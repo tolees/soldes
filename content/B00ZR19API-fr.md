@@ -28,10 +28,10 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
+- Ce kit comprend 3 têtes de rasage avec lames MultiPrecision
 - Pour garantir un fonctionnement optimal de votre rasoir pour le visage, utilisez uniquement les têtes de rasage Philips de rechange dorigine fabriquées en Europe
 - Compatibles avec les rasoirs électriques Philips Series 5000 (S5XXX), AquaTouch (AT8XX, AT7XX) et S6000 (S6XXX) ; non compatibles avec les modèles S55XX, S58XX, S77XX et S78XX
 - Des performances exceptionnelles à chaque passage, avec 45 lames MultiPrecision auto-affûtées hautes performances en acier suédois pour jusquà 90 000 coupes par minute*
-- Ce kit comprend 3 têtes de rasage avec lames MultiPrecision
 - Ce produit remplace les têtes de rasage HQ9/50, HQ56/50 et RQ11/50
 - En lespace de deux ans, vos têtes de rasage Philips coupent 9 millions de poils sur votre visage.− Remplacez-les pour retrouver des performances optimales.
 

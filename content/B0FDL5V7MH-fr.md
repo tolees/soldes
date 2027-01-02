@@ -28,9 +28,9 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Piqué de pur coton
 - Patte à trois boutons
 - Col polo
+- Piqué de pur coton
 - Standard
 
 [🛒 Achète-le!!]({{< param buyurl >}})

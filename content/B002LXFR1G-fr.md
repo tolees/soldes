@@ -28,13 +28,13 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- hansgrohe depuis 1901 – fabriquant de choix pour produits cuisine et salle de bain
 - Pour barres de douche de diamètre 22 mm
-- Réglage en hauteur
-- Orientable
-- Avec matériel de montage
 - Garantie fabricant de 5 ans, produits répondant aux plus hauts critères de qualité
 - Dimensions (l x l x h) : 3 x 12 x 12 cm
+- Réglage en hauteur
+- Avec matériel de montage
+- hansgrohe depuis 1901 – fabriquant de choix pour produits cuisine et salle de bain
+- Orientable
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B002LXFR1G{{</world>}}

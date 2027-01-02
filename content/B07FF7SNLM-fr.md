@@ -29,8 +29,8 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 ℹ️:
 
 - Skechers Semelle intérieure confortable en mousse à mémoire de forme
-- Semelle extérieure en caoutchouc souple
 - Dessus en cuir lisse, synthétique et maille
+- Semelle extérieure en caoutchouc souple
 - Baskets dentraînement athlétiques à lacets
 
 [🛒 Achète-le!!]({{< param buyurl >}})

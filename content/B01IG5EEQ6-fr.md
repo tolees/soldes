@@ -28,11 +28,11 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Facile à installer
-- Bonne prise en main
-- Légères
 - Ingrédients extra durables
+- Légères
+- Bonne prise en main
 - Flexible
+- Facile à installer
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})
 {{<world>}}B01IG5EEQ6{{</world>}}

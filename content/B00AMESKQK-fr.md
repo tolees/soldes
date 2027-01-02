@@ -28,10 +28,10 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Un champ de vision exceptionnel à 180°
-- Couleur : Clair
 - Durable
 - Bollé
+- Un champ de vision exceptionnel à 180°
+- Couleur : Clair
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})
 {{<world>}}B00AMESKQK{{</world>}}

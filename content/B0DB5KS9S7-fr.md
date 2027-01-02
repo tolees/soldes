@@ -28,8 +28,8 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Marque: SCHOTT NYC
 - Très confortable
+- Marque: SCHOTT NYC
 - SCHOTT NYC Blouson Homme CADAMS NAVY L
 
 [🛒 Achète-le!!]({{< param buyurl >}})

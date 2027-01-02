@@ -28,11 +28,11 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Semelle intermédiaire DREAMSTRIKE+
-- Chaussant standard
-- Textile upper
-- Semelle de propreté en textile
 - Lacets
+- Chaussant standard
+- Semelle de propreté en textile
+- Semelle intermédiaire DREAMSTRIKE+
+- Textile upper
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})
 {{<world>}}B0F2GGGWXP{{</world>}}

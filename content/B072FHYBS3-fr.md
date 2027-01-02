@@ -28,11 +28,11 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Lecteur et enregistreur de cassette
 - Entrée auxiliaire (3.5mm)
-- Compatible CD/CD-R/CD-RW
-- Radio stéréo CD / analogique FM
 - Enregistre depuis un CD ou la radio
+- Compatible CD/CD-R/CD-RW
+- Lecteur et enregistreur de cassette
+- Radio stéréo CD / analogique FM
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B072FHYBS3{{</world>}}

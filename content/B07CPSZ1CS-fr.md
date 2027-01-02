@@ -29,8 +29,8 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 ℹ️:
 
 - Agencement intérieur optimisé
-- Nouvelle valise à 2 roulettes de 35cm de longeur
 - Serrure TSA à combinaison
+- Nouvelle valise à 2 roulettes de 35cm de longeur
 - Détails colorés
 
 [🛒 Achète-le!!]({{< param buyurl >}})

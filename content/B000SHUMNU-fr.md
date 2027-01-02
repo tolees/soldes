@@ -28,11 +28,11 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Pointe conique 4,3mm
+- Résistance extrême. 1000m décriture possible.
 - Marqueur permanent Pentel Pen N50 encre noire
+- Pointe conique 4,3mm
 - Tous supports, tous usages
 - Corps métal
-- Résistance extrême. 1000m décriture possible.
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})
 {{<world>}}B000SHUMNU{{</world>}}

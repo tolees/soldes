@@ -28,11 +28,11 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
+- Chaussure de randonnée pour les excursions dune journée
 - respirant
-- semelle de randonnée robuste
 - étanche
 - très bon amortissement
-- Chaussure de randonnée pour les excursions dune journée
+- semelle de randonnée robuste
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B087MRPXYJ{{</world>}}

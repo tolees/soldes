@@ -31,8 +31,8 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 - Vinyle renforcé très résistant
 - Usage eau douce + lac
 - Zone de stockage: petite sacoche hermétique
-- 3 chambres à air indépendantes
 - Assise et dossier gonflables amovibles et ajustables
+- 3 chambres à air indépendantes
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})
 {{<world>}}B07LH2XZNF{{</world>}}

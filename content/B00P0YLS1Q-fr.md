@@ -28,19 +28,19 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- COMPATIBLE AVEC LES JOINTS TORIQUES EN O, X et Z
-- SÈCHE RAPIDEMENT
-- PROPRIÉTÉS ANTI-ÉCLABOUSSURES : adhère et lubrifie sans projection. Evite ainsi de salir votre moto et votre équipement.
-- LUBRIFIANT IDÉAL POUR LES CONDITIONS SÈCHES : il empêche les poussières et le sable dadhérer
-- LUBRIFICATION ET PROTECTION LONGUE DURÉE
-- sèche rapidement
 - idéal en conditions sèches
-- SYSTEME DE VAPORISATION LARGE
+- PROPRIÉTÉS ANTI-ÉCLABOUSSURES : adhère et lubrifie sans projection. Evite ainsi de salir votre moto et votre équipement.
 - PAS DE DATE LIMITE DUTILISATION la date imprimée sous l’aérosol est sa date de production
-- ODEUR AGREABLE DE CHEWING GUM
-- IDEAL EN CONDITIONS SECHE
-- adhère et lubrifie sans projections
+- SÈCHE RAPIDEMENT
 - Pour tout défaut produit, tube prolongateur rouge manquant notamment, merci de contacter les équipes WD-40 directement, via le formulaire de contact de notre site internet
+- adhère et lubrifie sans projections
+- ODEUR AGREABLE DE CHEWING GUM
+- SYSTEME DE VAPORISATION LARGE
+- sèche rapidement
+- LUBRIFIANT IDÉAL POUR LES CONDITIONS SÈCHES : il empêche les poussières et le sable dadhérer
+- IDEAL EN CONDITIONS SECHE
+- LUBRIFICATION ET PROTECTION LONGUE DURÉE
+- COMPATIBLE AVEC LES JOINTS TORIQUES EN O, X et Z
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B00P0YLS1Q{{</world>}}

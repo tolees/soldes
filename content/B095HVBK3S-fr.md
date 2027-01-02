@@ -28,9 +28,9 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
+- Bonne qualité
 - Durable
 - Excellent rapport qualité/prix
-- Bonne qualité
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B095HVBK3S{{</world>}}

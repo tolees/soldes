@@ -28,11 +28,11 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Jean classique à cinq poches en denim authentique
-- Jambes droites
-- Détails sportifs
 - Composé dun mélange de coton de qualité supérieure
 - Équipement Perma
+- Jambes droites
+- Jean classique à cinq poches en denim authentique
+- Détails sportifs
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B01I79BSOW{{</world>}}

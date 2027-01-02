@@ -28,11 +28,11 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Coupe : coupe classique
-- Type détirement : faible élasticité
-- Veste en jean, veste en jean, veste en jeans
-- Composition : 99 % coton, 1 % élasthanne
 - Conseils dentretien : lavable en machine
+- Composition : 99 % coton, 1 % élasthanne
+- Veste en jean, veste en jean, veste en jeans
+- Type détirement : faible élasticité
+- Coupe : coupe classique
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})
 {{<world>}}B0D6RL3P6R{{</world>}}

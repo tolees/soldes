@@ -28,9 +28,9 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
+- Bande en silicone de couleur contrastée à lavant
 - Imprimés Kempa et Klabels élastiques
 - Col rond avec col.
-- Bande en silicone de couleur contrastée à lavant
 - Col rond avec bande de col
 
 [🛒 Achète-le!!]({{< param buyurl >}})

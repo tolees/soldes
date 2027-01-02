@@ -29,13 +29,13 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 ℹ️:
 
 - Couvercle transparent avec ouverture
-- Cuve amovible en aluminium
 - Cuillère à glace en inox fournie
-- 1 an de garantie supplémentaire offert par Lagrange, pour cela il suffit de vous enregistrer sur le site internet Lagrange
-- Capacité : 1,2 L
-- Minuterie électronique
 - Produit garantie 2 ans
+- 1 an de garantie supplémentaire offert par Lagrange, pour cela il suffit de vous enregistrer sur le site internet Lagrange
+- Minuterie électronique
 - Ecran électronique et signal sonore de fin de préparation
+- Capacité : 1,2 L
+- Cuve amovible en aluminium
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})
 {{<world>}}B00L278OGC{{</world>}}

@@ -29,8 +29,8 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 ℹ️:
 
 - Teint matifié sans effet masque et unifié en transparence
-- Fixe le maquillage sans dessécher la peau
 - Fini aérien grâce à sa texture légère
+- Fixe le maquillage sans dessécher la peau
 - Laisse respirer la peau
 - Tamis et houppettes intégrés
 

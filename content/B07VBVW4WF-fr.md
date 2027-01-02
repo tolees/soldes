@@ -28,10 +28,10 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Légères
-- Rembourrage
-- Bonne prise en main
 - Ingrédients extra durables
+- Bonne prise en main
+- Rembourrage
+- Légères
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})
 {{<world>}}B07VBVW4WF{{</world>}}

@@ -29,9 +29,9 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 ℹ️:
 
 - Guide de lame trempé
+- avec verrouillage automatique de la lame (coulisse)
 - Poignée en élastomère avec une fonction unique de tournevis.
 - DRIVER Cutter avec curseur et aileron
-- avec verrouillage automatique de la lame (coulisse)
 - Pour ouvrir des cartons, rainurer du carton épais et retirer les couvercles de boîtes.
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})

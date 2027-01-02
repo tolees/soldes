@@ -28,10 +28,10 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Semelle extérieure terrain souple/multi-surfaces
-- Tige synthétique avec texture Strikeprint
-- Doublure textile
 - Chaussant standard
+- Tige synthétique avec texture Strikeprint
+- Semelle extérieure terrain souple/multi-surfaces
+- Doublure textile
 - Fermeture à lacets
 
 [🛒 Achète-le!!]({{< param buyurl >}})

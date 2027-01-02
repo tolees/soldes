@@ -30,8 +30,8 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 - Ajustement régulier
 - Tissu doux
-- Logo Nike sur le devant
 - Fabriqué en Indonésie
+- Logo Nike sur le devant
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B07HN88Q9V{{</world>}}

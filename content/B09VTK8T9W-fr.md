@@ -28,9 +28,9 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
+- Décontracté
 - La qualité Schott NYC depuis 1913
 - Manche Longue
-- Décontracté
 - Fermeture éclair
 
 [🛒 Achète-le!!]({{< param buyurl >}})

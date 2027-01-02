@@ -28,10 +28,10 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Matériau extérieur : 100 % cuir de vachette
 - Couleur : marron moyen
-- Doublure : 63 % cuir de porc - 37 % tissu (100 % polyester recyclé)
 - Semelle extérieure : 80 % EVA - 20 % EVA recyclé
+- Doublure : 63 % cuir de porc - 37 % tissu (100 % polyester recyclé)
+- Matériau extérieur : 100 % cuir de vachette
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B0D79G31KS{{</world>}}

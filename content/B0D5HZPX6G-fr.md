@@ -28,11 +28,11 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Chaussant standard.
-- Doublure textile.
-- Tige en matière synthétique.
 - Semelle extérieure en caoutchouc.
 - Fermeture à lacets.
+- Chaussant standard.
+- Tige en matière synthétique.
+- Doublure textile.
 - Doublure textile.
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})

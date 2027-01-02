@@ -28,8 +28,8 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Matériau intérieur : textile
 - Matériau extérieur : toile
+- Matériau intérieur : textile
 - Fermeture : caoutchouc
 
 [🛒 Achète-le!!]({{< param buyurl >}})

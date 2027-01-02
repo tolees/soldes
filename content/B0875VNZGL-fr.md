@@ -28,20 +28,20 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Poche de sécurité invisible avec une fermeture zippée dissimulée et une petite poche pour les pièces
-- Fermeture zippée
 - Tissu en coton doux ultra stretch pour encore plus délasticité et de confort
-- Crafted Khaki Slim
-- Refined chino pants with Smart 36 Flex 4-way stretch technology
-- Slim fit
-- Pantalon chino habillé avec technologie Smart 360 Flex
-- Crafted Khaki Slim
-- Features a hidden security pocket with a concealed zipper and coin compartment
-- Flexible waistband for added stretch and extra comfort
-- Ultra-stretch soft cotton fabric for maximum flexibility and comfort
 - Zip fly
 - Ceinture élastique Flex Comfort Waistband pour plus de stretch
+- Refined chino pants with Smart 36 Flex 4-way stretch technology
+- Crafted Khaki Slim
+- Pantalon chino habillé avec technologie Smart 360 Flex
+- Poche de sécurité invisible avec une fermeture zippée dissimulée et une petite poche pour les pièces
 - Coupe slim ajustée
+- Features a hidden security pocket with a concealed zipper and coin compartment
+- Flexible waistband for added stretch and extra comfort
+- Fermeture zippée
+- Crafted Khaki Slim
+- Slim fit
+- Ultra-stretch soft cotton fabric for maximum flexibility and comfort
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B0875VNZGL{{</world>}}

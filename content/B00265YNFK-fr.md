@@ -30,9 +30,9 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 - 4ml.
 - Pour une manucure parfaite.
+- Pour nettoyer tout excès de vernis à ongles.
 - Pour les cuticules et les bords de longle.
 - Stylo correcteur.
-- Pour nettoyer tout excès de vernis à ongles.
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B00265YNFK{{</world>}}

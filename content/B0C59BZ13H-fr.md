@@ -29,10 +29,10 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 ℹ️:
 
 - Semelle extérieure en caoutchouc vulcanisé.
-- Fermeture à lacets.
-- Semelle intermédiaire à amorti.
 - Tige en suède.
 - Doublure textile.
+- Semelle intermédiaire à amorti.
+- Fermeture à lacets.
 - Chaussant standard.
 
 [🛒 Achète-le!!]({{< param buyurl >}})

@@ -28,12 +28,12 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Doublure textile.
-- Tige en mesh.
-- Semelle intermédiaire à amorti.
-- Achetez 1 taille plus grande
-- Semelle extérieure en caoutchouc adhérent.
 - Construction en T classique à lavant-pied.
+- Semelle intermédiaire à amorti.
+- Tige en mesh.
+- Semelle extérieure en caoutchouc adhérent.
+- Achetez 1 taille plus grande
+- Doublure textile.
 - Fermeture à lacets.
 
 [🛒 Achète-le!!]({{< param buyurl >}})

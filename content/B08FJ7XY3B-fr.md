@@ -28,11 +28,11 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Expérience dune manette grandeur nature en mode portable
 - Poignée, boutons, gchettes, sticks analogiques et d-pad (croix directionnelle) plus larges
 - Sous licence officielle Nintendo
-- Gchettes arrière assignables, fonctionnalité turbo, et plus
 - Design couleur noir unie
+- Gchettes arrière assignables, fonctionnalité turbo, et plus
+- Expérience dune manette grandeur nature en mode portable
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B08FJ7XY3B{{</world>}}

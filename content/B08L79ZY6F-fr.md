@@ -28,8 +28,8 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Contrefort de talon renforcé.
 - Pointe arrondie douce.
+- Contrefort de talon renforcé.
 - Semelle côtelée.
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})

@@ -29,8 +29,8 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 ℹ️:
 
 - 30 ml
-- Brillante
 - Encre 4001 Pelikan
+- Brillante
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B000KT91QU{{</world>}}

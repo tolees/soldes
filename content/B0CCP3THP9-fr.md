@@ -28,11 +28,11 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- - Verre: Verre Minéral
-- - Forme de la Boîtier: Rond
-- Boîtier
-- - Matérial de la Boîtier: Acier inoxydable
 - - Couleur de la Boîte: Argent
+- - Verre: Verre Minéral
+- - Matérial de la Boîtier: Acier inoxydable
+- Boîtier
+- - Forme de la Boîtier: Rond
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B0CCP3THP9{{</world>}}

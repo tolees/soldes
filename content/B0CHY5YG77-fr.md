@@ -29,10 +29,10 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 ℹ️:
 
 - GRADABLE - Le variateur dintensité en continu permet un ajustement individuel de la luminosité
+- SMART HOME - Contrôlable via Zigbee et supérieur, par smartphone et tablette
 - FABRICANT DE MARQUES - Depuis 40 ans, Paulmann a fait de la lumière sa passion.
 - ÉCONOMIQUE - La technologie LED fait économiser jusquà 80 % par rapport aux ampoules à incandescence traditionnelles
 - CHANGEMENT DE COULEUR – La fonction RGBW permet de choisir librement la température de couleur.
-- SMART HOME - Contrôlable via Zigbee et supérieur, par smartphone et tablette
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B0CHY5YG77{{</world>}}

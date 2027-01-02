@@ -28,8 +28,8 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Matière : Bois
 - Couleur : Beige
+- Matière : Bois
 - Présentoir à décorer
 - Type : Etagères
 

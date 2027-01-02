@@ -29,9 +29,9 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 ℹ️:
 
 - Talon de 3,2 cm
-- Semelle extérieure flexible
 - Dessus en maille jersey avec lacets extensibles
 - Skechers Mains libres pour un ajustement facile
+- Semelle extérieure flexible
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})
 {{<world>}}B09YCXL16F{{</world>}}

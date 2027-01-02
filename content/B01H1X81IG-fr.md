@@ -29,10 +29,10 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 ℹ️:
 
 - Hauteur du talon : 2,00 cm
-- Matériau principal : imperméable Nappa Greased, matériau de doublure : Natural Fur/Real Fur Sole Matériau : TPU intérieur RemovableInsert : No
-- Résistant à leau
 - Fabriqué en Espagne
 - Panama Jack Bottines pour homme, marron / marron
+- Matériau principal : imperméable Nappa Greased, matériau de doublure : Natural Fur/Real Fur Sole Matériau : TPU intérieur RemovableInsert : No
+- Résistant à leau
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B01H1X81IG{{</world>}}

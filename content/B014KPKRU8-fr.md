@@ -28,18 +28,18 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- <b> Garantie </b>: 2 an(s)
-- Température réglable 190 °C
-- Zone froide
-- <b>Capacité</b>: 3 Litre(s)
-- Capacité: 3
-- Pièces compatibles lave-vaisselle
-- Poids du produit :3 kilogrammes
-- Démontage facile pour lentretien
-- Filtre à huile propre & de sécurité
-- Réservoir en acier inoxydable
 - Panier amovible
+- Pièces compatibles lave-vaisselle
+- <b> Garantie </b>: 2 an(s)
+- Zone froide
+- Filtre à huile propre & de sécurité
+- Température réglable 190 °C
+- Capacité: 3
+- Réservoir en acier inoxydable
+- <b>Capacité</b>: 3 Litre(s)
 - <b> Couleur </b>: Argent
+- Démontage facile pour lentretien
+- Poids du produit :3 kilogrammes
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})
 {{<world>}}B014KPKRU8{{</world>}}

@@ -28,9 +28,9 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Piles AAA incluses
 - Contrôle TONE avant le contrôle GAIN
 - Contrôles : niveau, tone, drive
+- Piles AAA incluses
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B0DQQC7F1B{{</world>}}

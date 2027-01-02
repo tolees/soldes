@@ -28,11 +28,11 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Semelle extérieure en caoutchouc Doublure textile
 - Chaussant standard
 - Tige en cuir enduit
-- Fermeture à lacets
 - Semelle de propreté légère Adibouncy en EVA
+- Fermeture à lacets
+- Semelle extérieure en caoutchouc Doublure textile
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})
 {{<world>}}B07S9WFG8S{{</world>}}

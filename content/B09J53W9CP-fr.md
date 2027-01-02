@@ -28,13 +28,13 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Teint unifié et lumineux
-- Crème teintée, composition simplifiée
-- Hydratation 24H en profondeur
-- Embellisseur
-- Texture fluide, embout précision
-- Huile de Coco, vitamines C et E
 - Amélioration de la qualité de la peau
+- Crème teintée, composition simplifiée
+- Teint unifié et lumineux
+- Embellisseur
+- Huile de Coco, vitamines C et E
+- Hydratation 24H en profondeur
+- Texture fluide, embout précision
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B09J53W9CP{{</world>}}

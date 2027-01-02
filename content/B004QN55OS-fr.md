@@ -28,11 +28,11 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
+- 10 pouces x 15 points par pouce
 - Une scie à découper fine à utiliser le long du grain et à travers le grain
+- Poignée en bois confortable incorporant 3 rivets bifurqués
 - Idéal pour les joints à tenon, les moulures, les goujons, les corniches, les architraves et les plinthes
 - Coupe fine - action de coupe lisse et nette
-- Poignée en bois confortable incorporant 3 rivets bifurqués
-- 10 pouces x 15 points par pouce
 - Dos en laiton massif pour une rigidité maximale
 
 [🛒 Achète-le!!]({{< param buyurl >}})

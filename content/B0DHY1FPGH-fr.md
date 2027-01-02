@@ -28,11 +28,11 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- - Type: Smartphone
 - - Network GSM / HSPA / LTE
-- - Dimensions: 71.9 x 77.8 x 8.2 mm
-- - Weight: 204 / 207 / 211 g
 - - Sim-type: Dual SIM (Nano-SIM, dual stand-by)
+- - Weight: 204 / 207 / 211 g
+- - Dimensions: 71.9 x 77.8 x 8.2 mm
+- - Type: Smartphone
 
 [🛒 Achète-le!!]({{< param buyurl >}})
 {{<world>}}B0DHY1FPGH{{</world>}}

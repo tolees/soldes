@@ -28,9 +28,9 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Maille double
-- Zip sur toute la longueur à l’avant, au centre
 - 100 % polyester (100 % recyclé)
+- Zip sur toute la longueur à l’avant, au centre
+- Maille double
 - Coupe slim
 
 [🛒 Achète-le!!]({{< param buyurl >}})

@@ -28,8 +28,8 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Confectionné en molleton très doux
 - Orné d’un patch logo tissé ton sur ton sur la poitrine
+- Confectionné en molleton très doux
 - À capuche
 - Manche longue
 

@@ -28,9 +28,9 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Matériau extérieur : Cuir
 - Type de fermeture : Lacet
 - Matériau unique : Caoutchouc
+- Matériau extérieur : Cuir
 - Type de talon : Plat
 - Matériau intérieur : Synthétique
 

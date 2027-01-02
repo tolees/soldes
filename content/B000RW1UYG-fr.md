@@ -28,8 +28,8 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Mini-ampli de 1 W
 - Ampli dentraînement idéal pour guitare électrique/lead
+- Mini-ampli de 1 W
 - Contrôle de tonalité pour modeler le ton
 
 [🛒 Achète-le!!]({{< param buyurl >}})

@@ -28,14 +28,14 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- ANIMATIONS GRAPHIQUES - Écran LCD avec des animations.
+- ET PLEIN DAUTRES FONCTIONNALITÉS ! - Culture générale et apprentissage de lheure, Jeux amusants pour tester sa logique, sa mémoire et sa rapidité.
 - MUSIQUES ET MÉLODIES - Sections musicales pour sinitier à la musique (apprentissage des notes et composition de mélodies).
-- LANGAGE: Lettres, mots, dactylographie et orthographe.
-- MATHÉMATIQUES: nombres et calcul (4 opérations).
 - SUPER DESIGN - Format pratique ultra-léger, pour une prise en main facile. Ergonomie inspirée de véritables ordinateurs.
+- ANIMATIONS GRAPHIQUES - Écran LCD avec des animations.
 - PRATIQUE - Clavier complet pour répondre aux questions.
 - AMUSANT - Comprend également de nombreux jeux pour s’amuser après lapprentissage.
-- ET PLEIN DAUTRES FONCTIONNALITÉS ! - Culture générale et apprentissage de lheure, Jeux amusants pour tester sa logique, sa mémoire et sa rapidité.
+- LANGAGE: Lettres, mots, dactylographie et orthographe.
+- MATHÉMATIQUES: nombres et calcul (4 opérations).
 - ÉDUCATIF - Activités éducatives avec différents niveaux : Langues, Mathématiques, Logique, Dactylographie, Sections musicales, Lecture de l’heure.
 
 [🛒 Achète-le!!]({{< param buyurl >}})

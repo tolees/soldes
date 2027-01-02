@@ -28,10 +28,10 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Style de plateforme
-- Semelle extérieure gaufrée originale
 - Dessus à double couture pour plus de durabilité
 - Construction vulcanisée
+- Semelle extérieure gaufrée originale
+- Style de plateforme
 - Vans Marque Sidestripe
 
 [🛒 Achète-le!!]({{< param buyurl >}})

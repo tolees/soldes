@@ -29,8 +29,8 @@ C'est en vente [{{< param title >}}]({{< param buyurl >}}) ici:
 ℹ️:
 
 - Type de modèle : résine
-- Les informations ci-dessous sappliquent à chaque unité du pack
 - Aileron de radiateur : oui
+- Les informations ci-dessous sappliquent à chaque unité du pack
 - Les produits internationaux ont des conditions distinctes, sont vendus depuis létranger et peuvent différer des produits locaux, notamment en ce qui concerne lajustement, la classification par âge et la langue du produit, létiquetage ou les instructions.
 
 [🛒 Achète-le!!]({{< param buyurl >}})

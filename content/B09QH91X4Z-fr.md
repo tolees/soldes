@@ -28,11 +28,11 @@ Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
 
 ℹ️:
 
-- Confectionnée en cuir haut de gamme ou en nubuck gras résistant signés ECCO
 - Bracelet matelassé pour un maintien et un confort parfaits
-- Doublure textile douce et semelle intérieure en textile épais pour plus de confort
-- Semelle extérieure légère en PU à la texture unique
+- Confectionnée en cuir haut de gamme ou en nubuck gras résistant signés ECCO
 - Lacets raffinés en coton ciré pour un ajustement permettant un confort optimal
+- Semelle extérieure légère en PU à la texture unique
+- Doublure textile douce et semelle intérieure en textile épais pour plus de confort
 - Construction ECCO FLUIDFORM emblématique sans couture pour un mouvement souple, flexible et fluide
 
 [🛒 Achetez-le maintenant!!]({{< param buyurl >}})
