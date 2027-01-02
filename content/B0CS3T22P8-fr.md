@@ -1,0 +1,33 @@
+---
+layout: post
+title: 'Fractal Design Meshify 3 Black Solid - High Airflow PC Gaming Case - Mesh Front Panel - Three Momentum 14 Fans Included - Clean Interior'
+date: 2026-12-23 18:04:05
+image: 'https://m.media-amazon.com/images/I/31W5JxNcqTL._SL500_._SL400_.jpg'
+comments: true
+category: ofertas
+author: 'tole.es'
+slug: 'B0CS3T22P8-fr Fractal Design Meshify 3 Black Solid - High Airflow PC...'
+sku: 'B0CS3T22P8-fr'
+tags: [ '🇫🇷', ]
+actualPrice: 129.99 EUR
+currency: EUR
+price: 129.99
+comparePrice: 164.99 EUR
+prodname: 'Fractal Design Meshify 3 Black Solid - High Airflow PC Gaming Case - Mesh Front Panel - Three Momentum 14 Fans Included - Clean Interior'
+country: 'fr'
+flag: '🇫🇷'
+brand: ''
+buyurl: 'https://www.amazon.fr/dp/B0CS3T22P8/?tag=tolees0d-21'
+descuento: '21.21'
+average: '128.6566666666667'
+---
+
+Vous avez [{{< param title >}}]({{< param buyurl >}}) ici:
+
+[![{{< param prodname >}}]({{< param image >}})]({{< param buyurl >}})
+
+ℹ️:
+
+
+[🛒 Achetez-le maintenant!!]({{< param buyurl >}})
+{{<world>}}B0CS3T22P8{{</world>}}
